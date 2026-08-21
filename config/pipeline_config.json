@@ -1,0 +1,18 @@
+{
+  "gcp": {
+    "project_id": "dolomites-weather-thesis-2026",
+    "region": "europe-west1",
+    "bucket_name": "dolomites-weather-thesis-2026-data",
+    "dataset_id": "weather_dolomites",
+    "silver_table": "silver_era5_hourly_grid",
+    "gold_table": "gold_era5_daily_weather"
+  },
+  "local_outputs": {
+    "silver_csv": "data/processed/silver_era5_hourly_grid.csv",
+    "gold_csv": "data/processed/gold_era5_daily_weather.csv"
+  },
+  "gcs_paths": {
+    "silver_object": "silver/era5/silver_era5_hourly_grid.csv",
+    "gold_object": "gold/era5/gold_era5_daily_weather.csv"
+  }
+}

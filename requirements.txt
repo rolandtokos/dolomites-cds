@@ -1,0 +1,9 @@
+cdsapi
+xarray
+netCDF4
+pandas
+pyarrow
+matplotlib
+scikit-learn
+google-cloud-storage
+google-cloud-bigquery
