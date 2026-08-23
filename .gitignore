@@ -15,3 +15,12 @@ era5_passogiau_*.nc
 era5_passogiau_*/
 
 data/processed/yearly/silver_era5_hourly_grid_*.parquet
+# ------------------------------------------------------------
+# ERA5 teljes Dolomitok nyers adatok
+# ------------------------------------------------------------
+
+downloads_dolomites/
+era5_monthly_dolomites/
+
+# Nagy, reprodukálható órás Silver dataset
+data/processed/yearly/silver_era5_dolomites_hourly_grid_*.parquet
