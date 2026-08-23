@@ -3,6 +3,7 @@ xarray
 netCDF4
 pandas
 pyarrow
+tqdm
 matplotlib
 scikit-learn
 google-cloud-storage

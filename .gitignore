@@ -5,3 +5,11 @@ __pycache__/
 
 data/raw/
 era5_passogiau.nc
+
+# ERA5 downloaded raw data
+downloads/
+era5_monthly/
+
+# Manually downloaded ERA5 monthly files/directories
+era5_passogiau_*.nc
+era5_passogiau_*/
