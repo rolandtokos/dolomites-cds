@@ -13,3 +13,5 @@ era5_monthly/
 # Manually downloaded ERA5 monthly files/directories
 era5_passogiau_*.nc
 era5_passogiau_*/
+
+data/processed/yearly/silver_era5_hourly_grid_*.parquet
