@@ -40,3 +40,24 @@ data/processed/yearly/gold_era5_alpine_region_*.csv
 
 # Generated Alpine figures
 reports/figures/alpine_region_*.png
+
+# ------------------------------------------------------------
+# GEE / CDS validation temporary downloads
+# ------------------------------------------------------------
+
+downloads_validation/
+
+
+# ------------------------------------------------------------
+# Detailed validation datasets
+#
+# These files contain per-grid-point / per-hour or per-day
+# generated validation records and can be reproduced
+# from the validation scripts.
+#
+# Small summary / hourly / daily_mae reports remain trackable.
+# ------------------------------------------------------------
+
+reports/validation/gee_vs_cds_era5_????_??_??.csv
+reports/validation/gee_vs_cds_era5_????_??_daily.csv
+reports/validation/fresh_cds_vs_local_vs_gee_????_??_??.csv

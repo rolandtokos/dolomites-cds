@@ -1,0 +1,6 @@
+metric,unit,fresh_vs_local_mae,fresh_vs_local_rmse,fresh_vs_local_bias,fresh_vs_local_max_abs,fresh_vs_gee_mae,fresh_vs_gee_rmse,fresh_vs_gee_bias,fresh_vs_gee_max_abs,closer_to_fresh_cds
+Hőmérséklet,°C,0.0,0.0,0.0,0.0,7.400512694744066e-05,8.476528571713416e-05,9.918212867887632e-06,0.00012817382810226263,HELYI CDS
+Órás csapadék,mm,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,közel azonos
+Felszíni légnyomás,Pa,0.0,0.0,0.0,0.0,0.028971354166666668,0.033260520245950005,-0.028971354166666668,0.0625,HELYI CDS
+U szélkomponens,m/s,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,közel azonos
+V szélkomponens,m/s,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,közel azonos
