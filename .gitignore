@@ -24,3 +24,19 @@ era5_monthly_dolomites/
 
 # Nagy, reprodukálható órás Silver dataset
 data/processed/yearly/silver_era5_dolomites_hourly_grid_*.parquet
+
+# ------------------------------------------------------------
+# Alpine Region experiment
+# ------------------------------------------------------------
+
+# Raw ERA5 downloads
+downloads_alpine_region/
+era5_monthly_alpine_region/
+
+# Generated Alpine datasets
+data/processed/yearly/silver_era5_alpine_region_hourly_grid_*.parquet
+data/processed/yearly/gold_era5_alpine_region_*.parquet
+data/processed/yearly/gold_era5_alpine_region_*.csv
+
+# Generated Alpine figures
+reports/figures/alpine_region_*.png
