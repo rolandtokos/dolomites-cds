@@ -17,13 +17,13 @@ A projekt végső célja egy olyan interaktív rendszer létrehozása, ahol a t�
 
 ---
 
-# Projekt célja
+## Projekt célja
 
 A projekt fő célja egy **skálázható, reprodukálható és felhőalapú meteorológiai adatpipeline** kialakítása a Dolomitok térségére.
 
 A rendszer első lépésben történelmi ERA5 meteorológiai adatokat dolgoz fel.
 
-A jelenlegi 2025-ös dataset elsősorban technikai baseline-ként szolgál, amelyen a teljes adatfeldolgozási folyamat kialakítása és validálása történik.
+A jelenlegi 2025-ös dataset elsősorban **technikai baseline-ként** szolgál, amelyen a teljes adatfeldolgozási folyamat kialakítása, tesztelése és validálása történik.
 
 A későbbi fázisban a rendszer több évtizednyi történelmi adat feldolgozására bővül.
 
@@ -42,17 +42,24 @@ vizsgálatát.
 
 ---
 
-# Gépi tanulás és Vertex AI
+## Gépi tanulás és Vertex AI
 
 A projekt egyik fő későbbi célja a feldolgozott történelmi meteorológiai adatok felhasználása gépi tanulási modellek készítéséhez.
 
-A modellek futtatására és menedzselésére a tervek szerint **Google Vertex AI** kerül felhasználásra.
+A modellek futtatására, tanítására és menedzselésére a tervek szerint **Google Vertex AI** kerül felhasználásra.
 
 A cél nem konkrét napi időjárási események több évre történő determinisztikus előrejelzése.
 
-Például a rendszer nem azt próbálja megjósolni, hogy egy konkrét napon öt év múlva esni fog-e.
+A rendszer tehát például nem azt próbálja megjósolni, hogy egy adott napon öt év múlva esni fog-e.
 
-A cél ehelyett hosszabb távú meteorológiai és klimatikus **trendek, statisztikai jellemzők és várható változási irányok becslése**.
+A cél ehelyett hosszabb távú meteorológiai és klimatikus:
+
+- trendek,
+- statisztikai jellemzők,
+- anomáliák,
+- és várható változási irányok
+
+becslése.
 
 Vizsgálható előrejelzési vagy projekciós horizontok például:
 
@@ -85,12 +92,12 @@ Például:
 Tanítás:
 1980–2010
 
-        ↓
+      ↓
 
 Predikció:
 2011–2020
 
-        ↓
+      ↓
 
 Összehasonlítás:
 tényleges ERA5 adatokkal
@@ -100,7 +107,7 @@ Ez lehetővé teszi annak mérését, hogy a modell mennyire képes korábban ne
 
 ---
 
-# Google Earth Engine és térbeli elemzés
+## Google Earth Engine és térbeli elemzés
 
 A projekt következő fontos része a meteorológiai adatok térinformatikai feldolgozása.
 
@@ -118,14 +125,14 @@ A későbbi vizualizációk között szerepelhetnek:
 - csapadékanomáliák,
 - SPI térképek,
 - SPEI térképek,
-- szélsőséges időjárási események,
+- szélsőséges meteorológiai események,
 - történelmi és jövőbeli projekciók összehasonlítása.
 
 A hosszú távú cél az, hogy egy adott terület történelmi és becsült jövőbeli meteorológiai állapota vizuálisan is összehasonlítható legyen.
 
 ---
 
-# Tervezett végső rendszer
+## Tervezett végső rendszer
 
 A projekt hosszú távú architektúrája várhatóan az alábbi felépítést követi:
 
@@ -137,7 +144,7 @@ A projekt hosszú távú architektúrája várhatóan az alábbi felépítést k
            adatfeldolgozás
                     │
                     ▼
-        Napi / havi / szezonális /
+        napi / havi / szezonális /
               éves datasetek
                     │
                     ▼
@@ -155,17 +162,17 @@ A projekt hosszú távú architektúrája várhatóan az alábbi felépítést k
                Vertex AI
                     │
                     ▼
-       1 / 5 / 10 éves trend-
-              projekciók
+        1 / 5 / 10 éves trend-
+               projekciók
                     │
                     ▼
           Google Earth Engine
                     │
                     ▼
-       Térbeli megjelenítés
+        térbeli megjelenítés
                     │
                     ▼
-              Webes felület
+              webes felület
                     │
           ┌─────────┼─────────┐
           ▼         ▼         ▼
@@ -174,7 +181,7 @@ A projekt hosszú távú architektúrája várhatóan az alábbi felépítést k
 
 ---
 
-# Tervezett webes vizualizáció
+## Tervezett webes vizualizáció
 
 A projekt végső fázisában egy egyszerű, interaktív webes felület készülhet.
 
@@ -225,7 +232,7 @@ A weboldalon megjelenhetnek:
 
 ---
 
-# Vizsgálati terület
+## Vizsgálati terület
 
 A projekt elsődleges vizsgálati területe az **olasz Alpok keleti részén, a Dolomitok térségében** található.
 
@@ -260,7 +267,7 @@ A vizsgálati terület részletes dokumentációja:
 
 ---
 
-# Adatforrás
+## Adatforrás
 
 A jelenlegi baseline adatforrás:
 
@@ -282,7 +289,7 @@ Az ERA5-Land egy később külön vizsgálható alternatív vagy kiegészítő a
 
 ---
 
-# Feldolgozott meteorológiai változók
+## Feldolgozott meteorológiai változók
 
 A jelenlegi pipeline az alábbi órás ERA5 változókat tölti le:
 
@@ -308,11 +315,11 @@ tp_mm
 
 ---
 
-# Egységkonverziók
+## Egységkonverziók
 
 A pipeline az ERA5 nyers változóit elemzésre alkalmas egységekre alakítja.
 
-## Hőmérséklet
+### Hőmérséklet
 
 ```text
 Kelvin
@@ -320,7 +327,7 @@ Kelvin
 Celsius
 ```
 
-## Csapadék
+### Csapadék
 
 ```text
 méter
@@ -328,7 +335,7 @@ méter
 milliméter
 ```
 
-## Szélsebesség
+### Szélsebesség
 
 A 10 méteres horizontális szélsebesség az U és V komponensekből készül:
 
@@ -338,7 +345,7 @@ wind_speed = sqrt(u10² + v10²)
 
 ---
 
-# Pipeline architektúra
+## Pipeline architektúra
 
 A jelenlegi feldolgozás Bronze–Silver–Gold szemléletet követ.
 
@@ -372,7 +379,7 @@ Copernicus Climate Data Store
 
 ---
 
-# Bronze réteg
+## Bronze réteg
 
 A Bronze réteg a Copernicus Climate Data Store-ból letöltött nyers ERA5 NetCDF fájlokat tartalmazza.
 
@@ -408,7 +415,7 @@ A nyers ERA5 állományok reprodukálhatók a letöltési script segítségével
 
 ---
 
-# Silver réteg
+## Silver réteg
 
 A Silver dataset az órás meteorológiai adatokat tartalmazza ERA5 rácspontonként.
 
@@ -444,7 +451,7 @@ Duplikáció:       0
 
 ---
 
-# Napi Gold Grid
+## Napi Gold Grid
 
 A Silver órás adataiból minden naphoz és minden ERA5 rácsponthoz egy aggregált Gold rekord készül.
 
@@ -485,7 +492,7 @@ hour_count
 
 ---
 
-# Napi csapadék számítása
+## Napi csapadék számítása
 
 A csapadék aggregációja eltér a legtöbb meteorológiai változóétól.
 
@@ -519,7 +526,7 @@ Nem teljes 24 órás nap: 0
 
 ---
 
-# Éves térbeli összefoglaló
+## Éves térbeli összefoglaló
 
 A napi Gold Gridből minden ERA5 rácsponthoz egy éves összesítő rekord készül.
 
@@ -573,15 +580,22 @@ Duplikáció:       0
 
 ---
 
-# 2025-ös baseline eredmények
+## 2025-ös baseline eredmények
 
 A teljes 2025-ös Dolomitok munkaterület feldolgozása elkészült.
 
 Fontos, hogy **egy év adataiból még nem vonhatók le hosszú távú klímaváltozási következtetések**.
 
-A 2025-ös dataset jelenleg elsősorban a pipeline működésének, adatminőségének és térbeli feldolgozásának ellenőrzésére szolgál.
+A 2025-ös dataset jelenleg elsősorban:
 
-## Éves átlaghőmérséklet
+- a pipeline működésének,
+- az adatminőségnek,
+- az aggregációknak,
+- valamint a térbeli feldolgozásnak
+
+az ellenőrzésére szolgál.
+
+### Éves átlaghőmérséklet
 
 A vizsgálati terület ERA5 rácspontjain:
 
@@ -591,7 +605,7 @@ A vizsgálati terület ERA5 rácspontjain:
 15.375 °C
 ```
 
-## Éves teljes csapadék
+### Éves teljes csapadék
 
 ```text
 872.954 mm
@@ -599,7 +613,7 @@ A vizsgálati terület ERA5 rácspontjain:
 2501.215 mm
 ```
 
-## Legnagyobb napi csapadék
+### Legnagyobb napi csapadék
 
 ```text
 80.219 mm
@@ -609,32 +623,69 @@ Ezek az értékek **ERA5 rácscellákra vonatkozó reanalízis-becslések**, nem
 
 ---
 
-# Térbeli vizualizáció
+## Térbeli vizualizáció
 
 A jelenlegi pipeline GeoPandas, Matplotlib és Contextily segítségével az ERA5 rácspontok térképi megjelenítésére is képes.
 
-A jelenlegi éves hőmérsékleti térkép:
+### Éves átlaghőmérséklet
+
+A 2025-ös éves átlaghőmérsékleti térkép:
 
 ```text
 reports/figures/
 dolomites_annual_avg_temperature_basemap_2025.png
 ```
 
-A térképhez használt alaptérkép:
+A térképen mind az **50 ERA5 rácspont** megjelenik.
+
+A pontok színe a 2025-ös éves átlaghőmérsékletet reprezentálja.
+
+A megfigyelt éves átlaghőmérsékleti tartomány:
+
+```text
+0.289 °C → 15.375 °C
+```
+
+### Éves teljes csapadékmennyiség
+
+A 2025-ös éves teljes csapadékmennyiség térképe:
+
+```text
+reports/figures/
+dolomites_annual_precipitation_basemap_2025.png
+```
+
+A térképen szintén mind az **50 ERA5 rácspont** megjelenik.
+
+A pontok színe az adott rácspont 2025-ös éves teljes csapadékmennyiségét reprezentálja milliméterben.
+
+A vizsgált munkaterületen az éves csapadékmennyiség:
+
+```text
+872.954 mm → 2501.215 mm
+```
+
+tartományban változott.
+
+A térképen már a 2025-ös baseline esetén is jelentős térbeli eltérések figyelhetők meg az egyes ERA5 rácspontok között.
+
+A térkép azonban kizárólag a **2025-ös év ERA5 térbeli eloszlását** mutatja, ezért önmagában nem használható hosszú távú éghajlati trendek megállapítására.
+
+### Alaptérkép
+
+Mindkét jelenlegi vizualizációhoz:
 
 ```text
 CartoDB Positron
 ```
 
-A térképen mind az **50 ERA5 rácspont** megjelenik.
+alaptérkép kerül felhasználásra.
 
-A pontok színe a 2025-ös éves átlaghőmérsékletet reprezentálja.
-
-Ez a lokális vizualizáció később Google Earth Engine-alapú interaktív térképekkel egészül ki.
+A jelenlegi lokális vizualizációk később Google Earth Engine-alapú interaktív térképekkel egészülnek ki.
 
 ---
 
-# Meteorológiai állomások integrációja
+## Meteorológiai állomások integrációja
 
 A későbbi kutatás egyik fontos eleme valódi meteorológiai állomások adatainak integrálása.
 
@@ -671,7 +722,7 @@ A hegyvidéki területeken különösen fontos figyelembe venni az ERA5 rácspon
 
 ---
 
-# Projektstruktúra
+## Projektstruktúra
 
 A repository főbb elemei:
 
@@ -695,6 +746,8 @@ dolomites-cds/
 │
 ├── reports/
 │   └── figures/
+│       ├── dolomites_annual_avg_temperature_basemap_2025.png
+│       └── dolomites_annual_precipitation_basemap_2025.png
 │
 └── scripts/
     ├── create_dolomites_yearly_silver.py
@@ -703,16 +756,17 @@ dolomites-cds/
     ├── inspect_dolomites_yearly_gold_grid.py
     ├── create_dolomites_yearly_spatial_summary.py
     ├── inspect_dolomites_yearly_spatial_summary.py
-    └── plot_dolomites_temperature_basemap_2025.py
+    ├── plot_dolomites_temperature_basemap_2025.py
+    └── plot_dolomites_precipitation_basemap_2025.py
 ```
 
 A nagy méretű és reprodukálható nyers vagy köztes meteorológiai állományok nem kerülnek Git verziókövetés alá.
 
 ---
 
-# Technológiai stack
+## Technológiai stack
 
-## Jelenleg használt technológiák
+### Jelenleg használt technológiák
 
 - Python
 - pandas
@@ -728,7 +782,7 @@ A nagy méretű és reprodukálható nyers vagy köztes meteorológiai állomán
 - Git
 - GitHub
 
-## Google Cloud
+### Google Cloud
 
 A projekt felhőalapú architektúrájának részei:
 
@@ -742,7 +796,7 @@ A későbbi fázisok tervezett technológiái:
 
 ---
 
-# Kutatási folyamat
+## Kutatási folyamat
 
 A projekt várható kutatási és fejlesztési folyamata:
 
@@ -755,7 +809,7 @@ A projekt várható kutatási és fejlesztési folyamata:
                 ✅
                  │
                  ▼
-3. Spatial dataset és térképek
+3. Spatial dataset és alap térképek
                 ✅
                  │
                  ▼
@@ -797,9 +851,9 @@ A projekt várható kutatási és fejlesztési folyamata:
 
 ---
 
-# Jelenlegi állapot
+## Jelenlegi állapot
 
-## Elkészült
+### Elkészült
 
 - [x] ERA5 CDS API kapcsolat
 - [x] havi ERA5 letöltési workflow
@@ -812,16 +866,18 @@ A projekt várható kutatási és fejlesztési folyamata:
 - [x] éves spatial summary
 - [x] spatial summary validáció
 - [x] éves hőmérsékleti térkép
+- [x] éves teljes csapadéktérkép
 - [x] alaptérképes geospatial vizualizáció
 - [x] reprodukálható Dolomitok munkaterület
 - [x] Study Area dokumentáció
 - [x] alap Bronze–Silver–Gold pipeline
+- [x] 2025-ös térbeli baseline vizualizáció
 
 ---
 
-# Következő lépések
+## Következő lépések
 
-## Adatfeldolgozás
+### Adatfeldolgozás
 
 - [ ] többéves ERA5 adatfeldolgozás
 - [ ] több évtizedes történelmi dataset
@@ -829,7 +885,7 @@ A projekt várható kutatási és fejlesztési folyamata:
 - [ ] szezonális aggregáció
 - [ ] éves aggregációk továbbfejlesztése
 
-## Klímaelemzés
+### Klímaelemzés
 
 - [ ] hosszú távú hőmérsékleti trendek
 - [ ] hosszú távú csapadéktrendek
@@ -839,7 +895,7 @@ A projekt várható kutatási és fejlesztési folyamata:
 - [ ] SPEI
 - [ ] extrém események vizsgálata
 
-## Térinformatika
+### Térinformatika
 
 - [ ] vizsgálati terület pontosabb GIS maszkolása
 - [ ] Google Earth Engine integráció
@@ -848,7 +904,7 @@ A projekt várható kutatási és fejlesztési folyamata:
 - [ ] aszálytérképek
 - [ ] anomáliatérképek
 
-## Validáció
+### Validáció
 
 - [ ] meteorológiai állomásadatok beszerzése
 - [ ] állomás Bronze pipeline
@@ -860,7 +916,7 @@ A projekt várható kutatási és fejlesztési folyamata:
 - [ ] RMSE
 - [ ] korreláció
 
-## Gépi tanulás
+### Gépi tanulás
 
 - [ ] feature engineering
 - [ ] klasszikus ML baseline
@@ -872,21 +928,21 @@ A projekt várható kutatási és fejlesztési folyamata:
 - [ ] 5 éves horizont vizsgálata
 - [ ] 10 éves horizont lehetőségének vizsgálata
 
-## Prezentáció
+### Prezentáció
 
 - [ ] interaktív Google Earth Engine vizualizáció
 - [ ] webes dashboard / alkalmazás
 - [ ] történelmi grafikonok
-- [ ] térképes vizualizáció
+- [ ] interaktív térképes vizualizáció
 - [ ] modellprojekciók megjelenítése
 
 ---
 
-# Tudományos korlátok
+## Tudományos korlátok
 
 A projekt során több fontos korlátozást is figyelembe kell venni.
 
-## ERA5 térbeli felbontás
+### ERA5 térbeli felbontás
 
 Az ERA5 jelenlegi rácsa körülbelül 0.25°.
 
@@ -894,9 +950,7 @@ Ez hegyvidéki környezetben viszonylag durva felbontás.
 
 Egy ERA5 rácspont ezért nem tekinthető egy adott meteorológiai állomás vagy hegycsúcs közvetlen mérésének.
 
----
-
-## Domborzat
+### Domborzat
 
 A Dolomitok rendkívül változatos domborzata miatt egy ERA5 rácscella több különböző magassági és felszíni környezetet reprezentálhat.
 
@@ -908,9 +962,22 @@ Ez különösen fontos:
 
 elemzésénél.
 
----
+### Egyetlen baseline év
 
-## Hosszú távú előrejelzés
+A jelenlegi 2025-ös dataset egyetlen év meteorológiai viszonyait reprezentálja.
+
+Ez megfelelő:
+
+- a pipeline tesztelésére,
+- az aggregációs logika validálására,
+- a térbeli feldolgozás ellenőrzésére,
+- valamint az első vizualizációk elkészítésére.
+
+Nem elegendő azonban hosszú távú klímatrendek meghatározására.
+
+Ehhez több évtizednyi történelmi adatsorra van szükség.
+
+### Hosszú távú előrejelzés
 
 Az 5–10 éves projekciók nem tekinthetők klasszikus időjárás-előrejelzésnek.
 
@@ -927,7 +994,7 @@ Az ilyen eredményeket ezért **trendprojekcióként vagy statisztikai klímabec
 
 ---
 
-# Reprodukálhatóság
+## Reprodukálhatóság
 
 A projekt egyik fontos célja, hogy a teljes adatfeldolgozás reprodukálható legyen.
 
@@ -964,7 +1031,7 @@ A pipeline fontosabb feldolgozási szakaszai külön validációs scriptekkel el
 
 ---
 
-# Dokumentáció
+## Dokumentáció
 
 További dokumentáció:
 
@@ -973,7 +1040,7 @@ További dokumentáció:
 
 ---
 
-# Projekt státusza
+## Projekt státusza
 
 **Aktív fejlesztés**
 
@@ -1006,11 +1073,15 @@ Hiányzó értékek:
 
 Duplikációk:
 0
+
+Elkészült baseline térképek:
+- éves átlaghőmérséklet
+- éves teljes csapadékmennyiség
 ```
 
 ---
 
-# Hosszú távú cél
+## Hosszú távú cél
 
 A projekt végső célja egy olyan teljes meteorológiai és klímaelemző rendszer létrehozása, amelyben:
 
