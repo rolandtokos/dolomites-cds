@@ -1,93 +1,41 @@
 # ------------------------------------------------------------
-# ERA5 ÉVES NAPI RÁCSPONTOS GOLD DATASET
-# TELJES DOLOMITOK RÉGIÓ – 2025
+# ERA5 NAPI GOLD GRID DATASET KÉSZÍTÉSE
+# TELJES DOLOMITOK RÉGIÓ – PARAMÉTEREZHETŐ ÉV
 # ------------------------------------------------------------
 #
-# Ez a script a teljes Dolomitok régió
-# órás Silver datasetjéből napi,
-# rácspontonként aggregált Gold datasetet készít.
+# Példa:
 #
+#   python scripts/create_dolomites_yearly_gold_grid.py --year 1976
 #
 # Bemenet:
 #
 #   data/processed/yearly/
-#       silver_era5_dolomites_hourly_grid_2025.parquet
-#
+#       silver_era5_dolomites_hourly_grid_1976.parquet
 #
 # Kimenet:
 #
 #   data/processed/yearly/
-#       gold_era5_dolomites_daily_grid_2025.parquet
+#       gold_era5_dolomites_daily_grid_1976.parquet
 #
+# A Silver dataset:
 #
-# Bemeneti struktúra:
-#
-#   365 nap
+#   365/366 nap
 #   × 24 óra
 #   × 50 ERA5 rácspont
 #
-#   = 438 000 Silver rekord
+# A Gold Grid:
 #
-#
-# Kimeneti struktúra:
-#
-#   365 nap
+#   365/366 nap
 #   × 50 ERA5 rácspont
 #
-#   = 18 250 Gold Grid rekord
-#
-#
-# Egy Gold Grid rekord:
-#
-#   date
-#   latitude
-#   longitude
-#   + napi meteorológiai aggregátumok
-#
-#
-# FONTOS CSAPADÉKLOGIKA:
-#
-# Az órás tp_mm értékeket minden egyes
-# rácsponton NAPI ÖSSZEGGÉ alakítjuk:
-#
-#   24 órás tp_mm
-#       ↓ SUM
-#   daily_precipitation_mm
-#
-#
-# A hőmérsékletnél:
-#
-#   mean
-#   min
-#   max
-#
-# A szélnél:
-#
-#   mean
-#   max
-#
-# A felszíni légnyomásnál:
-#
-#   mean
-#
+# Minden rekord egy adott nap és ERA5 rácspont
+# napi meteorológiai összefoglalóját tartalmazza.
 # ------------------------------------------------------------
 
-
-# ------------------------------------------------------------
-# IMPORTOK
-# ------------------------------------------------------------
-
-# Pathlib:
-# Fájl- és mappaútvonalak kezelésére.
 from pathlib import Path
-
-# Calendar:
-# Szökőévek automatikus kezelésére.
+import argparse
 import calendar
 
-# Pandas:
-# Parquet beolvasásra,
-# aggregációra és mentésre.
 import pandas as pd
 
 
@@ -95,59 +43,104 @@ import pandas as pd
 # 1. ALAPBEÁLLÍTÁSOK
 # ------------------------------------------------------------
 
-# Feldolgozandó év.
-YEAR = 2025
-
-
-# Éves feldolgozott adatok mappája.
 YEARLY_DIR = Path(
     "data/processed/yearly"
 )
 
 
-# Teljes Dolomitok Silver bemenet.
-SILVER_INPUT = (
-    YEARLY_DIR
-    / f"silver_era5_dolomites_hourly_grid_{YEAR}.parquet"
-)
-
-
-# Teljes Dolomitok napi Gold Grid kimenet.
-GOLD_GRID_OUTPUT = (
-    YEARLY_DIR
-    / f"gold_era5_dolomites_daily_grid_{YEAR}.parquet"
-)
+# A jelenlegi Dolomitok bounding box:
+# 5 latitude × 10 longitude = 50 ERA5 rácspont.
+EXPECTED_GRID_POINTS = 50
 
 
 # ------------------------------------------------------------
-# 2. SILVER DATASET BEOLVASÁSA
+# 2. PARANCSSORI ARGUMENTUMOK
 # ------------------------------------------------------------
 
-def load_silver() -> pd.DataFrame:
+def parse_arguments() -> argparse.Namespace:
     """
-    Beolvassa a teljes Dolomitok
-    éves órás Silver datasetjét.
+    Feldolgozza a parancssori argumentumokat.
+
+    Kötelező argumentum:
+
+        --year
+
+    Példa:
+
+        python scripts/create_dolomites_yearly_gold_grid.py --year 1976
     """
 
-    # Ellenőrizzük,
-    # hogy a bemeneti fájl létezik-e.
-    if not SILVER_INPUT.exists():
+    parser = argparse.ArgumentParser(
+        description="ERA5 Dolomitok napi Gold Grid dataset készítése"
+    )
+
+    parser.add_argument(
+        "--year",
+        type=int,
+        required=True,
+        help="A feldolgozandó év, például: 1976",
+    )
+
+    return parser.parse_args()
+
+
+# ------------------------------------------------------------
+# 3. ÚTVONALAK
+# ------------------------------------------------------------
+
+def get_silver_input(
+    year: int,
+) -> Path:
+    """
+    Visszaadja az adott év Silver datasetjének útvonalát.
+    """
+
+    return (
+        YEARLY_DIR
+        / f"silver_era5_dolomites_hourly_grid_{year}.parquet"
+    )
+
+
+def get_gold_output(
+    year: int,
+) -> Path:
+    """
+    Visszaadja az adott év Gold Grid kimeneti útvonalát.
+    """
+
+    return (
+        YEARLY_DIR
+        / f"gold_era5_dolomites_daily_grid_{year}.parquet"
+    )
+
+
+# ------------------------------------------------------------
+# 4. SILVER DATASET BETÖLTÉSE
+# ------------------------------------------------------------
+
+def load_silver(
+    silver_input: Path,
+) -> pd.DataFrame:
+    """
+    Beolvassa az éves Silver Parquet datasetet.
+    """
+
+    if not silver_input.exists():
 
         raise FileNotFoundError(
             f"Hiányzó Silver dataset: "
-            f"{SILVER_INPUT}"
+            f"{silver_input}"
         )
 
 
     print(
         f"Silver dataset beolvasása: "
-        f"{SILVER_INPUT}"
+        f"{silver_input}"
     )
 
 
-    # Parquet beolvasása.
     df = pd.read_parquet(
-        SILVER_INPUT
+        silver_input
     )
 
 
@@ -157,27 +150,18 @@ def load_silver() -> pd.DataFrame:
     )
 
 
-    # --------------------------------------------------------
-    # valid_time típus biztosítása
-    # --------------------------------------------------------
-
-    # Normál esetben már UTC datetime,
-    # de biztonsági ellenőrzést végzünk.
-    if not pd.api.types.is_datetime64_any_dtype(
-        df["valid_time"]
-    ):
-
-        df["valid_time"] = pd.to_datetime(
-            df["valid_time"],
-            utc=True,
-        )
+    # Biztosítjuk az UTC datetime típust.
+    df["valid_time"] = pd.to_datetime(
+        df["valid_time"],
+        utc=True,
+    )
 
 
     return df
 
 
 # ------------------------------------------------------------
-# 3. NAPI RÁCSPONTOS GOLD LÉTREHOZÁSA
+# 5. NAPI GOLD GRID KÉSZÍTÉSE
 # ------------------------------------------------------------
 
 def create_gold_grid(
@@ -185,39 +169,33 @@ def create_gold_grid(
 ) -> pd.DataFrame:
     """
     Az órás Silver datasetből napi,
-    rácspontonként aggregált Gold datasetet készít.
+    rácspontos Gold datasetet készít.
 
     GroupBy kulcs:
 
         date
         latitude
         longitude
-
-    Így minden nap minden ERA5 rácspontjához
-    pontosan egy Gold rekord készül.
     """
 
-
-    # Az eredeti DataFrame-et nem módosítjuk.
-    df = silver_df.copy()
-
-
     # --------------------------------------------------------
-    # Dátumoszlop létrehozása
+    # Dátum oszlop
     # --------------------------------------------------------
 
-    df["date"] = (
-        df["valid_time"]
+    working_df = silver_df.copy()
+
+    working_df["date"] = (
+        working_df["valid_time"]
         .dt.date
     )
 
 
     # --------------------------------------------------------
-    # NAPI AGGREGÁCIÓ
+    # Napi aggregáció
     # --------------------------------------------------------
 
     gold_grid_df = (
-        df
+        working_df
         .groupby(
             [
                 "date",
@@ -228,104 +206,65 @@ def create_gold_grid(
         )
         .agg(
 
-            # ------------------------------------------------
-            # HŐMÉRSÉKLET
-            # ------------------------------------------------
-
-            # Napi átlaghőmérséklet.
+            # Napi átlaghőmérséklet
             avg_temp_c=(
                 "t2m_c",
                 "mean",
             ),
 
-            # Napi minimum.
+            # Napi minimum hőmérséklet
             min_temp_c=(
                 "t2m_c",
                 "min",
             ),
 
-            # Napi maximum.
+            # Napi maximum hőmérséklet
             max_temp_c=(
                 "t2m_c",
                 "max",
             ),
 
-
-            # ------------------------------------------------
-            # CSAPADÉK
-            # ------------------------------------------------
-
-            # A 24 órás csapadékérték összege.
-            #
-            # Ez az adott rácspont
-            # teljes napi csapadékösszege.
+            # Napi teljes csapadék
             daily_precipitation_mm=(
                 "tp_mm",
                 "sum",
             ),
 
-
-            # ------------------------------------------------
-            # SZÉLSEBESSÉG
-            # ------------------------------------------------
-
-            # Napi átlagos szélsebesség.
+            # Napi átlagos szélsebesség
             avg_wind_speed_10m=(
                 "wind_speed_10m",
                 "mean",
             ),
 
-            # Napi maximum szélsebesség.
+            # Napi maximum szélsebesség
             max_wind_speed_10m=(
                 "wind_speed_10m",
                 "max",
             ),
 
-
-            # ------------------------------------------------
-            # SZÉLKOMPONENSEK
-            # ------------------------------------------------
-
-            # Napi átlagos U komponens.
+            # Napi átlagos U szélkomponens
             avg_u10=(
                 "u10",
                 "mean",
             ),
 
-            # Napi átlagos V komponens.
+            # Napi átlagos V szélkomponens
             avg_v10=(
                 "v10",
                 "mean",
             ),
 
-
-            # ------------------------------------------------
-            # FELSZÍNI LÉGNYOMÁS
-            # ------------------------------------------------
-
-            # Napi átlagos felszíni légnyomás.
+            # Napi átlagos felszíni légnyomás
             avg_surface_pressure_pa=(
                 "sp",
                 "mean",
-            ),
-
-
-            # ------------------------------------------------
-            # VALIDÁCIÓ
-            # ------------------------------------------------
-
-            # Minden nap/rácspont kombinációhoz
-            # pontosan 24 Silver rekordot várunk.
-            hour_count=(
-                "valid_time",
-                "count",
             ),
         )
     )
 
 
-    # --------------------------------------------------------
-    # RENDEZÉS
+     # --------------------------------------------------------
+    # Rendezés
     # --------------------------------------------------------
 
     gold_grid_df = (
@@ -344,7 +283,7 @@ def create_gold_grid(
 
 
     # --------------------------------------------------------
-    # KEREKÍTÉS
+    # Kerekítés
     # --------------------------------------------------------
 
     numeric_columns = [
@@ -370,37 +309,43 @@ def create_gold_grid(
 
 
 # ------------------------------------------------------------
-# 4. GOLD GRID VALIDÁLÁSA
+# 6. GOLD GRID VALIDÁLÁSA
 # ------------------------------------------------------------
 
 def validate_gold_grid(
     gold_grid_df: pd.DataFrame,
     silver_df: pd.DataFrame,
+    year: int,
 ) -> None:
     """
-    Ellenőrzi a teljes Dolomitok
-    napi rácspontos Gold datasetjét.
+    Ellenőrzi az éves napi Gold Grid datasetet.
 
     Vizsgáljuk:
-      - napok számát,
-      - rácspontok számát,
-      - teljes rekordszámot,
-      - napi 24 órás teljességet,
-      - hiányzó értékeket,
-      - duplikált date/lat/lon rekordokat.
+
+      - napok számát
+      - rácspontok számát
+      - Gold rekordok számát
+      - Silver -> Gold konzisztenciát
+      - első és utolsó napot
+      - hiányzó értékeket
+      - duplikált rekordokat
+      - negatív csapadékot
     """
 
-
     # --------------------------------------------------------
-    # Napok száma
+    # Várt napok száma
     # --------------------------------------------------------
 
     expected_days = (
         366
-        if calendar.isleap(YEAR)
+        if calendar.isleap(year)
         else 365
     )
 
+
+    # --------------------------------------------------------
+    # Egyedi napok
+    # --------------------------------------------------------
 
     unique_days = (
         gold_grid_df["date"]
@@ -421,9 +366,8 @@ def validate_gold_grid(
     # Rácspontok száma
     # --------------------------------------------------------
 
-    # Dinamikusan számoljuk a Silverből.
     grid_points = (
-        silver_df[
+        gold_grid_df[
             [
                 "latitude",
                 "longitude",
@@ -434,69 +378,99 @@ def validate_gold_grid(
     )
 
 
-    # A jelenlegi Dolomitok bounding boxnál
-    # pontosan 50 rácspontot várunk.
-    expected_grid_points = 50
-
-
-    if grid_points != expected_grid_points:
+    if grid_points != EXPECTED_GRID_POINTS:
 
         raise ValueError(
-            f"Hibás Silver rácspontszám: "
+            f"Hibás rácspontszám: "
             f"{grid_points} "
-            f"(várt: {expected_grid_points})"
+            f"(várt: {EXPECTED_GRID_POINTS})"
         )
 
 
     # --------------------------------------------------------
-    # Várt teljes Gold rekordszám
+    # Várt Gold rekordszám
     # --------------------------------------------------------
 
-    expected_rows = (
+    expected_gold_rows = (
         expected_days
-        * expected_grid_points
+        * EXPECTED_GRID_POINTS
     )
 
 
-    if len(gold_grid_df) != expected_rows:
+    if len(gold_grid_df) != expected_gold_rows:
 
         raise ValueError(
             f"Hibás Gold Grid rekordszám: "
             f"{len(gold_grid_df):,} "
-            f"(várt: {expected_rows:,})"
+            f"(várt: {expected_gold_rows:,})"
         )
 
 
     # --------------------------------------------------------
-    # 24 órás teljesség
+    # Silver rekordszám konzisztencia
     # --------------------------------------------------------
 
-    invalid_hour_counts = gold_grid_df[
-        gold_grid_df["hour_count"] != 24
-    ]
+    expected_silver_rows = (
+        expected_days
+        * 24
+        * EXPECTED_GRID_POINTS
+    )
 
 
-    if not invalid_hour_counts.empty:
-
-        print()
-        print(
-            "Nem teljes rácspont-napok:"
-        )
-
-        print(
-            invalid_hour_counts[
-                [
-                    "date",
-                    "latitude",
-                    "longitude",
-                    "hour_count",
-                ]
-            ]
-        )
+    if len(silver_df) != expected_silver_rows:
 
         raise ValueError(
-            "Nem minden napi rácspontos "
-            "Gold rekord készült 24 órás adatból."
+            f"Hibás bemeneti Silver rekordszám: "
+            f"{len(silver_df):,} "
+            f"(várt: {expected_silver_rows:,})"
+        )
+
+
+    # --------------------------------------------------------
+    # Első nap
+    # --------------------------------------------------------
+
+    expected_start = pd.Timestamp(
+        f"{year}-01-01"
+    ).date()
+
+
+    actual_start = (
+        gold_grid_df["date"]
+        .min()
+    )
+
+
+    if actual_start != expected_start:
+
+        raise ValueError(
+            f"Hibás első nap: "
+            f"{actual_start} "
+            f"(várt: {expected_start})"
+        )
+
+
+    # --------------------------------------------------------
+    # Utolsó nap
+    # --------------------------------------------------------
+
+    expected_end = pd.Timestamp(
+        f"{year}-12-31"
+    ).date()
+
+
+    actual_end = (
+        gold_grid_df["date"]
+        .max()
+    )
+
+
+    if actual_end != expected_end:
+
+        raise ValueError(
+            f"Hibás utolsó nap: "
+            f"{actual_end} "
+            f"(várt: {expected_end})"
         )
 
 
@@ -546,21 +520,66 @@ def validate_gold_grid(
         )
 
 
+    # --------------------------------------------------------
+    # Negatív csapadék sanity check
+    # --------------------------------------------------------
+
+    negative_precipitation = (
+        gold_grid_df[
+            "daily_precipitation_mm"
+        ]
+        < 0
+    ).sum()
+
+
+    if negative_precipitation > 0:
+
+        raise ValueError(
+            f"{negative_precipitation} Gold rekordnál "
+            f"negatív napi csapadék található."
+        )
+
+
 # ------------------------------------------------------------
-# 5. MAIN
+# 7. MAIN
 # ------------------------------------------------------------
 
 def main() -> None:
     """
-    A teljes Dolomitok 2025-ös
-    napi Gold Grid pipeline futtatása.
+    A kiválasztott év teljes Dolomitok
+    napi Gold Grid pipeline-jának futtatása.
     """
 
+    # --------------------------------------------------------
+    # Argumentumok
+    # --------------------------------------------------------
+
+    args = parse_arguments()
+
+    year = args.year
+
+
+    # --------------------------------------------------------
+    # Útvonalak
+    # --------------------------------------------------------
+
+    silver_input = get_silver_input(
+        year
+    )
+
+    gold_output = get_gold_output(
+        year
+    )
+
+
+    # --------------------------------------------------------
+    # Fejléc
+    # --------------------------------------------------------
 
     print()
     print("============================================")
     print(
-        f"ERA5 DOLOMITOK NAPI GOLD GRID – {YEAR}"
+        f"ERA5 DOLOMITOK NAPI GOLD GRID – {year}"
     )
     print("============================================")
     print()
@@ -570,7 +589,9 @@ def main() -> None:
     # Silver betöltése
     # --------------------------------------------------------
 
-    silver_df = load_silver()
+    silver_df = load_silver(
+        silver_input
+    )
 
 
     # --------------------------------------------------------
@@ -589,11 +610,12 @@ def main() -> None:
     validate_gold_grid(
         gold_grid_df,
         silver_df,
+        year,
     )
 
 
     # --------------------------------------------------------
-    # Kimeneti mappa biztosítása
+    # Kimeneti mappa
     # --------------------------------------------------------
 
     YEARLY_DIR.mkdir(
@@ -607,13 +629,13 @@ def main() -> None:
     # --------------------------------------------------------
 
     gold_grid_df.to_parquet(
-        GOLD_GRID_OUTPUT,
+        gold_output,
         index=False,
     )
 
 
     # --------------------------------------------------------
-    # ÖSSZEFOGLALÓ
+    # Összefoglaló
     # --------------------------------------------------------
 
     unique_days = (
@@ -642,7 +664,7 @@ def main() -> None:
 
     print(
         f"Év: "
-        f"{YEAR}"
+        f"{year}"
     )
 
 
@@ -684,7 +706,7 @@ def main() -> None:
 
     print(
         f"Kimenet: "
-        f"{GOLD_GRID_OUTPUT}"
+        f"{gold_output}"
     )
 
 
@@ -693,7 +715,7 @@ def main() -> None:
 
 
 # ------------------------------------------------------------
-# 6. SCRIPT BELÉPÉSI PONT
+# 8. SCRIPT BELÉPÉSI PONT
 # ------------------------------------------------------------
 
 if __name__ == "__main__":

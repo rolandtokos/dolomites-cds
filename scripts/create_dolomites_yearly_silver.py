@@ -1,126 +1,48 @@
 # ------------------------------------------------------------
 # ERA5 ÉVES SILVER DATASET KÉSZÍTÉSE
-# TELJES DOLOMITOK RÉGIÓ – 2025
+# TELJES DOLOMITOK RÉGIÓ – PARAMÉTEREZHETŐ ÉV
 # ------------------------------------------------------------
 #
-# Ez a script a teljes Dolomitok régió
-# havi ERA5 NetCDF fájljaiból
-# egyetlen éves Silver Parquet datasetet készít.
+# Példa:
 #
+#   python scripts/create_dolomites_yearly_silver.py --year 1976
 #
-# Bemeneti adatok:
+# Bemenet:
 #
 #   era5_monthly_dolomites/
-#       2025_01/
+#       1976_01/
 #           data_stream-oper_stepType-instant.nc
 #           data_stream-oper_stepType-accum.nc
-#
-#       2025_02/
-#           ...
-#
 #       ...
-#
-#       2025_12/
-#
+#       1976_12/
 #
 # Kimenet:
 #
 #   data/processed/yearly/
-#       silver_era5_dolomites_hourly_grid_2025.parquet
+#       silver_era5_dolomites_hourly_grid_1976.parquet
 #
-#
-# Várt struktúra:
-#
-#   365 nap
-#   × 24 óra
-#   × 50 ERA5 rácspont
-#
-#   = 438 000 rekord
-#
-#
-# Egy Silver rekord jelentése:
-#
-#   egy adott időpont
-#   + latitude
-#   + longitude
-#   + meteorológiai változók
-#
-#
-# Változók:
-#
-#   t2m_c
-#       2 méteres hőmérséklet Celsius-fokban
-#
-#   sp
-#       felszíni légnyomás Pascalban
-#
-#   u10
-#       10 méteres szél U komponense
-#
-#   v10
-#       10 méteres szél V komponense
-#
-#   wind_speed_10m
-#       számított 10 méteres szélsebesség
-#
-#   tp_mm
-#       órás csapadék milliméterben
-#
-#
-# FONTOS:
-#
-# Ez a fájl NEM írja felül a korábbi,
-# kisebb 25 pontos tesztterület Silver datasetjét.
-#
-# A teljes Dolomitok dataset külön néven kerül mentésre.
-#
+# A script:
+#   - feldolgozza az adott év 12 hónapját,
+#   - Kelvinből Celsius-fokot számol,
+#   - méterből milliméter csapadékot számol,
+#   - kiszámítja a 10 m-es szélsebességet,
+#   - éves Silver Parquet datasetet készít,
+#   - validálja az elkészült adatokat.
 # ------------------------------------------------------------
 
-
-# ------------------------------------------------------------
-# IMPORTOK
-# ------------------------------------------------------------
-
-
-# Pathlib:
-# Fájl- és mappaútvonalak kezelésére használjuk.
 from pathlib import Path
-
-
-# Calendar:
-# Az év napjainak számához használjuk.
+import argparse
 import calendar
 
-
-# Pandas:
-# DataFrame kezeléshez,
-# összefűzéshez és Parquet mentéshez használjuk.
-import pandas as pd
-
-
-# Xarray:
-# ERA5 NetCDF fájlok beolvasására használjuk.
-import xarray as xr
-
-
-# NumPy:
-# A szélsebesség kiszámításához használjuk.
 import numpy as np
-
-
-# tqdm:
-# A havi feldolgozás progress kijelzésére használjuk.
+import pandas as pd
+import xarray as xr
 from tqdm import tqdm
 
 
 # ------------------------------------------------------------
 # 1. ALAPBEÁLLÍTÁSOK
 # ------------------------------------------------------------
-
-
-# Feldolgozandó év.
-YEAR = 2025
-
 
 # A teljes Dolomitok havi NetCDF adatainak gyökérmappája.
 MONTHLY_DIR = Path(
@@ -134,35 +56,83 @@ YEARLY_OUTPUT_DIR = Path(
 )
 
 
-# A teljes Dolomitok éves Silver Parquet kimenete.
-SILVER_OUTPUT = (
-    YEARLY_OUTPUT_DIR
-    / f"silver_era5_dolomites_hourly_grid_{YEAR}.parquet"
-)
+# A jelenlegi Dolomitok bounding box
+# 5 latitude × 10 longitude = 50 ERA5 rácspont.
+EXPECTED_GRID_POINTS = 50
 
 
 # ------------------------------------------------------------
-# 2. HAVI ERA5 ADAT FELDOLGOZÁSA
+# 2. PARANCSSORI ARGUMENTUMOK
+# ------------------------------------------------------------
+
+def parse_arguments() -> argparse.Namespace:
+    """
+    Feldolgozza a parancssori argumentumokat.
+
+    Kötelező argumentum:
+
+        --year
+
+    Példa:
+
+        python scripts/create_dolomites_yearly_silver.py --year 1976
+    """
+
+    parser = argparse.ArgumentParser(
+        description="ERA5 Dolomitok éves Silver dataset készítése"
+    )
+
+    parser.add_argument(
+        "--year",
+        type=int,
+        required=True,
+        help="A feldolgozandó év, például: 1976",
+    )
+
+    return parser.parse_args()
+
+
+# ------------------------------------------------------------
+# 3. KIMENETI ÚTVONAL
+# ------------------------------------------------------------
+
+def get_silver_output(
+    year: int,
+) -> Path:
+    """
+    Visszaadja az adott évhez tartozó
+    Silver Parquet kimeneti útvonalat.
+    """
+
+    return (
+        YEARLY_OUTPUT_DIR
+        / f"silver_era5_dolomites_hourly_grid_{year}.parquet"
+    )
+
+
+# ------------------------------------------------------------
+# 4. HAVI ERA5 ADAT FELDOLGOZÁSA
 # ------------------------------------------------------------
 
 def process_month(
+    year: int,
     month: int,
 ) -> pd.DataFrame:
     """
     Beolvassa és Silver formátumra alakítja
-    az adott hónap ERA5 NetCDF adatait.
+    az adott év adott hónapjának ERA5 NetCDF adatait.
 
     Az instant és accumulated NetCDF fájlokat
     valid_time / latitude / longitude koordináták mentén
     összeilleszti.
 
     Ezután:
-      - Kelvin -> Celsius konverzió történik,
-      - méter -> milliméter csapadékkonverzió,
-      - kiszámítjuk a szélsebességet,
-      - pandas DataFrame készül.
-    """
 
+      - Kelvin -> Celsius konverzió
+      - méter -> milliméter csapadékkonverzió
+      - szélsebesség számítása
+      - pandas DataFrame készítése
+    """
 
     # --------------------------------------------------------
     # Havi mappa
@@ -170,26 +140,21 @@ def process_month(
 
     # Példa:
     #
-    #   era5_monthly_dolomites/2025_01/
+    #   era5_monthly_dolomites/1976_01/
     month_dir = (
         MONTHLY_DIR
-        / f"{YEAR}_{month:02d}"
+        / f"{year}_{month:02d}"
     )
 
 
     # --------------------------------------------------------
-    # Instant NetCDF
+    # NetCDF fájlok
     # --------------------------------------------------------
 
     instant_file = (
         month_dir
         / "data_stream-oper_stepType-instant.nc"
     )
-
-
-    # --------------------------------------------------------
-    # Accumulated NetCDF
-    # --------------------------------------------------------
 
     accum_file = (
         month_dir
@@ -217,199 +182,202 @@ def process_month(
         )
 
 
-    # --------------------------------------------------------
-    # NetCDF fájlok megnyitása
-    # --------------------------------------------------------
-
-    # Instant változók:
-    #
-    #   t2m
-    #   sp
-    #   u10
-    #   v10
-    instant_ds = xr.open_dataset(
-        instant_file,
-        engine="netcdf4",
-    )
+    # A finally blokk miatt akkor is lezárjuk a dataseteket,
+    # ha feldolgozás közben hiba történik.
+    instant_ds = None
+    accum_ds = None
+    merged_ds = None
 
 
-    # Accumulated változó:
-    #
-    #   tp
-    accum_ds = xr.open_dataset(
-        accum_file,
-        engine="netcdf4",
-    )
+    try:
 
+        # ----------------------------------------------------
+        # NetCDF fájlok megnyitása
+        # ----------------------------------------------------
 
-    # --------------------------------------------------------
-    # Datasetek összeillesztése
-    # --------------------------------------------------------
-
-    # A két dataset azonos:
-    #
-    #   valid_time
-    #   latitude
-    #   longitude
-    #
-    # rácson található,
-    # ezért xarray merge használható.
-    merged_ds = xr.merge(
-        [
-            instant_ds,
-            accum_ds,
-        ],
-        compat="override",
-    )
-
-
-    # --------------------------------------------------------
-    # DataFrame konverzió
-    # --------------------------------------------------------
-
-    # Az xarray tér-idő rácsot
-    # táblázatos pandas formára alakítjuk.
-    df = (
-        merged_ds
-        .to_dataframe()
-        .reset_index()
-    )
-
-
-    # --------------------------------------------------------
-    # Hőmérséklet konverzió
-    # --------------------------------------------------------
-
-    # ERA5 t2m egység:
-    #
-    #   Kelvin
-    #
-    # Celsius:
-    #
-    #   °C = K - 273.15
-    df["t2m_c"] = (
-        df["t2m"]
-        - 273.15
-    )
-
-
-    # --------------------------------------------------------
-    # Csapadék konverzió
-    # --------------------------------------------------------
-
-    # ERA5 total precipitation alapegysége:
-    #
-    #   méter vízoszlop
-    #
-    # Milliméter:
-    #
-    #   1 m = 1000 mm
-    df["tp_mm"] = (
-        df["tp"]
-        * 1000.0
-    )
-
-
-    # --------------------------------------------------------
-    # Szélsebesség számítása
-    # --------------------------------------------------------
-
-    # A 10 méteres szélsebességet
-    # az U és V komponensekből számítjuk:
-    #
-    #   sqrt(u^2 + v^2)
-    df["wind_speed_10m"] = np.sqrt(
-        df["u10"] ** 2
-        + df["v10"] ** 2
-    )
-
-
-    # --------------------------------------------------------
-    # Időbélyeg normalizálása
-    # --------------------------------------------------------
-
-    # A valid_time oszlopot
-    # egységes UTC datetime formátumra alakítjuk.
-    df["valid_time"] = pd.to_datetime(
-        df["valid_time"],
-        utc=True,
-    )
-
-
-    # --------------------------------------------------------
-    # Csak a szükséges Silver oszlopokat tartjuk meg
-    # --------------------------------------------------------
-
-    silver_columns = [
-        "valid_time",
-        "latitude",
-        "longitude",
-        "t2m_c",
-        "sp",
-        "u10",
-        "v10",
-        "wind_speed_10m",
-        "tp_mm",
-    ]
-
-
-    df = df[
-        silver_columns
-    ]
-
-
-    # --------------------------------------------------------
-    # Rendezés
-    # --------------------------------------------------------
-
-    # Stabil sorrend:
-    #
-    #   idő
-    #   latitude
-    #   longitude
-    df = (
-        df
-        .sort_values(
-            by=[
-                "valid_time",
-                "latitude",
-                "longitude",
-            ]
+        instant_ds = xr.open_dataset(
+            instant_file,
+            engine="netcdf4",
         )
-        .reset_index(
-            drop=True
+
+        accum_ds = xr.open_dataset(
+            accum_file,
+            engine="netcdf4",
         )
-    )
 
 
-    # --------------------------------------------------------
-    # NetCDF fájlok lezárása
-    # --------------------------------------------------------
+        # ----------------------------------------------------
+        # Datasetek összeillesztése
+        # ----------------------------------------------------
 
-    # Fontos, hogy minden hónap után
-    # felszabadítsuk a fájlhandle-öket és memóriát.
-    merged_ds.close()
-    instant_ds.close()
-    accum_ds.close()
+        merged_ds = xr.merge(
+            [
+                instant_ds,
+                accum_ds,
+            ],
+            compat="override",
+        )
 
 
-    return df
+        # ----------------------------------------------------
+        # DataFrame konverzió
+        # ----------------------------------------------------
+
+        df = (
+            merged_ds
+            .to_dataframe()
+            .reset_index()
+        )
+
+
+        # ----------------------------------------------------
+        # Kötelező ERA5 mezők ellenőrzése
+        # ----------------------------------------------------
+
+        required_columns = {
+            "valid_time",
+            "latitude",
+            "longitude",
+            "t2m",
+            "sp",
+            "u10",
+            "v10",
+            "tp",
+        }
+
+
+        missing_columns = (
+            required_columns
+            - set(df.columns)
+        )
+
+
+        if missing_columns:
+
+            raise ValueError(
+                "Hiányzó ERA5 mezők: "
+                + ", ".join(
+                    sorted(missing_columns)
+                )
+            )
+
+
+        # ----------------------------------------------------
+        # Hőmérséklet
+        # Kelvin -> Celsius
+        # ----------------------------------------------------
+
+        df["t2m_c"] = (
+            df["t2m"]
+            - 273.15
+        )
+
+
+        # ----------------------------------------------------
+        # Csapadék
+        # méter -> milliméter
+        # ----------------------------------------------------
+
+        df["tp_mm"] = (
+            df["tp"]
+            * 1000.0
+        )
+
+
+        # ----------------------------------------------------
+        # 10 méteres szélsebesség
+        # sqrt(u² + v²)
+        # ----------------------------------------------------
+
+        df["wind_speed_10m"] = np.sqrt(
+            df["u10"] ** 2
+            + df["v10"] ** 2
+        )
+
+
+        # ----------------------------------------------------
+        # Időbélyeg UTC normalizálása
+        # ----------------------------------------------------
+
+        df["valid_time"] = pd.to_datetime(
+            df["valid_time"],
+            utc=True,
+        )
+
+
+        # ----------------------------------------------------
+        # Silver oszlopok
+        # ----------------------------------------------------
+
+        silver_columns = [
+            "valid_time",
+            "latitude",
+            "longitude",
+            "t2m_c",
+            "sp",
+            "u10",
+            "v10",
+            "wind_speed_10m",
+            "tp_mm",
+        ]
+
+
+        df = df[
+            silver_columns
+        ]
+
+
+        # ----------------------------------------------------
+        # Rendezés
+        # ----------------------------------------------------
+
+        df = (
+            df
+            .sort_values(
+                by=[
+                    "valid_time",
+                    "latitude",
+                    "longitude",
+                ]
+            )
+            .reset_index(
+                drop=True
+            )
+        )
+
+
+        return df
+
+
+    finally:
+
+        # ----------------------------------------------------
+        # NetCDF fájlok lezárása
+        # ----------------------------------------------------
+
+        if merged_ds is not None:
+            merged_ds.close()
+
+        if instant_ds is not None:
+            instant_ds.close()
+
+        if accum_ds is not None:
+            accum_ds.close()
 
 
 # ------------------------------------------------------------
-# 3. TELJES ÉVES SILVER DATASET KÉSZÍTÉSE
+# 5. TELJES ÉVES SILVER DATASET KÉSZÍTÉSE
 # ------------------------------------------------------------
 
-def create_yearly_silver() -> pd.DataFrame:
+def create_yearly_silver(
+    year: int,
+) -> pd.DataFrame:
     """
-    Feldolgozza mind a 12 hónapot,
+    Feldolgozza az adott év mind a 12 hónapját,
     majd egyetlen éves Silver DataFrame-be
     fűzi össze őket.
     """
 
-
-    # Minden havi DataFrame
-    # ebbe a listába kerül.
     monthly_frames = []
 
 
@@ -419,25 +387,22 @@ def create_yearly_silver() -> pd.DataFrame:
 
     for month in tqdm(
         range(1, 13),
-        desc=f"ERA5 Dolomitok Silver feldolgozás – {YEAR}",
+        desc=f"ERA5 Dolomitok Silver feldolgozás – {year}",
         unit="hónap",
     ):
 
-        # Aktuális hónap feldolgozása.
         month_df = process_month(
-            month
+            year,
+            month,
         )
 
-
-        # A havi Silver datasetet
-        # hozzáadjuk a listához.
         monthly_frames.append(
             month_df
         )
 
 
     # --------------------------------------------------------
-    # Havi adatok összefűzése
+    # Havi DataFrame-ek összefűzése
     # --------------------------------------------------------
 
     yearly_df = pd.concat(
@@ -469,24 +434,25 @@ def create_yearly_silver() -> pd.DataFrame:
 
 
 # ------------------------------------------------------------
-# 4. ÉVES SILVER DATASET VALIDÁLÁSA
+# 6. ÉVES SILVER DATASET VALIDÁLÁSA
 # ------------------------------------------------------------
 
 def validate_yearly_silver(
     df: pd.DataFrame,
+    year: int,
 ) -> None:
     """
     Ellenőrzi a teljes éves Dolomitok Silver datasetet.
 
     Vizsgáljuk:
-      - napok számát,
-      - rácspontok számát,
-      - teljes rekordszámot,
-      - időintervallumot,
-      - hiányzó értékeket,
-      - duplikált tér-idő rekordokat.
-    """
 
+      - napok számát
+      - rácspontok számát
+      - teljes rekordszámot
+      - első és utolsó időpontot
+      - hiányzó értékeket
+      - duplikált tér-idő rekordokat
+    """
 
     # --------------------------------------------------------
     # Várt napok száma
@@ -494,13 +460,13 @@ def validate_yearly_silver(
 
     expected_days = (
         366
-        if calendar.isleap(YEAR)
+        if calendar.isleap(year)
         else 365
     )
 
 
     # --------------------------------------------------------
-    # Egyedi napok
+    # Egyedi napok száma
     # --------------------------------------------------------
 
     unique_days = (
@@ -535,17 +501,12 @@ def validate_yearly_silver(
     )
 
 
-    # A jelenlegi teljes Dolomitok bounding box esetén
-    # 5 latitude × 10 longitude = 50 pontot várunk.
-    expected_grid_points = 50
-
-
-    if grid_points != expected_grid_points:
+    if grid_points != EXPECTED_GRID_POINTS:
 
         raise ValueError(
             f"Hibás rácspontszám: "
             f"{grid_points} "
-            f"(várt: {expected_grid_points})"
+            f"(várt: {EXPECTED_GRID_POINTS})"
         )
 
 
@@ -556,7 +517,7 @@ def validate_yearly_silver(
     expected_rows = (
         expected_days
         * 24
-        * expected_grid_points
+        * EXPECTED_GRID_POINTS
     )
 
 
@@ -615,31 +576,104 @@ def validate_yearly_silver(
         )
 
 
+    # --------------------------------------------------------
+    # Első időpont ellenőrzése
+    # --------------------------------------------------------
+
+    expected_start = pd.Timestamp(
+        f"{year}-01-01 00:00:00",
+        tz="UTC",
+    )
+
+
+    actual_start = (
+        df["valid_time"]
+        .min()
+    )
+
+
+    if actual_start != expected_start:
+
+        raise ValueError(
+            f"Hibás első időpont: "
+            f"{actual_start} "
+            f"(várt: {expected_start})"
+        )
+
+
+    # --------------------------------------------------------
+    # Utolsó időpont ellenőrzése
+    # --------------------------------------------------------
+
+    expected_end = pd.Timestamp(
+        f"{year}-12-31 23:00:00",
+        tz="UTC",
+    )
+
+
+    actual_end = (
+        df["valid_time"]
+        .max()
+    )
+
+
+    if actual_end != expected_end:
+
+        raise ValueError(
+            f"Hibás utolsó időpont: "
+            f"{actual_end} "
+            f"(várt: {expected_end})"
+        )
+
+
 # ------------------------------------------------------------
-# 5. MAIN
+# 7. MAIN
 # ------------------------------------------------------------
 
 def main() -> None:
     """
-    A teljes 2025-ös Dolomitok
-    éves Silver pipeline futtatása.
+    A kiválasztott év teljes Dolomitok
+    éves Silver pipeline-jának futtatása.
     """
 
+    # --------------------------------------------------------
+    # Argumentumok
+    # --------------------------------------------------------
+
+    args = parse_arguments()
+
+    year = args.year
+
+
+    # --------------------------------------------------------
+    # Kimeneti fájl
+    # --------------------------------------------------------
+
+    silver_output = get_silver_output(
+        year
+    )
+
+
+    # --------------------------------------------------------
+    # Fejléc
+    # --------------------------------------------------------
 
     print()
     print("============================================")
     print(
-        f"ERA5 DOLOMITOK ÉVES SILVER – {YEAR}"
+        f"ERA5 DOLOMITOK ÉVES SILVER – {year}"
     )
     print("============================================")
     print()
 
 
     # --------------------------------------------------------
-    # Éves dataset elkészítése
+    # Éves Silver elkészítése
     # --------------------------------------------------------
 
-    yearly_df = create_yearly_silver()
+    yearly_df = create_yearly_silver(
+        year
+    )
 
 
     # --------------------------------------------------------
@@ -647,7 +681,8 @@ def main() -> None:
     # --------------------------------------------------------
 
     validate_yearly_silver(
-        yearly_df
+        yearly_df,
+        year,
     )
 
 
@@ -666,7 +701,7 @@ def main() -> None:
     # --------------------------------------------------------
 
     yearly_df.to_parquet(
-        SILVER_OUTPUT,
+        silver_output,
         index=False,
     )
 
@@ -695,7 +730,7 @@ def main() -> None:
 
 
     # --------------------------------------------------------
-    # Kimenet
+    # Eredmény
     # --------------------------------------------------------
 
     print()
@@ -706,7 +741,7 @@ def main() -> None:
 
     print(
         f"Év: "
-        f"{YEAR}"
+        f"{year}"
     )
 
 
@@ -742,7 +777,7 @@ def main() -> None:
 
     print(
         f"Kimenet: "
-        f"{SILVER_OUTPUT}"
+        f"{silver_output}"
     )
 
 
@@ -751,10 +786,8 @@ def main() -> None:
 
 
 # ------------------------------------------------------------
-# 6. SCRIPT BELÉPÉSI PONT
+# 8. SCRIPT BELÉPÉSI PONT
 # ------------------------------------------------------------
 
-# A main() csak akkor fut le,
-# ha ezt a fájlt közvetlenül indítjuk.
 if __name__ == "__main__":
     main()

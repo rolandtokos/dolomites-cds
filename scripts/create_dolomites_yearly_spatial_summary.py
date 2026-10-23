@@ -1,35 +1,24 @@
 # ------------------------------------------------------------
 # ERA5 ÉVES TÉRBELI ÖSSZEFOGLALÓ
-# TELJES DOLOMITOK RÉGIÓ – 2025
+# TELJES DOLOMITOK RÉGIÓ – PARAMÉTEREZHETŐ ÉV
 # ------------------------------------------------------------
 #
-# Ez a script a teljes Dolomitok régió
-# napi rácspontos Gold datasetjéből
-# éves térbeli összefoglaló datasetet készít.
+# Példa:
 #
+#   python scripts/create_dolomites_yearly_spatial_summary.py --year 1976
 #
 # Bemenet:
 #
 #   data/processed/yearly/
-#       gold_era5_dolomites_daily_grid_2025.parquet
-#
+#       gold_era5_dolomites_daily_grid_1976.parquet
 #
 # Kimenetek:
 #
 #   data/processed/yearly/
-#       gold_era5_dolomites_spatial_summary_2025.parquet
+#       gold_era5_dolomites_spatial_summary_1976.parquet
 #
 #   data/processed/yearly/
-#       gold_era5_dolomites_spatial_summary_2025.csv
-#
-#
-# A bemeneti Gold Grid:
-#
-#   365 nap
-#   × 50 ERA5 rácspont
-#
-#   = 18 250 rekord
-#
+#       gold_era5_dolomites_spatial_summary_1976.csv
 #
 # Az éves spatial summary:
 #
@@ -38,72 +27,14 @@
 #
 #   = 50 rekord
 #
-#
-# Minden rekord egy ERA5 rácspont teljes
-# 2025-ös meteorológiai összefoglalóját tartalmazza.
-#
-#
-# Például:
-#
-#   latitude
-#   longitude
-#   annual_avg_temp_c
-#   annual_min_temp_c
-#   annual_max_temp_c
-#   annual_total_precipitation_mm
-#   max_daily_precipitation_mm
-#   annual_avg_wind_speed_10m
-#   annual_max_wind_speed_10m
-#   annual_avg_surface_pressure_pa
-#   day_count
-#
-#
-# Ez a dataset lesz különösen hasznos:
-#
-#   - éves hőmérsékleti térképhez,
-#   - éves csapadéktérképhez,
-#   - térbeli összehasonlításhoz,
-#   - későbbi GIS / GEE vizualizációhoz,
-#   - többéves trendvizsgálathoz.
-#
-#
-# FONTOS:
-#
-# Az annual_total_precipitation_mm
-# a napi csapadékösszegek ÉVES ÖSSZEGE.
-#
-# Tehát:
-#
-#   órás tp_mm
-#       ↓ SUM
-#   napi csapadék
-#       ↓ SUM
-#   éves csapadék
-#
+# Minden rekord egy ERA5 rácspont teljes éves
+# meteorológiai összefoglalóját tartalmazza.
 # ------------------------------------------------------------
 
-
-# ------------------------------------------------------------
-# IMPORTOK
-# ------------------------------------------------------------
-
-
-# Pathlib:
-# Fájl- és mappaútvonalak kezelésére használjuk.
 from pathlib import Path
-
-
-# Calendar:
-# Az adott év várható napszámának
-# automatikus meghatározására használjuk.
+import argparse
 import calendar
 
-
-# Pandas:
-# A Gold Grid Parquet beolvasására,
-# aggregációra,
-# validációra
-# és Parquet / CSV mentésre használjuk.
 import pandas as pd
 
 
@@ -111,92 +42,121 @@ import pandas as pd
 # 1. ALAPBEÁLLÍTÁSOK
 # ------------------------------------------------------------
 
-
-# Feldolgozandó év.
-YEAR = 2025
-
-
-# ------------------------------------------------------------
-# Feldolgozott éves adatok mappája
-# ------------------------------------------------------------
-
 YEARLY_DIR = Path(
     "data/processed/yearly"
 )
 
 
-# ------------------------------------------------------------
-# Bemeneti napi Gold Grid
-# ------------------------------------------------------------
-
-GOLD_GRID_INPUT = (
-    YEARLY_DIR
-    / f"gold_era5_dolomites_daily_grid_{YEAR}.parquet"
-)
+# A jelenlegi Dolomitok bounding box:
+# 5 latitude × 10 longitude = 50 rácspont.
+EXPECTED_GRID_POINTS = 50
 
 
 # ------------------------------------------------------------
-# Kimeneti Parquet
+# 2. PARANCSSORI ARGUMENTUMOK
 # ------------------------------------------------------------
 
-SPATIAL_SUMMARY_PARQUET = (
-    YEARLY_DIR
-    / f"gold_era5_dolomites_spatial_summary_{YEAR}.parquet"
-)
+def parse_arguments() -> argparse.Namespace:
+    """
+    Feldolgozza a parancssori argumentumokat.
+
+    Kötelező argumentum:
+
+        --year
+
+    Példa:
+
+        python scripts/create_dolomites_yearly_spatial_summary.py --year 1976
+    """
+
+    parser = argparse.ArgumentParser(
+        description="ERA5 Dolomitok éves térbeli összefoglaló készítése"
+    )
+
+    parser.add_argument(
+        "--year",
+        type=int,
+        required=True,
+        help="A feldolgozandó év, például: 1976",
+    )
+
+    return parser.parse_args()
 
 
 # ------------------------------------------------------------
-# Kimeneti CSV
+# 3. ÚTVONALAK
 # ------------------------------------------------------------
 
-# CSV-t is készítünk,
-# mert ezt később egyszerűen meg lehet nyitni:
-#
-#   - Excelben,
-#   - LibreOffice Calcban,
-#   - GIS programokban,
-#   - illetve könnyen megvizsgálható kézzel is.
-SPATIAL_SUMMARY_CSV = (
-    YEARLY_DIR
-    / f"gold_era5_dolomites_spatial_summary_{YEAR}.csv"
-)
+def get_gold_grid_input(
+    year: int,
+) -> Path:
+    """
+    Visszaadja az adott év napi Gold Grid
+    datasetjének útvonalát.
+    """
+
+    return (
+        YEARLY_DIR
+        / f"gold_era5_dolomites_daily_grid_{year}.parquet"
+    )
+
+
+def get_spatial_summary_parquet(
+    year: int,
+) -> Path:
+    """
+    Visszaadja az adott év spatial summary
+    Parquet kimeneti útvonalát.
+    """
+
+    return (
+        YEARLY_DIR
+        / f"gold_era5_dolomites_spatial_summary_{year}.parquet"
+    )
+
+
+def get_spatial_summary_csv(
+    year: int,
+) -> Path:
+    """
+    Visszaadja az adott év spatial summary
+    CSV kimeneti útvonalát.
+    """
+
+    return (
+        YEARLY_DIR
+        / f"gold_era5_dolomites_spatial_summary_{year}.csv"
+    )
 
 
 # ------------------------------------------------------------
-# 2. GOLD GRID BETÖLTÉSE
+# 4. GOLD GRID BETÖLTÉSE
 # ------------------------------------------------------------
 
-def load_gold_grid() -> pd.DataFrame:
+def load_gold_grid(
+    gold_grid_input: Path,
+) -> pd.DataFrame:
     """
     Beolvassa a teljes Dolomitok
     napi rácspontos Gold datasetjét.
     """
 
-
-    # --------------------------------------------------------
-    # Fájl meglétének ellenőrzése
-    # --------------------------------------------------------
-
-    if not GOLD_GRID_INPUT.exists():
+    if not gold_grid_input.exists():
 
         raise FileNotFoundError(
             f"Hiányzó Gold Grid dataset: "
-            f"{GOLD_GRID_INPUT}"
+            f"{gold_grid_input}"
         )
 
 
     print(
         f"Gold Grid dataset beolvasása: "
-        f"{GOLD_GRID_INPUT}"
+        f"{gold_grid_input}"
     )
 
 
-    # --------------------------------------------------------
-    # Parquet beolvasása
-    # --------------------------------------------------------
-
     df = pd.read_parquet(
-        GOLD_GRID_INPUT
+        gold_grid_input
     )
 
 
@@ -210,7 +170,7 @@ def load_gold_grid() -> pd.DataFrame:
 
 
 # ------------------------------------------------------------
-# 3. ÉVES TÉRBELI ÖSSZEFOGLALÓ KÉSZÍTÉSE
+# 5. ÉVES TÉRBELI ÖSSZEFOGLALÓ KÉSZÍTÉSE
 # ------------------------------------------------------------
 
 def create_spatial_summary(
@@ -220,20 +180,7 @@ def create_spatial_summary(
     A napi rácspontos Gold datasetből
     rácspontonként egyetlen éves
     meteorológiai összefoglaló rekordot készít.
-
-    GroupBy kulcs:
-
-        latitude
-        longitude
-
-    Így minden ERA5 rácsponthoz
-    pontosan egy éves rekord keletkezik.
     """
-
-
-    # --------------------------------------------------------
-    # RÁCSPONTONKÉNTI ÉVES AGGREGÁCIÓ
-    # --------------------------------------------------------
 
     spatial_summary_df = (
         gold_grid_df
@@ -246,115 +193,46 @@ def create_spatial_summary(
         )
         .agg(
 
-            # ------------------------------------------------
-            # ÉVES ÁTLAGHŐMÉRSÉKLET
-            # ------------------------------------------------
-            #
-            # A napi átlaghőmérsékletek éves átlaga.
             annual_avg_temp_c=(
                 "avg_temp_c",
                 "mean",
             ),
 
-
-            # ------------------------------------------------
-            # ÉVES ABSZOLÚT MINIMUM HŐMÉRSÉKLET
-            # ------------------------------------------------
-            #
-            # A napi minimumok közül
-            # kiválasztjuk az év legalacsonyabb értékét.
             annual_min_temp_c=(
                 "min_temp_c",
                 "min",
             ),
 
-
-            # ------------------------------------------------
-            # ÉVES ABSZOLÚT MAXIMUM HŐMÉRSÉKLET
-            # ------------------------------------------------
-            #
-            # A napi maximumok közül
-            # kiválasztjuk az év legmagasabb értékét.
             annual_max_temp_c=(
                 "max_temp_c",
                 "max",
             ),
 
-
-            # ------------------------------------------------
-            # ÉVES TELJES CSAPADÉK
-            # ------------------------------------------------
-            #
-            # A napi csapadékösszegeket összeadjuk:
-            #
-            #   daily_precipitation_mm
-            #       ↓ SUM
-            #   annual_total_precipitation_mm
-            #
-            # Ez adja az adott ERA5 rácspont
-            # teljes 2025-ös csapadékösszegét.
             annual_total_precipitation_mm=(
                 "daily_precipitation_mm",
                 "sum",
             ),
 
-
-            # ------------------------------------------------
-            # LEGNAGYOBB NAPI CSAPADÉK
-            # ------------------------------------------------
-            #
-            # Megkeressük az év legcsapadékosabb napját
-            # az adott rácsponton.
             max_daily_precipitation_mm=(
                 "daily_precipitation_mm",
                 "max",
             ),
 
-
-            # ------------------------------------------------
-            # ÉVES ÁTLAGOS SZÉLSEBESSÉG
-            # ------------------------------------------------
-            #
-            # A napi átlagos szélsebességek
-            # éves átlagát számítjuk.
             annual_avg_wind_speed_10m=(
                 "avg_wind_speed_10m",
                 "mean",
             ),
 
-
-            # ------------------------------------------------
-            # ÉVES MAXIMUM SZÉLSEBESSÉG
-            # ------------------------------------------------
-            #
-            # A napi maximum szélsebességek
-            # legnagyobb éves értéke.
             annual_max_wind_speed_10m=(
                 "max_wind_speed_10m",
                 "max",
             ),
 
-
-            # ------------------------------------------------
-            # ÉVES ÁTLAGOS FELSZÍNI LÉGNYOMÁS
-            # ------------------------------------------------
-            #
-            # A napi átlagos felszíni légnyomások
-            # éves átlaga.
             annual_avg_surface_pressure_pa=(
                 "avg_surface_pressure_pa",
                 "mean",
             ),
 
-
-            # ------------------------------------------------
-            # NAPOK SZÁMA
-            # ------------------------------------------------
-            #
-            # Validációs mező.
-            #
-            # 2025-ben minden rácspontnál
-            # 365 rekordot várunk.
             day_count=(
                 "date",
                 "count",
@@ -364,11 +242,9 @@ def create_spatial_summary(
 
 
     # --------------------------------------------------------
-    # RENDEZÉS
+    # Rendezés
     # --------------------------------------------------------
 
-    # A datasetet koordináták szerint rendezzük,
-    # hogy determinisztikus és könnyen olvasható legyen.
     spatial_summary_df = (
         spatial_summary_df
         .sort_values(
@@ -384,14 +260,9 @@ def create_spatial_summary(
 
 
     # --------------------------------------------------------
-    # KEREKÍTÉS
+    # Kerekítés
     # --------------------------------------------------------
 
-    # A meteorológiai mezőket
-    # három tizedesjegyre kerekítjük.
-    #
-    # Ez megfelelő pontosságot tart meg,
-    # miközben az output átláthatóbb lesz.
     numeric_columns = [
         "annual_avg_temp_c",
         "annual_min_temp_c",
@@ -416,82 +287,52 @@ def create_spatial_summary(
 
 
 # ------------------------------------------------------------
-# 4. SPATIAL SUMMARY VALIDÁLÁSA
+# 6. SPATIAL SUMMARY VALIDÁLÁSA
 # ------------------------------------------------------------
 
 def validate_spatial_summary(
     spatial_summary_df: pd.DataFrame,
+    year: int,
 ) -> None:
     """
     Ellenőrzi az éves térbeli összefoglaló datasetet.
 
     Vizsgáljuk:
-      - rácspontok számát,
-      - teljes rekordszámot,
-      - napok számát minden rácspontnál,
-      - hiányzó értékeket,
-      - duplikált koordinátákat.
-    """
 
+      - rácspontok számát
+      - teljes rekordszámot
+      - napok számát minden rácspontnál
+      - hiányzó értékeket
+      - duplikált koordinátákat
+      - negatív csapadékot
+    """
 
     # --------------------------------------------------------
     # Várt napok száma
     # --------------------------------------------------------
 
-    # 2025 esetén 365,
-    # szökőév esetén automatikusan 366.
     expected_days = (
         366
-        if calendar.isleap(YEAR)
+        if calendar.isleap(year)
         else 365
     )
-
-
-    # --------------------------------------------------------
-    # Várt rácspontszám
-    # --------------------------------------------------------
-
-    # A jelenlegi Dolomitok bounding box:
-    #
-    #   latitude:
-    #
-    #       45.75
-    #       46.00
-    #       46.25
-    #       46.50
-    #       46.75
-    #
-    #   = 5 latitude érték
-    #
-    #
-    # longitude:
-    #
-    #       10.75
-    #       ...
-    #       13.00
-    #
-    #   = 10 longitude érték
-    #
-    #
-    # 5 × 10 = 50 ERA5 rácspont.
-    expected_grid_points = 50
 
 
     # --------------------------------------------------------
     # Teljes rekordszám
     # --------------------------------------------------------
 
-    if len(spatial_summary_df) != expected_grid_points:
+    if len(spatial_summary_df) != EXPECTED_GRID_POINTS:
 
         raise ValueError(
             f"Hibás spatial summary rekordszám: "
             f"{len(spatial_summary_df):,} "
-            f"(várt: {expected_grid_points:,})"
+            f"(várt: {EXPECTED_GRID_POINTS:,})"
         )
 
 
     # --------------------------------------------------------
-    # Egyedi rácspontok száma
+    # Egyedi rácspontok
     # --------------------------------------------------------
 
     unique_grid_points = (
@@ -506,21 +347,19 @@ def validate_spatial_summary(
     )
 
 
-    if unique_grid_points != expected_grid_points:
+    if unique_grid_points != EXPECTED_GRID_POINTS:
 
         raise ValueError(
             f"Hibás egyedi rácspontszám: "
             f"{unique_grid_points} "
-            f"(várt: {expected_grid_points})"
+            f"(várt: {EXPECTED_GRID_POINTS})"
         )
 
 
     # --------------------------------------------------------
-    # Napok számának ellenőrzése
+    # Napok száma rácspontonként
     # --------------------------------------------------------
 
-    # Minden rácspontnak
-    # 365 napi Gold rekordból kell készülnie.
     invalid_day_counts = (
         spatial_summary_df[
             spatial_summary_df["day_count"]
@@ -553,7 +392,7 @@ def validate_spatial_summary(
 
 
     # --------------------------------------------------------
-    # HIÁNYZÓ ÉRTÉKEK
+    # Hiányzó értékek
     # --------------------------------------------------------
 
     missing_values = (
@@ -574,11 +413,9 @@ def validate_spatial_summary(
 
 
     # --------------------------------------------------------
-    # DUPLIKÁLT RÁCSPONTOK
+    # Duplikált rácspontok
     # --------------------------------------------------------
 
-    # Minden latitude/longitude kombináció
-    # csak egyszer szerepelhet.
     duplicate_grid_points = (
         spatial_summary_df
         .duplicated(
@@ -600,10 +437,9 @@ def validate_spatial_summary(
 
 
     # --------------------------------------------------------
-    # CSAPADÉK ALAPVETŐ SANITY CHECK
+    # Negatív éves csapadék
     # --------------------------------------------------------
 
-    # Negatív éves csapadék fizikailag értelmetlen lenne.
     negative_precipitation = (
         spatial_summary_df[
             "annual_total_precipitation_mm"
@@ -621,20 +457,53 @@ def validate_spatial_summary(
 
 
 # ------------------------------------------------------------
-# 5. MAIN
+# 7. MAIN
 # ------------------------------------------------------------
 
 def main() -> None:
     """
-    A teljes Dolomitok 2025-ös
-    éves térbeli összefoglaló pipeline futtatása.
+    A kiválasztott év teljes Dolomitok
+    éves térbeli összefoglaló pipeline-jának futtatása.
     """
 
+    # --------------------------------------------------------
+    # Argumentumok
+    # --------------------------------------------------------
+
+    args = parse_arguments()
+
+    year = args.year
+
+
+    # --------------------------------------------------------
+    # Útvonalak
+    # --------------------------------------------------------
+
+    gold_grid_input = get_gold_grid_input(
+        year
+    )
+
+    spatial_summary_parquet = (
+        get_spatial_summary_parquet(
+            year
+        )
+    )
+
+    spatial_summary_csv = (
+        get_spatial_summary_csv(
+            year
+        )
+    )
+
+
+    # --------------------------------------------------------
+    # Fejléc
+    # --------------------------------------------------------
 
     print()
     print("============================================")
     print(
-        f"ERA5 DOLOMITOK ÉVES SPATIAL SUMMARY – {YEAR}"
+        f"ERA5 DOLOMITOK ÉVES SPATIAL SUMMARY – {year}"
     )
     print("============================================")
     print()
@@ -644,11 +513,13 @@ def main() -> None:
     # Gold Grid betöltése
     # --------------------------------------------------------
 
-    gold_grid_df = load_gold_grid()
+    gold_grid_df = load_gold_grid(
+        gold_grid_input
+    )
 
 
     # --------------------------------------------------------
-    # Spatial summary elkészítése
+    # Spatial Summary elkészítése
     # --------------------------------------------------------
 
     spatial_summary_df = create_spatial_summary(
@@ -661,12 +532,13 @@ def main() -> None:
     # --------------------------------------------------------
 
     validate_spatial_summary(
-        spatial_summary_df
+        spatial_summary_df,
+        year,
     )
 
 
     # --------------------------------------------------------
-    # Kimeneti mappa biztosítása
+    # Kimeneti mappa
     # --------------------------------------------------------
 
     YEARLY_DIR.mkdir(
@@ -676,27 +548,27 @@ def main() -> None:
 
 
     # --------------------------------------------------------
-    # PARQUET MENTÉS
+    # Parquet mentés
     # --------------------------------------------------------
 
     spatial_summary_df.to_parquet(
-        SPATIAL_SUMMARY_PARQUET,
+        spatial_summary_parquet,
         index=False,
     )
 
 
     # --------------------------------------------------------
-    # CSV MENTÉS
+    # CSV mentés
     # --------------------------------------------------------
 
     spatial_summary_df.to_csv(
-        SPATIAL_SUMMARY_CSV,
+        spatial_summary_csv,
         index=False,
     )
 
 
     # --------------------------------------------------------
-    # ÖSSZEFOGLALÓ STATISZTIKÁK
+    # Összefoglaló statisztikák
     # --------------------------------------------------------
 
     grid_points = (
@@ -712,7 +584,7 @@ def main() -> None:
 
 
     # --------------------------------------------------------
-    # EREDMÉNYEK KIÍRÁSA
+    # Eredmények
     # --------------------------------------------------------
 
     print()
@@ -723,7 +595,7 @@ def main() -> None:
 
     print(
         f"Év: "
-        f"{YEAR}"
+        f"{year}"
     )
 
 
@@ -749,7 +621,7 @@ def main() -> None:
 
 
     # --------------------------------------------------------
-    # HŐMÉRSÉKLET
+    # Hőmérséklet
     # --------------------------------------------------------
 
     print(
@@ -767,7 +639,7 @@ def main() -> None:
 
 
     # --------------------------------------------------------
-    # CSAPADÉK
+    # Csapadék
     # --------------------------------------------------------
 
     print(
@@ -795,18 +667,18 @@ def main() -> None:
 
 
     # --------------------------------------------------------
-    # KIMENETEK
+    # Kimenetek
     # --------------------------------------------------------
 
     print(
         f"Parquet kimenet: "
-        f"{SPATIAL_SUMMARY_PARQUET}"
+        f"{spatial_summary_parquet}"
     )
 
 
     print(
         f"CSV kimenet: "
-        f"{SPATIAL_SUMMARY_CSV}"
+        f"{spatial_summary_csv}"
     )
 
 
@@ -815,10 +687,8 @@ def main() -> None:
 
 
 # ------------------------------------------------------------
-# 6. SCRIPT BELÉPÉSI PONT
+# 8. SCRIPT BELÉPÉSI PONT
 # ------------------------------------------------------------
 
-# A main() csak akkor indul el,
-# ha ezt a Python fájlt közvetlenül futtatjuk.
 if __name__ == "__main__":
     main()
