@@ -70,3 +70,9 @@ data/processed/gee_historical/
 
 # Temporary GEE historical test outputs
 data/processed/gee_historical_test/
+
+# ------------------------------------------------------------
+# Historical Silver datasets
+# ------------------------------------------------------------
+
+data/processed/historical/
