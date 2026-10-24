@@ -76,3 +76,9 @@ data/processed/gee_historical_test/
 # ------------------------------------------------------------
 
 data/processed/historical/
+
+# ------------------------------------------------------------
+# Climate analytics outputs
+# ------------------------------------------------------------
+
+data/processed/analytics/
