@@ -82,3 +82,7 @@ data/processed/historical/
 # ------------------------------------------------------------
 
 data/processed/analytics/
+
+data/processed/stations/south_tyrol/era5_aligned/cache/
+data/processed/stations/south_tyrol/era5_aligned/south_tyrol_era5_precipitation_09utc1_2025_2025.csvdata/processed/stations/south_tyrol/era5_aligned/cache/
+data/processed/stations/south_tyrol/era5_aligned/south_tyrol_era5_precipitation_09utc1_2025_2025.csv
