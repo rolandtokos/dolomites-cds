@@ -1,0 +1,230 @@
+station_code,station_name_de,station_name_it,station_name_en,latitude,longitude,elevation_m,elevation_band,sensor_types,has_temperature,has_precipitation,has_temp_and_precip,inside_era5_domain,nearest_era5_latitude,nearest_era5_longitude,nearest_era5_grid_id,distance_to_era5_grid_km
+88820MS,Salurn,Salorno,Salurn,46.2362,11.1855,212.0,low,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.25,11.25,46.25_11.25,5.192145422443825
+86600MS,Laimburg,Laimburg,Laimburg,46.3825,11.2887,224.0,low,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.25,46.50_11.25,13.397708784993105
+85700MS,Branzoll,Bronzolo,Bronzolo,46.4065,11.3111,226.0,low,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.25,46.50_11.25,11.401809650958112
+83200MS,Bozen,Bolzano,Bolzano,46.4977,11.3128,245.0,low,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.25,46.50_11.25,4.813715331716411
+86900MS,Auer,Ora,Auer,46.3469,11.305,250.0,low,"GS,LD.RED,LF,LT,N,SD",True,True,True,True,46.25,11.25,46.25_11.25,11.573681955586919
+27100MS,Gargazon,Gargazzone,Gargazon,46.5767,11.2008,254.0,low,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.25,46.50_11.25,9.322000292859922
+23200MS,Meran,Merano,Meran,46.688,11.1366,330.0,low,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,11.25,46.75_11.25,11.057171145005137
+74900MS,Barbian Kollmann,Barbiano Colma,Barbian Kollmann,46.5951,11.5291,490.0,low,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.5,46.50_11.50,10.806281793990907
+89190MS,Kaltern Oberplanitzing,Caldaro Pianizza di Sopra,Kaltern Oberplanitzing,46.4423,11.2525,495.0,low,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.25,46.50_11.25,6.418812062568354
+19300MS,Naturns,Naturno,Naturns,46.6477,10.9912,541.0,low,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,11.0,46.75_11.00,11.395035696568186
+39100MS,Brixen - Vahrn,Bressanone,Brixen,46.731,11.6451,585.0,low,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,11.75,46.75_11.75,8.268111911986306
+22210MS,St. Martin in Passeier,S. Martino in Passiria,St. Martin in Passeier,46.7822,11.2294,588.0,low,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,11.25,46.75_11.25,3.9091795241106286
+09700MS,Schlanders,Silandro,Schlanders,46.6238,10.7803,698.0,low,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,10.75,46.50_10.75,13.959509048236413
+65350MS,Obervintl,Vandoies,Obervintl,46.8111,11.7534,746.0,low,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,11.75,46.75_11.75,6.798950402324266
+59700MS,Bruneck,Brunico,Bruneck,46.8043,11.9315,828.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,12.0,46.75_12.00,7.979103115415665
+75600MS,Völs am Schlern,Fie' allo Sciliar,Völs am Schlern,46.5134,11.506,840.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.5,46.50_11.50,1.5591665686925138
+37700MS,Franzensfeste Grasstein,Fortezza Le Cave,Franzensfeste Grasstein,46.8125,11.5488,850.0,mid,"LD.RED,LF,LT,N,WG,WG.BOE,WR",True,True,True,True,46.75,11.5,46.75_11.50,7.880728312122366
+08200MS,Laas Eyrs,Lasa Oris,Laas Eyrs,46.6249,10.6496,874.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,10.75,46.50_10.75,15.868333706677792
+82200MS,Sarnthein,Sarentino,Sarnthein,46.6406,11.3551,970.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,11.25,46.75_11.25,14.568131016888142
+82910MS,Jenesien,San Genesio,Jenesien,46.5304,11.3319,970.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.25,46.50_11.25,7.120534612677727
+79300MS,Ritten Siffian,Renon Siffian,Ritten Siffian,46.529,11.4638,987.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.5,46.50_11.50,4.251081410787241
+78305MS,Welschnofen,Nova Levante,Welschnofen,46.4289,11.5366,1128.0,mid,"GS,LD.RED,LF,LT,N,SD",True,True,True,True,46.5,11.5,46.50_11.50,8.3882417866761
+43200MS,Welsberg,Monguelfo,Welsberg,46.7431,12.1289,1131.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,12.25,46.75_12.25,9.258918733634113
+25900MS,St. Walburg,S. Valburga,St. Walburg,46.5417,10.9898,1142.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.0,46.50_11.00,4.702052843098964
+20910MS,Platt in Passeier,Plata in Passiria,Platt in Passeier,46.8215,11.1762,1145.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,11.25,46.75_11.25,9.735653411031144
+62600MS,St. Martin in Thurn,S. Martino in Badia,S. Martin de Tor,46.6792,11.8979,1150.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,12.0,46.75_12.00,11.071073257964125
+41000MS,Toblach,Dobbiaco,Toblach,46.7299,12.2191,1219.0,mid,"LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,12.25,46.75_12.25,3.246510306262347
+42700MS,St. Veit in Prags,S. Vito di Braies,St. Veit in Prags,46.7119,12.1,1285.0,mid,"LD.RED,LF,LT,N",True,True,True,True,46.75,12.0,46.75_12.00,8.71990984642277
+47400MS,Antholz Obertal,Anterselva di Sopra,Antholz Obertal,46.8704,12.1166,1320.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,12.0,46.75_12.00,16.061696079064294
+91510MS,Sexten,Sesto,Sexten,46.6915,12.3577,1322.0,mid,"GS,LD.RED,LF,LT,N,WG,WG.BOE,WR",True,True,True,True,46.75,12.25,46.75_12.25,10.474637287035318
+71510MS,Villnöss,Funes,Villnöss,46.6479,11.6894,1327.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,11.75,46.75_11.75,12.257591027588688
+65600MS,Terenten,Terento,Terenten,46.8345,11.7856,1349.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,11.75,46.75_11.75,9.779044051370395
+68600MS,Vals,Valles,Vals,46.8483,11.6272,1410.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,11.75,46.75_11.75,14.382295402926664
+44500MS,St. Magdalena in Gsies,S. Maddalena in Casies,St. Magdalena in Gsies,46.8353,12.2427,1412.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,12.25,46.75_12.25,9.501207250635678
+80300MS,Pens,Pennes,Pens,46.78078,11.4166,1453.0,mid,"LD.RED,LF,LT,N",True,True,True,True,46.75,11.5,46.75_11.50,7.215703621979254
+85120MS,Deutschnofen,Nova Ponente,Deutschnofen,46.4205,11.4269,1470.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.5,46.50_11.50,10.464115143332155
+61300MS,Corvara,Corvara,Corvara,46.5504,11.8733,1530.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.75,46.50_11.75,10.972365966601295
+87300MS,Radein,Redagno,Radein,46.3465,11.3968,1551.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.25,11.5,46.25_11.50,13.34161451089443
+73500MS,Wolkenstein,Selva di V. Gardena,Sëlva,46.5456,11.7684,1594.0,mid,"LD.RED,LF,LT,N",True,True,True,True,46.5,11.75,46.50_11.75,5.262295858066184
+20500MS,Pfelders,Plan,Pfelders,46.7965,11.0883,1640.0,high,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,11.0,46.75_11.00,8.482618890701232
+15800MS,Schnals Vernagt,Senales Vernago,Schnals Vernagt,46.7357,10.8493,1700.0,high,"LD.RED,LF,LT,N",True,True,True,True,46.75,10.75,46.75_10.75,7.731839574104813
+78110MS,Karerpass,Passo di Costalunga,Karerpass,46.4092,11.6017,1715.0,high,"GS,HS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.5,46.50_11.50,12.752874488789463
+11400MS,Hintermartell,Alta Val Martello,Hintermartell,46.5169,10.7269,1720.0,high,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,10.75,46.50_10.75,2.5800443460153124
+01110MS,Langtaufers Grub,Vallelunga Grub,Langtaufers Grub,46.8365,10.633,1842.0,high,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.75,10.75,46.75_10.75,13.109038508310023
+90200MS,Gantkofel,Macaion,Gantkofel,46.4939,11.209,1860.0,high,"GS,HS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.25,46.50_11.25,3.210845248725375
+24400MS,Ulten Weißbrunn,Ultimo Fontana Bianca,Ulten Weißbrunn,46.4868,10.8318,1900.0,high,"GS,LD.RED,LF,LT,N,SD",True,True,True,True,46.5,10.75,46.50_10.75,6.4315883789704476
+74200MS,Seiser Alm Zallinger,Alpe di Siusi Zallinger,Seiser Alm Zallinger,46.5119,11.6888,2055.0,high,"GS,HS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,True,46.5,11.75,46.50_11.75,4.86715851212926
+14750PG,Etsch - Staben,Adige – Stava,Etsch - Staben,46.64555,10.96585,0.0,low,"W,WT",False,False,False,True,46.75,11.0,46.75_11.00,11.902744424598175
+27920GW,Nals Pferdereitplatz,Nalles boschetto,,46.552675,11.2035234,0.0,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,6.85197774220285
+89950SE,Fennberger See,Lago di Favogna,Fennberger See,46.27422,11.184085,0.0,low,"W,WT",False,False,False,True,46.25,11.25,46.25_11.25,5.738491265893486
+89940PG,ETSCH BEI SALURN,ADIGE A SALORNO,ETSCH BEI SALURN,46.243333,11.20262,205.57,low,"Q,SSTF,W,WT",False,False,False,True,46.25,11.25,46.25_11.25,3.7180610933313383
+89750GW,Kurtatsch Neumarkt 7,Cortaccia Egna 7,Kurtatsch Neumarkt 7,46.2722646,11.2218714,209.56,low,"W.ABST,WT",False,False,False,True,46.25,11.25,46.25_11.25,3.2871485975067953
+88815GW,Salurn Klaeranlage,Salorno depuratore,Salurn Klaeranlage,46.2380365,11.2014219,209.94,low,"W.ABST,WT",False,False,False,True,46.25,11.25,46.25_11.25,3.965504215030299
+89935GW,Salurn Bahnhof,Salorno stazione,Salurn Bahnhof,46.243394,11.199431,210.35,low,"W.ABST,WT",False,False,False,True,46.25,11.25,46.25_11.25,3.9573985093319486
+87910PG,Etsch - Neumarkt,Adige - Egna,Etsch - Neumarkt,46.3165756,11.2625418,212.0,low,"W,WT",False,False,False,True,46.25,11.25,46.25_11.25,7.4653539481640925
+89725GW,Kurtatsch Neumarkt 4,Cortaccia Egna 4,Kurtatsch Neumarkt 4,46.3095949,11.2381144,212.91,low,"W.ABST,WT",False,False,False,True,46.25,11.25,46.25_11.25,6.689316576747763
+89355SE,Kalterer See,Lago di Caldaro,Kalterer See,46.385859,11.259267,213.1,low,"W,WT",False,False,False,True,46.5,11.25,46.50_11.25,12.71176431088745
+89740GW,Kurtatsch Neumarkt 6,Cortaccia Egna 6,Kurtatsch Neumarkt 6,46.294089,11.231609,213.305,low,"W.ABST,WT",False,False,False,True,46.25,11.25,46.25_11.25,5.1022037362521635
+89720GW,Kurtatsch Neumarkt 5,Cortaccia Egna 5,Kurtatsch Neumarkt 5,46.310564,11.230929,213.58,low,"W.ABST,WT",False,False,False,True,46.25,11.25,46.25_11.25,6.892054832382355
+89730GW,Kurtatsch Neumarkt 3,Cortaccia Egna 3,Kurtatsch Neumarkt 3,46.3079664,11.2445373,213.64,low,"W.ABST,WT",False,False,False,True,46.25,11.25,46.25_11.25,6.459236132924587
+87940GW,Neumarkt Stiermoos-bis,Egna Stiermoos-bis,Neumarkt Stiermoos-bis,46.30538,11.259151,214.21,low,"W.ABST,WT",False,False,False,True,46.25,11.25,46.25_11.25,6.198014166099742
+89940GW,Etsch - Salurn,Adige - Salorno,Etsch - Salurn,46.24333,11.20262,214.3,low,"W.ABST,WT",False,False,False,True,46.25,11.25,46.25_11.25,3.7181277182876316
+87935GW,Neumarkt Stiermoos,Egna Stiermoos,Neumarkt Stiermoos,46.3048286,11.2649016,215.0,low,"W.ABST,WT",False,False,False,True,46.25,11.25,46.25_11.25,6.2033053783597065
+86550PG,Grosser Branzoller Graben,Fossa grande di Bornzolo,Grosser Branzoller Graben,46.3544385,11.291037,218.19,low,"W,WT",False,False,False,True,46.25,11.25,46.25_11.25,12.033319402031772
+89357PG,Grosser Kalterergraben,Grosser Kalterergraben,Grosser Kalterergraben,46.36426,11.257464,220.0,low,"W,WT",False,False,False,True,46.25,11.25,46.25_11.25,12.718079263196215
+89560GW,Tramin Lido,Termeno Lido,Tramin Lido,46.3446974,11.2554369,222.49,low,"W.ABST,WT",False,False,False,True,46.25,11.25,46.25_11.25,10.53816630724827
+87925GW,Neumarkt Schule,Egna scuola,Neumarkt Schule,46.3156147,11.2728674,223.56,low,"W.ABST,WT",False,False,False,True,46.25,11.25,46.25_11.25,7.504674440985712
+84445GW,Branzoll Carli,Bronzolo Carli,Branzoll Carli,46.4052957,11.3155471,225.29,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,11.666600778289562
+85550PG,ETSCH BEI BRANZOLL,ADIGE A BRONZOLO,ETSCH BEI BRANZOLL,46.41368,11.31525,226.05,low,"Q,W,WT",False,False,False,True,46.5,11.25,46.50_11.25,10.821808308633896
+85900GW,Auer Coca Cola,Ora coca cola,Auer Coca Cola,46.3728839,11.3162795,227.33,low,"W.ABST,WT",False,False,False,True,46.25,11.25,46.25_11.25,14.58158024901152
+86310GW,Auer Tramin,Ora Termeno,Auer Tramin,46.350329,11.291736,228.53,low,W.ABST,False,False,False,True,46.25,11.25,46.25_11.25,11.60769080808513
+84435GW,Branzoll Sgarbossa,Branzoll Sgarbossa,Branzoll Sgarbossa,46.417448,11.31086,229.398,low,W.ABST,False,False,False,True,46.5,11.25,46.50_11.25,10.295332200758926
+84405GW,Leifers Lido 1,Laives Lido 1,Leifers Lido 1,46.4308921,11.329542,231.34,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,9.806380099823167
+83450PG,EISACK BEI BOZEN SÜD,ISARCO A BOLZANO SUD,EISACK BEI BOZEN SÜD,46.45877,11.30278,235.03,low,"Q,SSTF,W,WT",False,False,False,True,46.5,11.25,46.50_11.25,6.111564116334928
+83380GW,Bozen Gruzzen Tomasini,Bozen Gruzzen Tomasini,Bozen Gruzzen Tomasini,46.45127,11.3111,235.07,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,7.159022340592853
+29850PG,ETSCH BEI SIGMUNDSKRON,ADIGE A PONTE ADIGE,ETSCH BEI SIGMUNDSKRON,46.48316,11.30381,237.04,low,"Q,SSTF,W,WT",False,False,False,True,46.5,11.25,46.50_11.25,4.524968567197777
+84415GW,Leifers Sportplatz,Leifers Sportplatz,Leifers Sportplatz,46.4297,11.33893,237.093,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,10.368161438310729
+83370GW,Leifers St.Jakob Kirche,Laives chiesa S.Giacomo,Leifers St.Jakob Kirche,46.4599578,11.3344923,238.4,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,7.8536563321325135
+83070GW,Bozen Schwefelbad,Bolzano Bagni di Zolfo,Bozen Schwefelbad,46.504285,11.295332,239.4,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,3.502211923811304
+83075GW,Bozen Mondscheingraben,Bolzano Mondscheingraben,Bozen Mondscheingraben,46.4985868,11.2841418,240.3,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,2.61802364935316
+83310GW,Bozen Einsteinstraße 1,Bolzano via Einstein 1,Bozen Einsteinstraße 1,46.468322,11.326769,240.84,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,6.852397516534717
+83365GW,Bozen Flughafen,Bolzano aeroporto,Bozen Flughafen,46.4649853,11.3300229,241.01,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,7.2594667812895
+83360GW,Bozen Einsteinstraße 2,Bolzano via Einstein 2,Bozen Einsteinstraße 2,46.468,11.33072,241.25,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,7.1313874567838305
+83250GW,Bozen Langzeitkrankenhaus,Bolzano centro lungodegenti,Bozen Langzeitkrankenhaus,46.488388,11.3057975,241.6,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,4.462184807548257
+86315GW,Auer Kreuzweg,Ora incrocio,Auer Kreuzweg,46.346989,11.293839,242.71,low,W.ABST,False,False,False,True,46.25,11.25,46.25_11.25,11.29834708071981
+83050GW,Bozen Meraner Kreuzung,Bolzano incrocio Merano,Bozen Meraner Kreuzung,46.4937759,11.3112646,243.48,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,4.740355826938761
+83330GW,Bozen Luis Braille,Bolzano Luis Braille,Bozen Luis Braille,46.4743597,11.329156,244.53,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,6.6973238757175055
+83060GW,Bozen Casanova,Bolzano Casanova,Bozen Casanova,46.482856,11.31737,245.91,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,5.498463542718556
+83325GW,Bozen Giovanni di Vittorio,Bolzano Giovanni di Vittorio,Bozen Giovanni di Vittorio,46.475472,11.3232708,246.49,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,6.237428930192944
+28620GW,Terlan Kuhmoos,Terlano Kuhmoos,Terlan Kuhmoos,46.524159,11.24897,246.98,low,W.ABST,False,False,False,True,46.5,11.25,46.50_11.25,2.6875180263236964
+83045GW,Bozen Zivilschutz,Bolzano Protezione Civile,Bozen Zivilschutz,46.4944209,11.318466,247.17,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,5.277358647680683
+83320GW,Bozen Siemensstrasse,Bolzano via Siemens,Bozen Siemensstrasse,46.4828,11.3306,249.853,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,6.459847337278722
+83042GW,Bozen Nazim-Hikmet-Weg,Bolzano Passaggio Nazim Hikmet,Bozen Nazim-Hikmet-Weg,46.4913184,11.3282595,250.44,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,6.0678706829237
+27935GW,Nals Süd Sägewerk,Nalles sud-segheria,Nals Süd Sägewerk,46.546403,11.219197,253.367,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,5.672516714610875
+27930GW,Nals Nord Sägewerk,Nalles nord segheria,Nals Nord Sägewerk,46.546421,11.219198,253.389,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,5.674305434925542
+29180GW,Andrian Laghetto,Andriano Laghetto,Andrian Laghetto,46.5242805,11.2358845,253.84,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,2.907937980407151
+84430GW,Leifers Weinbergstrasse,Laives via Vigneto,Leifers Weinbergstrasse,46.4226192,11.3361275,253.97,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,10.842317752583197
+83314GW,Bozen Mignone Park,Bolzano Parco Mignone,Bozen Mignone Park,46.484357,11.345164,254.25,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,7.489835772786047
+27025GW,Gargazon Sportplatz,Gargazzone campo sportivo,Gargazon Sportplatz,46.576898,11.200755,254.953,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,9.343531686504482
+83030GW,Bozen Ugo Foscolo Schule,Bolzano Scuola Ugo Foscolo,Bozen Ugo Foscolo Schule,46.4931096,11.3367518,255.4,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,6.6845998977058905
+83025GW,Bozen Roenstrasse,Bolzano via Roen,Bozen Roenstrasse,46.4975,11.33493,258.443,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,6.506771734215606
+27020GW,Burgstall,Postal,Burgstall,46.601248,11.188362,260.285,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,12.20515125033299
+79875GW,Bozen Marconistraße-Dantestraße,Bolzano via Marconi-via Dante,Bozen Marconistraße-Dantestraße,46.49525,11.35032,262.96,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,7.697135526105567
+27010GW,Lana Sportplatz,Lana campo sportivo,Lana Sportplatz,46.608731,11.175919,263.785,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,13.35156812176982
+28630GW,Terlan Klaus,Terlano Chiusa,Terlan Klaus,46.517205,11.2643147,264.01,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,2.2045655600541165
+79862GW,Bozen Premstallerpark,Bolzano Parco Premstaller,Bozen Premstallerpark,46.4970171,11.370407,266.75,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,9.22236788443686
+79865GW,Bozen Eisenbahn,Bolzano ferrovia,Bozen Eisenbahn,46.49501,11.365063,267.133,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,8.824974903124138
+83015GW,Bozen Herzogs Palast,Bolzano Palazzo ducale,Bozen Herzogs Palast,46.5047935,11.3380963,268.45,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,6.763772438514193
+27890GW,Vilpian Feuerwehr,Vilpiano vigili del fuoco,Vilpian Feuerwehr,46.559284,11.2278767,268.8,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,6.805876757023737
+26950PG,FALSCHAUER BEI LANA,VALSURA A LANA,FALSCHAUER BEI LANA,46.62764,11.16523,270.5,low,"Q,W,WT",False,False,False,True,46.75,11.25,46.75_11.25,15.064062305412497
+79870GW,Bozen Schule Madonnapark,Bolzano Scuola Parco Madonna,Bozen Schule Madonnapark,46.501316,11.354633,272.72,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,8.010020914118149
+79770GW,Bozen Mila,Bolzano Mila,Bozen Mila,46.493952,11.382872,277.98,low,"W.ABST,WT",False,False,False,True,46.5,11.5,46.50_11.50,8.990854013729223
+77860GW,Kardaun,Cardano,Kardaun,46.4947857,11.3917214,283.59,low,"W.ABST,WT",False,False,False,True,46.5,11.5,46.50_11.50,8.308474039865807
+23605GW,Sinich,Sinigo,Sinich,46.64772,11.1774175,283.61,low,"W.ABST,WT",False,False,False,True,46.75,11.25,46.75_11.25,12.648502763763288
+29320GW,Appiano Frangarto Maso Pill,Eppan Frangart Pillhof,Eppan Frangart Pillhof,46.4771536,11.2856585,284.75,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,3.729102523174033
+23570PG,Etsch - Marling,Adige - Marlengo,Etsch - Marling,46.657323,11.1457138,286.44,low,"W,WT",False,False,False,True,46.75,11.25,46.75_11.25,13.0167775110784
+83005GW,Bozen Talferbett,Bolzano Talvera,Bozen Talferbett,46.5072568,11.3488228,286.45,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,7.6064756139565874
+82910PG,TALFER BEI BOZEN,TALVERA A BOLZANO,TALFER BEI BOZEN,46.50977,11.35018,287.71,low,"Q,W,WT",False,False,False,True,46.5,11.25,46.50_11.25,7.743834272541957
+78970PG,Eggentalerbach - Kardaun,Rio Ega - Cardano,Eggentalerbach - Kardaun,46.4913737,11.3929643,291.49,low,W,False,False,False,True,46.5,11.5,46.50_11.50,8.249293773079524
+23350GW,Meran Pferdrennplatz,Merano ippodromo,Meran Pferdrennplatz,46.663578,11.1529158,298.43,low,"W.ABST,WT",False,False,False,True,46.75,11.25,46.75_11.25,12.130370390231816
+23250GW,Meran foro boario,Merano foro boario,Meran foro boario,46.670283,11.149046,301.183,low,W.ABST,False,False,False,True,46.75,11.25,46.75_11.25,11.739711827082132
+27001GW,Lana Lorenzenweg,Lana Lorenzenweg,Lana Lorenzenweg,46.618612,11.149748,301.728,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,15.254668913600167
+29190GW,Andrian Eislaufplatz,Andriano campo pattinaggio,Andrian Eislaufplatz,46.5191912,11.2273447,307.94,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,2.749502853434194
+29310GW,Eppan Warth,Appiano Gamberoni,Eppan Warth,46.4685842,11.2712842,334.28,low,"W.ABST,WT",False,False,False,True,46.5,11.25,46.50_11.25,3.8546870135483466
+22950PG,PASSER BEI MERAN,PASSIRIO A MERANO,PASSER BEI MERAN,46.68396,11.17721,355.88,low,"Q,W,WT",False,False,False,True,46.75,11.25,46.75_11.25,9.20423338077968
+89155SE,Großer Montiggler See,Lago Grande di Monticolo,Großer Montiggler See,46.422344,11.28739,491.88,low,"W,WT",False,False,False,True,46.5,11.25,46.50_11.25,9.09751294344669
+23750PG,Sinichbach - Sinich,Torrente Sinigo - Sinigo,Sinichbach - Sinich,46.6370453,11.1800848,500.0,low,"W,WT",False,False,False,True,46.75,11.25,46.75_11.25,13.645059644824538
+19850PG,ETSCH BEI TÖLL,ADIGE A TEL,ETSCH BEI TÖLL,46.67202,11.07961,506.34,low,"Q,W,WT",False,False,False,True,46.75,11.0,46.75_11.00,10.584348855596685
+89055SE,Kleiner Montiggler See,Lago Piccolo di Monticolo,Kleiner Montiggler See,46.430474,11.294289,518.34,low,"W,WT",False,False,False,True,46.5,11.25,46.50_11.25,8.44239560092672
+19350GW,Naturns,Naturno,Naturns,46.6478,10.9912,536.67,low,"W.ABST,WT",False,False,False,True,46.75,11.0,46.75_11.00,11.383935471531505
+69790PG,EISACK BEI BRIXEN,ISARCO A BRESSANONE,EISACK BEI BRIXEN,46.70738,11.6572,551.54,low,"Q,W,WT",False,False,False,True,46.75,11.75,46.75_11.75,8.5140222682788
+69420GW,Brixen Uni Garten,Bressanone giardino universitá,Brixen Uni Garten,46.714083,11.65283,564.0,low,"W.ABST,WT",False,False,False,True,46.75,11.75,46.75_11.75,8.414005935931874
+39050SE,Vahrner See,Lago di Varna,Vahrner See,46.766315,11.634545,682.06,low,"W,WT",False,False,False,True,46.75,11.75,46.75_11.75,8.98021821298185
+67350PG,RIENZ BEI VINTL,RIENZA A VANDOIES,RIENZ BEI VINTL,46.81555,11.70816,733.19,low,"Q,SSTF,W,WT",False,False,False,True,46.75,11.75,46.75_11.75,7.954653915971871
+61050PG,RIENZ BEI STEGEN,RIENZA A STEGONA,RIENZ BEI STEGEN,46.79152,11.92169,808.71,mid,"Q,W,WT",False,False,False,True,46.75,12.0,46.75_12.00,7.542216582660591
+64550PG,GADER BEI MONTAL,GADERA A MANTANA,GADER BEI MONTAL,46.7761,11.87967,813.27,mid,"Q,SSTF,W,WT",False,False,False,True,46.75,12.0,46.75_12.00,9.614099606489889
+59450PG,AHR BEI ST.GEORGEN,AURINO A S. GIORGIO,AHR BEI ST.GEORGEN,46.81704,11.93472,815.77,mid,"Q,SSTF,W,WT",False,False,False,True,46.75,12.0,46.75_12.00,8.95968308783689
+59500GW,St.Georgen Bruneck,S.Giorgio Brunico,St.Georgen Bruneck,46.808022,11.940887,831.143,mid,"W.ABST,WT",False,False,False,True,46.75,12.0,46.75_12.00,7.866843150879414
+08155PG,ETSCH BEI EYRS,ADIGE A ORIS,ETSCH BEI EYRS,46.621876,10.64963,873.99,mid,"Q,W,WT",False,False,False,True,46.5,10.75,46.50_10.75,15.573862555297746
+87550PG,Schwarzenbach - Kaltenbrunn,Rio Nero - Fontanefredde,Schwarzenbach - Kaltenbrunn,46.3342461,11.3702848,916.82,mid,"W,WT",False,False,False,True,46.25,11.25,46.25_11.25,13.159333675438837
+37230PG,EISACK BEI FREIENFELD,ISARCO A CAMPO DI TRENS,EISACK BEI FREIENFELD,46.8707,11.47787,927.36,mid,"Q,SSTF,W,WT",False,False,False,True,46.75,11.5,46.75_11.50,13.526503024279734
+63870PG,St.Vigilerbach - Zwischenwasser,Rio S.Vigilio - Longega,St.Vigilerbach - Zwischenwasser,46.721218,11.8926748,1011.06,mid,"W,WT",False,False,False,True,46.75,12.0,46.75_12.00,8.783031429094075
+75510SE,Völser Weiher,Laghetto di Fiè,Völser Weiher,46.524058,11.524364,1053.1,mid,"W,WT",False,False,False,True,46.5,11.5,46.50_11.50,3.260750386642846
+71550PG,Villnösserbach - St.Peter,Rio Funes - S.Pietro,Villnösserbach - St.Peter,46.6403087,11.6776653,1060.65,mid,"W,WT",False,False,False,True,46.75,11.75,46.75_11.75,13.386714401770034
+43350PG,RIENZ BEI WELSBERG (abgeleitete Strecke),RIENZA A  MONGUELFO (tratto derivato),RIENZ BEI WELSBERG,46.7514,12.11496,1095.04,mid,"W,WT",False,False,False,True,46.75,12.0,46.75_12.00,8.759953672103153
+48750PG,Antholzerbach - Salomonsbrunn,Rio Anterselva - Bagni Salomone,Antholzerbach - Salomonsbrunn,46.8227027,12.082725,1095.95,mid,"W,WT",False,False,False,True,46.75,12.0,46.75_12.00,10.248162982123164
+73950PG,GRÖDNERBACH BEI PONTIVES,RIO GARDENA A PONTIVES,GRÖDNERBACH BEI PONTIVES,46.58271,11.63623,1110.03,mid,"Q,W,WT",False,False,False,True,46.5,11.75,46.50_11.75,12.660968619675259
+91950PG,DRAU BEI WINNEBACH,DRAVA A PRATO ALLA DRAVA,DRAU BEI WINNEBACH,46.7386,12.3602,1118.66,mid,"Q,W,WT",False,False,False,True,46.75,12.25,46.75_12.25,8.492055652350354
+42850PG,PRAGSERBACH BEI AUSSERPRAGS,RIO BRAIES A BRAIES DI FUORI,PRAGSERBACH BEI AUSSERPRAGS,46.73912,12.13444,1122.81,mid,"Q,W,WT",False,False,False,True,46.75,12.25,46.75_12.25,8.888007843725266
+79450SE,Wolfsgrubener See,Lago di Costalovara,Wolfsgrubener See,46.521128,11.427694,1177.39,mid,"W,WT",False,False,False,True,46.5,11.5,46.50_11.50,6.011426503772245
+45750PG,Gsieserbach - Pichl,Rio Casies - Colle,Gsieserbach - Pichl,46.7670221,12.1702072,1196.07,mid,"W,WT",False,False,False,True,46.75,12.25,46.75_12.25,6.366254155872015
+91350PG,Sextnerbach - Sexten,Rio Sesto - Sesto,Sextnerbach - Sexten,46.6983197,12.3536345,1307.0,mid,"W,WT",False,False,False,True,46.75,12.25,46.75_12.25,9.768667729474673
+61750PG,Gader - Pedraces,Gadera - Pedraces,Gader - Pedraces,46.6070351,11.896249,1321.15,mid,"W,WT",False,False,False,True,46.5,12.0,46.50_12.00,14.30356094617781
+42150SE,Pragser Wildsee,Lago di Braies,Pragser Wildsee,46.69598,12.083374,1489.92,mid,"W,WT",False,False,False,True,46.75,12.0,46.75_12.00,8.744813224756657
+78150SE,Karersee,Lago di Carezza,Karersee,46.40997,11.575478,1524.3,mid,"W,WT",False,False,False,True,46.5,11.5,46.50_11.50,11.560682136990344
+20750PG,PFELDERERBACH BEI ESCHBAUM,RIO PLAN A ESCHBAUM,PFELDERERBACH BEI ESCHBAUM,46.80145,11.10271,1569.26,mid,"Q,W,WT",False,False,False,True,46.75,11.0,46.75_11.00,9.690594666878019
+90150SE,Tretsee,Lago di Tret,Tretsee,46.495892,11.164403,1599.16,mid,"W,WT",False,False,False,True,46.5,11.25,46.50_11.25,6.567885987955312
+04450PG,Saldurbach - Matsch,Rio Saldura - Mazia,Saldurbach - Matsch,46.7118043,10.6476305,1632.0,high,"W,WT",False,False,False,True,46.75,10.75,46.75_10.75,8.88327908313578
+15570PG,Schnalserbach - Gerstgras,Rio Senales - Gerstgras,Schnalserbach - Gerstgras,46.73321,10.80693,1770.0,high,"W,WT",False,False,False,True,46.75,10.75,46.75_10.75,4.722794903946266
+35205SF,Ratschings Wasserfaller Alm,Racines Malga Wasserfaller,Ratschings Wasserfaller Alm,46.8456,11.2987,1907.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,True,46.75,11.25,46.75_11.25,11.258102329023616
+91180SF,Sexten Rotwandwiesen,Sesto Prati di Croda Rossa,Sexten Rotwandwiesen,46.6636,12.3704,1910.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,True,46.75,12.25,46.75_12.25,13.288374227604217
+15590SF,Schnals Finail,Senales Finale,Schnals Finail,46.7412,10.8224,1950.0,high,"HS,LF,LT",True,False,False,True,46.75,10.75,46.75_10.75,5.602644087728728
+20690SF,Pfelders Grünboden,Prati di Plan,Pfelders Grünboden,46.792,11.1016,2015.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,True,46.75,11.0,46.75_11.00,9.037919084491117
+61690SF,Abtei Piz La Ila,Badia Piz La Ila,Abtei Piz la Ila,46.565,11.9036,2050.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,True,46.5,12.0,46.50_12.00,10.325608649209897
+80100SF,Pens Tramintal,Pennes Val Tramin,Pens Tramintal,46.795,11.4774,2100.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,True,46.75,11.5,46.75_11.50,5.291518097267435
+78480SF,Deutschnofen Obereggen,Nova Ponente Obereggen,Deutschnofen Obereggen,46.3636,11.5467,2125.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,True,46.25,11.5,46.25_11.50,13.131229940552533
+90005SF,Proveis Samerberg,Proves Alpe di Brez,Proveis Samerberg,46.4956,10.9987,2142.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,True,46.5,11.0,46.50_11.00,0.49927508459783926
+35100WS,Jaufenkamm,Cresta del Giovo,Jaufenkamm,46.8401,11.3184,2145.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,True,46.75,11.25,46.75_11.25,11.290986663839767
+45200SF,Gsies Pfinnalm,Casies Malga Pfinn,Gsies Pfinnalm,46.8417,12.2096,2152.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,True,46.75,12.25,46.75_12.25,10.650286125117692
+24300SF,Ulten Rossbänke,Ultimo Pian dei Cavalli,Ulten Rossbänke,46.4693,10.8194,2255.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,True,46.5,10.75,46.50_10.75,6.315571048428401
+82500WS,Rittner Horn,Corno del Renon,Rittner Horn,46.6156,11.4604,2260.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,True,46.5,11.5,46.50_11.50,13.205942506709867
+62270SF,Campill Kreuzkofeljoch,Longiarù Passo Poma,Campill Kreuzkofeljoch,46.6377,11.8122,2297.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,True,46.75,11.75,46.75_11.75,13.357949018155944
+10750PG,Plimabach - Zufallhütte,Plimabach - Zufallhütte,Plimabach - Zufallhütte,46.47625,10.67675,2300.0,high,"Q,W,WT",False,False,False,True,46.5,10.75,46.50_10.75,6.198612639683736
+42830SF,Prags Rossalm,Braies Alpe Cavallo,Prags Rossalm,46.6712,12.1115,2340.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,True,46.75,12.0,46.75_12.00,12.208494792907068
+69900MS,Plose,Plose,Plose,46.6986,11.7338,2472.0,high,"GS,LF,LT,SD,WG,WG.BOE,WR",True,False,False,True,46.75,11.75,46.75_11.75,5.847303726815996
+45100WS,Gsies Regelspitze,Casies Cima Regola,Gsies Regelspitze,46.8561,12.2005,2747.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,True,46.75,12.25,46.75_12.25,12.384794578161221
+91210WS,Toblach Hochebenkofel,Dobbiaco Cima Piatta Alta,Toblach Hochebenkofel,46.6802,12.2573,2906.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,True,46.75,12.25,46.75_12.25,7.7813445987768315
+20720WS,Pfelders Rauhjoch,Monte Scabro di Plan,Pfelders Rauhjoch,46.8289,11.1146,2926.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,True,46.75,11.0,46.75_11.00,12.373109405294263
+61720WS,Abtei Piz Pisciadù,Badia Cima Pisciadù,Abtei Piz Pisciadù,46.5314,11.825,2985.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,True,46.5,11.75,46.50_11.75,6.717623647672887
+15000SF,Schnals Teufelsegg,Senales Teufelsegg,Schnals Teufelsegg,46.7847,10.7647,3035.0,high,"HS,LF,LT",True,False,False,True,46.75,10.75,46.75_10.75,4.017627180214955
+15050WS,Schnals Grawand,Senales Croda d. Cornacchie,Schnals Grawand,46.7703,10.7966,3220.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,True,46.75,10.75,46.75_10.75,4.206644751495539
+24170WS,Ulten Weißbrunnspitz,Ultimo Cima di Fontana Bianca,Ulten Weißbrunnspitz,46.494,10.774,3253.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,True,46.5,10.75,46.50_10.75,1.9544962652544593
+06040WS,Sulden Schöntaufspitze,Solda Cima Beltovo,Sulden Schöntaufspitze,46.5029,10.6286,3328.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,True,46.5,10.75,46.50_10.75,9.297500375452888
+56900MS,Sand i.T. Mühlen,Campo Tures Molini,Sand i.T. Mühlen,46.9003,11.9474,851.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,False,46.75,12.0,46.75_12.00,17.185087767003736
+37100MS,Sterzing,Vipiteno,Sterzing,46.885,11.4386,943.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,False,46.75,11.5,46.75_11.50,15.721611357449609
+56500MS,Mühlwald,Selva dei Molini,Mühlwald,46.8901,11.8744,1141.0,mid,"LD.RED,LF,LT,N",True,True,True,False,46.75,11.75,46.75_11.75,18.22867417503588
+31410MS,Pflersch,Fleres,Pflersch,46.9557,11.3793,1154.0,mid,"GS,LD.RED,LF,LT,N,SD",True,True,True,False,46.75,11.5,46.75_11.50,24.64568381401787
+66500MS,Pfunders,Fundres,Pfunders,46.8872,11.7029,1168.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,False,46.75,11.75,46.75_11.75,15.671279527798713
+02500MS,Marienberg,Monte Maria,Marienberg,46.7057,10.5213,1310.0,mid,"GS,LD.RED,LF,LT,N,SD",True,True,True,False,46.75,10.75,46.75_10.75,18.1142086866441
+34500MS,Ridnaun,Ridanna,Ridnaun,46.9091,11.3068,1364.0,mid,"LD.RED,LF,LT,N",True,True,True,False,46.75,11.25,46.75_11.25,18.211220657686034
+33500MS,Pfitsch St. Jakob,Val di Vizze San Giacomo,Pfitsch St. Jakob,46.9656,11.5981,1440.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,False,46.75,11.5,46.75_11.50,25.1072770587433
+50500MS,Prettau,Predoi,Prettau,47.0366,12.0991,1450.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,False,46.75,12.0,46.75_12.00,32.7460801127915
+02200MS,St. Valentin a.d. Haide,S. Valentino alla Muta,St. Valentin a.d. Haide,46.7759,10.5289,1499.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,False,46.75,10.75,46.75_10.75,17.085797841400932
+54500MS,Rein in Taufers,Riva di Tures,Rein in Taufers,46.9428,12.0825,1562.0,mid,"GS,LD.RED,LF,LT,N,SD,WG,WG.BOE,WR",True,True,True,False,46.75,12.0,46.75_12.00,22.33769587972797
+06400MS,Sulden,Solda,Sulden,46.5159,10.5953,1907.0,high,"GS,LD.RED,LF,LT,N,SD",True,True,True,False,46.5,10.75,46.50_10.75,11.970541893863437
+02700SF,Schleis Kloangruebes,Clusio Kloangruebes,Schleis Kloangruebes,46.7004,10.4324,2460.0,high,"HS,LF,LT,N,WG,WG.BOE,WR",True,True,True,False,46.75,10.75,46.75_10.75,24.82903410345379
+57150PG,AHR BEI KEMATEN,AURINO A CAMINATA,AHR BEI KEMATEN,46.9035,11.9561,850.62,mid,"Q,W,WT",False,False,False,False,46.75,12.0,46.75_12.00,17.392150917333577
+54970PG,Reinbach - Kematen,Rio Riva - Caminata,Reinbach - Kematen,46.914128,11.9654319,859.79,mid,"W,WT",False,False,False,False,46.75,12.0,46.75_12.00,18.438710128728573
+05950PG,ETSCH BEI SPONDINIG,ADIGE A SPONDIGNA,ETSCH BEI SPONDINIG,46.63648,10.60352,882.34,mid,"Q,W,WT",False,False,False,False,46.75,10.75,46.75_10.75,16.85669188147061
+08105GW,Prad,Prato allo Stelvio,Prad,46.6199,10.6108,889.92,mid,"W.ABST,WT",False,False,False,False,46.5,10.75,46.50_10.75,17.059304180997337
+36770PG,MAREITERBACH - ELZENBAUM,RIO RIDANNA - PRUNO,MAREITERBACH - ELZENBAUM,46.88123,11.44785,932.97,mid,"Q,W,WT",False,False,False,False,46.75,11.5,46.75_11.50,15.122121562482393
+32470PG,EISACK BEI STERZING,ISARCO A VIPITENO,EISACK BEI STERZING,46.892976,11.442841,942.0,mid,"Q,W,WT",False,False,False,False,46.75,11.5,46.75_11.50,16.482364163679183
+03750PG,RAMBACH BEI LAATSCH,RIO RAM A LAUDES,RAMBACH BEI LAATSCH,46.67082,10.5239,942.14,mid,"Q,W,WT",False,False,False,False,46.75,10.75,46.75_10.75,19.3571650842132
+32615GW,Sterzing,Vipiteno,Sterzing,46.897715,11.4292,949.583,mid,"W.ABST,WT",False,False,False,False,46.75,11.5,46.75_11.50,17.28594640423153
+36250PG,Jaufentalerbach - Gasteig,Rio Giovo - Casateia,Jaufentalerbach - Gasteig,46.8819855,11.4128063,952.93,mid,"W,WT",False,False,False,False,46.75,11.5,46.75_11.50,16.10630227531586
+35850PG,Ratschingserbach - Stange,Rio Racines - Stanghe,Ratschingserbach - Stange,46.883035,11.3820476,960.0,mid,W,False,False,False,False,46.75,11.5,46.75_11.50,17.30285616970466
+51450PG,AHR BEI STEINHAUS,AURINO A CADIPIETRA,AHR BEI STEINHAUS,46.99459,11.98027,1044.78,mid,"Q,W,WT",False,False,False,False,46.75,12.0,46.75_12.00,27.238526209490164
+31950PG,Pflerscherbach - Gossensass,Rio Fleres - Colle Isarco,Pflerscherbach - Gossensass,46.9382492,11.4383143,1063.32,mid,W,False,False,False,False,46.75,11.5,46.75_11.50,21.45169814923624
+07770PG,SULDENBACH - STILFSERBRÜCKE,RIO SOLDA - PONTE STELVIO,SULDENBACH - STILFSERBRÜCKE,46.59298,10.55062,1120.0,mid,"Q,SSTF,W,WT",False,False,False,False,46.5,10.75,46.50_10.75,18.422509989813747
+30350PG,Eisack - Brennerbad,Isarco - Terme di Brennero,Eisack - Brennerbad,46.9636572,11.4638144,1288.0,mid,"W,WT",False,False,False,False,46.75,11.5,46.75_11.50,23.916428110725658
+33550PG,Pfitscherbach - Ried,Rio Vizze - Novale,Pfitscherbach - Ried,46.9337745,11.525939,1365.4,mid,"W,WT",False,False,False,False,46.75,11.5,46.75_11.50,20.529836244247967
+02250SE,Haidersee,Lago di S.Valentino alla Muta,Haidersee,46.74954,10.534527,1448.7,mid,"W,WT",False,False,False,False,46.75,10.75,46.75_10.75,16.4168121724085
+47150SE,Antholzersee,Lago di Anterselva,Antholzersee,46.883812,12.162387,1640.46,high,"W,WT",False,False,False,False,46.75,12.25,46.75_12.25,16.30455514123306
+54650PG,Knuttenbach - Rein,Rio Dossi - Riva di Tures,Knuttenbach - Rein,46.9595391,12.070879,1675.0,high,W,False,False,False,False,46.75,12.0,46.75_12.00,23.914962967463605
+31810SF,Ladurns,Ladurns,Ladurns,46.9348,11.3663,1960.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,False,46.75,11.25,46.75_11.25,22.371838902099956
+50360SF,Prettau Merbalm,Predoi Malga Merbe,Prettau Merbalm,47.0362,12.1221,2006.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,False,46.75,12.0,46.75_12.00,33.14888377198392
+00390SF,Graun Schöneben,Curon Belpiano,Graun Schöneben,46.8064,10.4979,2040.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,False,46.75,10.75,46.75_10.75,20.195596821333734
+66100SF,Pfunders Stutzenalm,Fundres Malga Stutzen,Pfunders Stutzenalm,46.9254,11.6882,2050.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,False,46.75,11.75,46.75_11.75,20.062119403250477
+34150PG,Bodenbach - Grohmannhuette,Rio Piana - Rifugio Vedretta Piana,Bodenbach - Grohmannhuette,46.9495827,11.2331331,2121.0,high,"W,WT",False,False,False,False,46.75,11.25,46.75_11.25,22.229651800713196
+53200SF,Weissenbach Fadner Alm,Rio Bianco Malga Fadner,Weissenbach Fadner Alm,46.9256,11.8614,2155.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,False,46.75,11.75,46.75_11.75,21.28522885218425
+20050SF,Timmelsalm,Alpe del Tumulo,Timmelsalm,46.9136,11.1487,2230.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,False,46.75,11.25,46.75_11.25,19.756439417897656
+01080SF,Melag Pratznerberg,Melago Monte Pratzen,Melag Pratznerberg,46.8468,10.6247,2450.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,False,46.75,10.75,46.75_10.75,14.381528618134189
+54100SF,Rein i.T. Tristenboden,Rein i.T. Tristenboden,Rein i.T. Tristenboden,46.9209,12.1069,2450.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,False,46.75,12.0,46.75_12.00,20.669956424919956
+07740WS,Trafoi Zaufenkofel,Trafoi Zaufenkofel,Trafoi Zaufenkofel,46.5556,10.5397,2475.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,False,46.5,10.75,46.50_10.75,17.235470417240208
+66000WS,Pfunders Dannelspitz,Fundres Punta di Dan,Pfunders Dannelspitz,46.9434,11.6871,2808.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,False,46.75,11.75,46.75_11.75,22.030752791332276
+06090SF,Sulden Madritsch,Solda Madriccio,Sulden Madritsch,46.4938,10.6144,2825.0,high,"HS,LF,LT,WG,WG.BOE,WR",True,False,False,False,46.5,10.75,46.50_10.75,10.4025070369482
+00700WS,Graun Elferspitze,Curon Cima Undici,Graun Elferspitze,46.7767,10.4878,2926.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,False,46.75,10.75,46.75_10.75,20.191257212076206
+50400WS,Prettau Lengspitze,Predoi Pizzo Lungo,Prettau Lengspitze,47.0159,12.131,3105.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,False,46.75,12.25,46.75_12.25,30.91907298720011
+34200WS,Signalgipfel Wilder Freiger,Anticima Cima Libera,Signalgipfel Wilder Freiger,46.9684,11.1929,3399.0,high,"LF,LT,WG,WG.BOE,WR",True,False,False,False,46.75,11.25,46.75_11.25,24.670034665469686
