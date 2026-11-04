@@ -1,0 +1,12 @@
+﻿Régió;Elsődleges referenciaállomások;Hőmérsékleti változó;Érvényes állomásnapok száma;Állomási átlag (°C);ERA5-átlag (°C);Átlagos abszolút hiba (MAE) (°C);Négyzetes középhiba négyzetgyöke (RMSE) (°C);Torzítás, ERA5 − állomás (°C);Pearson-féle korrelációs együttható (r)
+Trentino;"Tione; Lavarone; Passo Rolle";Napi minimum-hőmérséklet (Tmin);17362;3,390;3,695;2,246;2,747;0,305;0,930
+Trentino;"Tione; Lavarone; Passo Rolle";Napi középhőmérséklet (Tmean);17362;7,351;7,504;2,410;2,736;0,153;0,937
+Trentino;"Tione; Lavarone; Passo Rolle";Napi maximum-hőmérséklet (Tmax);17362;12,540;11,393;3,208;4,115;-1,147;0,896
+Dél-Tirol;"St. Martin in Passeier; Toblach; Hintermartell";Napi minimum-hőmérséklet (Tmin);17508;2,661;-1,317;4,130;5,037;-3,978;0,921
+Dél-Tirol;"St. Martin in Passeier; Toblach; Hintermartell";Napi maximum-hőmérséklet (Tmax);17508;12,694;7,531;5,197;6,035;-5,163;0,939
+Friuli–Venezia Giulia;"Enemonzo; Piancavallo";Napi minimum-hőmérséklet (Tmin);11644;3,947;5,728;5,064;5,732;1,781;0,750
+Friuli–Venezia Giulia;"Enemonzo; Piancavallo";Napi középhőmérséklet (Tmean);11652;8,601;9,951;5,347;5,731;1,350;0,752
+Friuli–Venezia Giulia;"Enemonzo; Piancavallo";Napi maximum-hőmérséklet (Tmax);11611;14,104;14,271;6,087;6,426;0,167;0,712
+Ausztria (Kelet-Tirol);"Lienz; Sillian";Napi minimum-hőmérséklet (Tmin);11594;3,101;-0,584;3,802;4,425;-3,685;0,949
+Ausztria (Kelet-Tirol);"Lienz; Sillian";Napi középhőmérséklet (Tmean);11594;8,038;3,519;4,566;4,996;-4,518;0,968
+Ausztria (Kelet-Tirol);"Lienz; Sillian";Napi maximum-hőmérséklet (Tmax);11594;13,810;7,994;5,889;6,451;-5,817;0,959

@@ -1,0 +1,404 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.730879,
+          46.041087
+        ]
+      },
+      "properties": {
+        "regio": "Trentino",
+        "station_id": "T0179",
+        "station_name": "Tione",
+        "latitude": 46.041087,
+        "longitude": 10.730879,
+        "elevation_m": 533.0,
+        "koordinata_forrasa": "data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.24426731,
+          46.06188027
+        ]
+      },
+      "properties": {
+        "regio": "Trentino",
+        "station_id": "T0409",
+        "station_name": "Pergine",
+        "latitude": 46.06188027,
+        "longitude": 11.24426731,
+        "elevation_m": 498.0,
+        "koordinata_forrasa": "data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.253721,
+          45.940308
+        ]
+      },
+      "properties": {
+        "regio": "Trentino",
+        "station_id": "T0032",
+        "station_name": "Lavarone",
+        "latitude": 45.940308,
+        "longitude": 11.253721,
+        "elevation_m": 1155.0,
+        "koordinata_forrasa": "data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.795904,
+          46.313313
+        ]
+      },
+      "properties": {
+        "regio": "Trentino",
+        "station_id": "T0071",
+        "station_name": "Mezzana",
+        "latitude": 46.313313,
+        "longitude": 10.795904,
+        "elevation_m": 905.0,
+        "koordinata_forrasa": "data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.629929,
+          46.056924
+        ]
+      },
+      "properties": {
+        "regio": "Trentino",
+        "station_id": "T0469",
+        "station_name": "Castello Tesino",
+        "latitude": 46.056924,
+        "longitude": 11.629929,
+        "elevation_m": 801.0,
+        "koordinata_forrasa": "data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.787124,
+          46.297919
+        ]
+      },
+      "properties": {
+        "regio": "Trentino",
+        "station_id": "T0103",
+        "station_name": "Passo Rolle",
+        "latitude": 46.297919,
+        "longitude": 11.787124,
+        "elevation_m": 2012.0,
+        "koordinata_forrasa": "data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.491486,
+          46.250369
+        ]
+      },
+      "properties": {
+        "regio": "Trentino",
+        "station_id": "T0227",
+        "station_name": "Cermis (Casere)",
+        "latitude": 46.250369,
+        "longitude": 11.491486,
+        "elevation_m": 1900.0,
+        "koordinata_forrasa": "data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2294,
+          46.7822
+        ]
+      },
+      "properties": {
+        "regio": "Dél-Tirol",
+        "station_id": "22210MS",
+        "station_name": "22210MS",
+        "latitude": 46.7822,
+        "longitude": 11.2294,
+        "elevation_m": 588.0,
+        "koordinata_forrasa": "data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.3128,
+          46.4977
+        ]
+      },
+      "properties": {
+        "regio": "Dél-Tirol",
+        "station_id": "83200MS",
+        "station_name": "83200MS",
+        "latitude": 46.4977,
+        "longitude": 11.3128,
+        "elevation_m": 245.0,
+        "koordinata_forrasa": "data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.1855,
+          46.2362
+        ]
+      },
+      "properties": {
+        "regio": "Dél-Tirol",
+        "station_id": "88820MS",
+        "station_name": "88820MS",
+        "latitude": 46.2362,
+        "longitude": 11.1855,
+        "elevation_m": 212.0,
+        "koordinata_forrasa": "data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.506,
+          46.5134
+        ]
+      },
+      "properties": {
+        "regio": "Dél-Tirol",
+        "station_id": "75600MS",
+        "station_name": "75600MS",
+        "latitude": 46.5134,
+        "longitude": 11.506,
+        "elevation_m": 840.0,
+        "koordinata_forrasa": "data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2191,
+          46.7299
+        ]
+      },
+      "properties": {
+        "regio": "Dél-Tirol",
+        "station_id": "41000MS",
+        "station_name": "41000MS",
+        "latitude": 46.7299,
+        "longitude": 12.2191,
+        "elevation_m": 1219.0,
+        "koordinata_forrasa": "data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.4638,
+          46.529
+        ]
+      },
+      "properties": {
+        "regio": "Dél-Tirol",
+        "station_id": "79300MS",
+        "station_name": "79300MS",
+        "latitude": 46.529,
+        "longitude": 11.4638,
+        "elevation_m": 987.0,
+        "koordinata_forrasa": "data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7269,
+          46.5169
+        ]
+      },
+      "properties": {
+        "regio": "Dél-Tirol",
+        "station_id": "11400MS",
+        "station_name": "11400MS",
+        "latitude": 46.5169,
+        "longitude": 10.7269,
+        "elevation_m": 1720.0,
+        "koordinata_forrasa": "data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.6888,
+          46.5119
+        ]
+      },
+      "properties": {
+        "regio": "Dél-Tirol",
+        "station_id": "74200MS",
+        "station_name": "74200MS",
+        "latitude": 46.5119,
+        "longitude": 11.6888,
+        "elevation_m": 2055.0,
+        "koordinata_forrasa": "data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.862536,
+          46.410416
+        ]
+      },
+      "properties": {
+        "regio": "Friuli–Venezia Giulia",
+        "station_id": "ENE",
+        "station_name": "Enemonzo",
+        "latitude": 46.410416,
+        "longitude": 12.862536,
+        "elevation_m": 438.0,
+        "koordinata_forrasa": "data/processed/stations/fvg/fvg_selected_daily_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.59368,
+          46.409798
+        ]
+      },
+      "properties": {
+        "regio": "Friuli–Venezia Giulia",
+        "station_id": "FSP",
+        "station_name": "Forni di Sopra",
+        "latitude": 46.409798,
+        "longitude": 12.59368,
+        "elevation_m": 922.0,
+        "koordinata_forrasa": "data/processed/stations/fvg/fvg_selected_daily_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.524386,
+          46.114922
+        ]
+      },
+      "properties": {
+        "regio": "Friuli–Venezia Giulia",
+        "station_id": "PIA",
+        "station_name": "Piancavallo",
+        "latitude": 46.114922,
+        "longitude": 12.524386,
+        "elevation_m": 1275.0,
+        "koordinata_forrasa": "data/processed/stations/fvg/fvg_selected_daily_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.80639,
+          46.82555
+        ]
+      },
+      "properties": {
+        "regio": "Ausztria (Kelet-Tirol)",
+        "station_id": "55",
+        "station_name": "Lienz",
+        "latitude": 46.82555,
+        "longitude": 12.80639,
+        "elevation_m": 661.0,
+        "koordinata_forrasa": "data/processed/stations/austria/geosphere_selected_daily_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.42358,
+          46.74644
+        ]
+      },
+      "properties": {
+        "regio": "Ausztria (Kelet-Tirol)",
+        "station_id": "130",
+        "station_name": "Sillian",
+        "latitude": 46.74644,
+        "longitude": 12.42358,
+        "elevation_m": 1081.4,
+        "koordinata_forrasa": "data/processed/stations/austria/geosphere_selected_daily_summary_2010_2025.csv"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.35389,
+          46.91694
+        ]
+      },
+      "properties": {
+        "regio": "Ausztria (Kelet-Tirol)",
+        "station_id": "185",
+        "station_name": "St.Jakob im Defereggental",
+        "latitude": 46.91694,
+        "longitude": 12.35389,
+        "elevation_m": 1383.0,
+        "koordinata_forrasa": "data/processed/stations/austria/geosphere_selected_daily_summary_2010_2025.csv"
+      }
+    }
+  ]
+}

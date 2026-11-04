@@ -1,0 +1,19 @@
+name,long_name,description,unit,code_list_ref
+rr,Niederschlag,"Niederschlag, Stundensumme",mm,
+rr_flag,Qualitätsflag für Niederschlag,"Qualitätsflag für Niederschlag, Stundensumme",code,q21
+rrm,Niederschlagsdauer,"Niederschlagsdauer, Stundensumme",min,c1
+rrm_flag,Qualitätsflag für Niederschlagsdauer,"Qualitätsflag für Niederschlagsdauer, Stundensumme",code,q21
+tb10,Erdbodentemperatur -10cm,"Erdbodentemperatur in 10 cm Tiefe, Stunden-Messwert",°C,
+tb100,Erdbodentemperatur -100cm,"Erdbodentemperatur in 100 cm Tiefe, Stunden-Messwert",°C,
+tb100_flag,Qualitätsflag für Erdbodentemperatur -100cm,"Qualitätsflag für Erdbodentemperatur in 100 cm Tiefe, Stunden-Messwert",code,q21
+tb10_flag,Qualitätsflag für Erdbodentemperatur -10cm,"Qualitätsflag für Erdbodentemperatur in 10 cm Tiefe, Stunden-Messwert",code,q21
+tb20,Erdbodentemperatur -20cm,"Erdbodentemperatur in 20 cm Tiefe, Stunden-Messwert",°C,
+tb200,Erdbodentemperatur -200cm,"Erdbodentemperatur in 200 cm Tiefe, Stunden-Messwert",°C,
+tb200_flag,Qualitätsflag für Erdbodentemperatur -200cm,"Qualitätsflag für Erdbodentemperatur in 200 cm Tiefe, Stunden-Messwert",code,q21
+tb20_flag,Qualitätsflag für Erdbodentemperatur -20cm,"Qualitätsflag für Erdbodentemperatur in 20 cm Tiefe, Stunden-Messwert",code,q21
+tb50,Erdbodentemperatur -50cm,"Erdbodentemperatur in 50 cm Tiefe, Stunden-Messwert",°C,
+tb50_flag,Qualitätsflag für Erdbodentemperatur -50cm,"Qualitätsflag für Erdbodentemperatur in 50 cm Tiefe, Stunden-Messwert",code,q21
+tl,Lufttemperatur 2m,"Lufttemperatur in 2m Höhe, Stunden-Messwert",°C,
+tl_flag,Qualitätsflag für Lufttemperatur 2m,"Qualitätsflag für Lufttemperatur in 2m Höhe, Stunden-Messwert",code,q21
+tsmin,Lufttemperatur 5cm Minimalwert,"Lufttemperatur in 5 cm Höhe, Stunden-Messwert",°C,
+tsmin_flag,Qualitätsflag für Lufttemperatur 5cm Minimalwert,"Qualitätsflag für Lufttemperatur in 5 cm Höhe, Stunden-Messwert",code,q21

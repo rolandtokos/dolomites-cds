@@ -1,0 +1,4 @@
+station_code,station_name,validation_role,latitude,longitude,elevation_m,nearest_era5_grid_id,nearest_era5_distance_km,expected_days,temp_min_valid_days,temp_mean_valid_days,temp_max_valid_days,precip_valid_days,joint_valid_days,temp_mean_coverage_pct,precip_coverage_pct,joint_coverage_pct,first_date,last_date
+ENE,Enemonzo,primary,46.410416,12.862536,438.0,46.50_12.75,13.17366055050916,5844,5841,5840,5835,5841,5839,99.9315537303217,99.94866529774127,99.91444216290212,2010-01-01,2025-12-31
+FSP,Forni di Sopra,sensitivity,46.409798,12.59368,922.0,46.50_12.50,12.332942065398818,5844,5842,5837,5825,5804,5799,99.88021902806297,99.31553730321697,99.2299794661191,2010-01-01,2025-12-31
+PIA,Piancavallo,primary,46.114922,12.524386,1275.0,46.00_12.50,12.916557216820928,5844,5803,5812,5776,5830,5801,99.45242984257358,99.76043805612595,99.26420260095826,2010-01-01,2025-12-31

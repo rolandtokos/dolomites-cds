@@ -1,0 +1,43 @@
+﻿valtozo,mutato,kihagyott_regio,kihagyott_allomas,maradek_n,pearson_r,spearman_rho
+Tmin,Rácsponttávolság,Trentino,T0179,11,-0.094289,-0.127273
+Tmin,Rácsponttávolság,Trentino,T0032,11,-0.068933,-0.090909
+Tmin,Rácsponttávolság,Trentino,T0103,11,-0.078162,-0.090909
+Tmin,Rácsponttávolság,Dél-Tirol,22210MS,11,0.132242,0.009091
+Tmin,Rácsponttávolság,Dél-Tirol,41000MS,11,-0.125310,-0.181818
+Tmin,Rácsponttávolság,Dél-Tirol,11400MS,11,0.008426,0.009091
+Tmin,Rácsponttávolság,Friuli–Venezia Giulia,ENE,11,-0.030900,-0.109091
+Tmin,Rácsponttávolság,Friuli–Venezia Giulia,FSP,11,-0.042752,-0.145455
+Tmin,Rácsponttávolság,Friuli–Venezia Giulia,PIA,11,-0.253763,-0.281818
+Tmin,Rácsponttávolság,Ausztria (Kelet-Tirol),55,11,-0.050355,-0.209091
+Tmin,Rácsponttávolság,Ausztria (Kelet-Tirol),130,11,-0.051699,-0.127273
+Tmin,Rácsponttávolság,Ausztria (Kelet-Tirol),185,11,0.290743,0.172727
+Tmin,Abszolút magasságkülönbség,Dél-Tirol,22210MS,8,0.628572,0.476190
+Tmin,Abszolút magasságkülönbség,Dél-Tirol,41000MS,8,0.738181,0.619048
+Tmin,Abszolút magasságkülönbség,Dél-Tirol,11400MS,8,0.877221,0.785714
+Tmin,Abszolút magasságkülönbség,Friuli–Venezia Giulia,ENE,8,0.774816,0.619048
+Tmin,Abszolút magasságkülönbség,Friuli–Venezia Giulia,FSP,8,0.750026,0.690476
+Tmin,Abszolút magasságkülönbség,Friuli–Venezia Giulia,PIA,8,0.723235,0.500000
+Tmin,Abszolút magasságkülönbség,Ausztria (Kelet-Tirol),55,8,0.749590,0.476190
+Tmin,Abszolút magasságkülönbség,Ausztria (Kelet-Tirol),130,8,0.748824,0.619048
+Tmin,Abszolút magasságkülönbség,Ausztria (Kelet-Tirol),185,8,0.679885,0.547619
+Tmax,Rácsponttávolság,Trentino,T0179,11,0.002974,0.063636
+Tmax,Rácsponttávolság,Trentino,T0032,11,-0.118494,-0.009091
+Tmax,Rácsponttávolság,Trentino,T0103,11,-0.094966,-0.009091
+Tmax,Rácsponttávolság,Dél-Tirol,22210MS,11,0.127497,0.154545
+Tmax,Rácsponttávolság,Dél-Tirol,41000MS,11,-0.060098,-0.109091
+Tmax,Rácsponttávolság,Dél-Tirol,11400MS,11,-0.121418,-0.109091
+Tmax,Rácsponttávolság,Friuli–Venezia Giulia,ENE,11,-0.085316,-0.054545
+Tmax,Rácsponttávolság,Friuli–Venezia Giulia,FSP,11,-0.044793,-0.036364
+Tmax,Rácsponttávolság,Friuli–Venezia Giulia,PIA,11,-0.104440,-0.109091
+Tmax,Rácsponttávolság,Ausztria (Kelet-Tirol),55,11,-0.059369,-0.072727
+Tmax,Rácsponttávolság,Ausztria (Kelet-Tirol),130,11,-0.029124,0.009091
+Tmax,Rácsponttávolság,Ausztria (Kelet-Tirol),185,11,0.235712,0.190909
+Tmax,Abszolút magasságkülönbség,Dél-Tirol,22210MS,8,0.957258,0.952381
+Tmax,Abszolút magasságkülönbség,Dél-Tirol,41000MS,8,0.971327,0.976190
+Tmax,Abszolút magasságkülönbség,Dél-Tirol,11400MS,8,0.966734,0.976190
+Tmax,Abszolút magasságkülönbség,Friuli–Venezia Giulia,ENE,8,0.972322,0.952381
+Tmax,Abszolút magasságkülönbség,Friuli–Venezia Giulia,FSP,8,0.988318,0.976190
+Tmax,Abszolút magasságkülönbség,Friuli–Venezia Giulia,PIA,8,0.977393,0.952381
+Tmax,Abszolút magasságkülönbség,Ausztria (Kelet-Tirol),55,8,0.968334,0.952381
+Tmax,Abszolút magasságkülönbség,Ausztria (Kelet-Tirol),130,8,0.972299,0.952381
+Tmax,Abszolút magasságkülönbség,Ausztria (Kelet-Tirol),185,8,0.975010,0.976190

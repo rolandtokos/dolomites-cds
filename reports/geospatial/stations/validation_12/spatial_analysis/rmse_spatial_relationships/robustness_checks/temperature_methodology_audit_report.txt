@@ -1,0 +1,23 @@
+ERA5 — MÓDSZERTANI AUDIT
+===========================================================================
+Referenciaállomások: 12
+Tmin/Tmax rekordok: 24
+
+MÉRTÉKEGYSÉGEK:
+regio                   mertekegyseg_allapot
+Ausztria (Kelet-Tirol)  NINCS KÜLÖN JELÖLVE              6
+Dél-Tirol               CELSIUSRA UTALÓ METRIKAOSZLOP    6
+Friuli–Venezia Giulia   NINCS KÜLÖN JELÖLVE              6
+Trentino                DOKUMENTÁLT CELSIUS              6
+
+MÓDSZERTANI MEGJEGYZÉSEK:
+A _c végű metrikaoszlop Celsius-fokra utal, de nem külön unit mező.
+A többi hiányzó mértékegységet a feldolgozó scriptben kell igazolni.
+A fájlnevekben szereplő 2010–2025 időszak nem bizonyítja azonos tényleges lefedettséget.
+A napi aggregációk és magasságkorrekciók egyezése külön ellenőrizendő.
+
+KIZÁRT ÖSSZESÍTŐ REKORDOK:
+Trentino: 0 sor — nincs
+Dél-Tirol: 0 sor — nincs
+Friuli–Venezia Giulia: 2 sor — ALL | ALL
+Ausztria (Kelet-Tirol): 4 sor — <hiányzó azonosító> | <hiányzó azonosító> | <hiányzó azonosító> | <hiányzó azonosító>

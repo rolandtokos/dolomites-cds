@@ -1,0 +1,5 @@
+﻿regio,eredeti_rekordok,forras_tmin_tmax_rekordok,megtartott_allomasi_rekordok,kizart_osszefoglalo_rekordok,kizart_azonositok,forras
+Trentino,12,6,6,0,,data/processed/analytics/stations/meteotrentino/validation/era5_vs_meteotrentino_summary_2010_2025.csv
+Dél-Tirol,6,6,6,0,,reports/validation/south_tyrol/south_tyrol_temperature_validation_summary_2010_2025.csv
+Friuli–Venezia Giulia,12,8,6,2,ALL | ALL,data/processed/stations/fvg/validation/fvg_era5_temperature_metrics_2010_2025.csv
+Ausztria (Kelet-Tirol),15,10,6,4,<hiányzó azonosító> | <hiányzó azonosító> | <hiányzó azonosító> | <hiányzó azonosító>,data/processed/stations/austria/validation/austria_era5_temperature_metrics_2010_2025.csv

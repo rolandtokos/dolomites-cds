@@ -1,0 +1,23 @@
+station_code,station_name,province,elevation_m,longitude,latitude,sensors,inside_study_area,elevation_band,nearest_era5_latitude,nearest_era5_longitude,nearest_era5_grid_id,distance_to_era5_grid_km,metadata_source,metadata_reference_date
+217,Feltre,BL,264,11.89462516,46.01620135,"Pr,Rg,I,Asr,T,W",True,low,46.0,12.0,46.00_12.00,8.335243451720814,ARPAV official station-network documentation,2024-12
+264,Belluno - aeroporto,BL,377,12.24470834,46.16467858,"Pr,Rg,I,Asr,B,T,W",True,low,46.25,12.25,46.25_12.25,9.496057023431412,ARPAV official station-network documentation,2024-12
+199,Longarone,BL,435,12.30351169,46.26152058,"Pr,Rg,I,Asr,T,W",True,low,46.25,12.25,46.25_12.25,4.309056113990558,ARPAV official station-network documentation,2024-12
+48,Podestagno (Cortina d'Ampezzo),BL,1316,12.11232905,46.59362172,"Pr,T",True,mid,46.5,12.0,46.50_12.00,13.497017354365822,ARPAV official station-network documentation,2024-12
+238,Misurina,BL,1743,12.25007045,46.5764122,"Pr,Rg,I,Asr,T",True,high,46.5,12.25,46.50_12.25,8.49666241853033,ARPAV official station-network documentation,2024-12
+203,Passo Valles,BL,2042,11.80160227,46.33914263,"Pr,Rg,I,Asr,T",True,high,46.25,11.75,46.25_11.75,10.67568924114304,ARPAV official station-network documentation,2024-12
+37,Passo Falzarego,BL,2090,12.00683651,46.51873107,"Pr,Asr,T",True,high,46.5,12.0,46.50_12.00,2.1475085211220537,ARPAV official station-network documentation,2024-12
+80,Passo Pordoi,BL,2154,11.82249512,46.48343791,"Pr,Rg,I,Asr,T",True,high,46.5,11.75,46.50_11.75,5.847323549764282,ARPAV official station-network documentation,2024-12
+220,Treviso,TV,19,12.22154715,45.68093386,"Pr,Rg,I,B,T",True,low,45.75,12.25,45.75_12.25,7.991210375974747,ARPAV official station-network documentation,2024-12
+240,Vittorio Veneto,TV,123,12.30760378,45.98539025,"Pr,Rg,I,Asr,T",True,low,46.0,12.25,46.00_12.25,4.737306556668475,ARPAV official station-network documentation,2024-12
+189,Valdobbiadene - Bigolino,TV,225,12.0070972,45.88205751,"Pr,I,U,Asr,T",True,low,46.0,12.0,46.00_12.00,13.126101841922923,ARPAV official station-network documentation,2024-12
+156,Crespano del Grappa,TV,404,11.84066348,45.84169964,"Pr,Rg,I,Asr,T",True,low,45.75,11.75,45.75_11.75,12.384452779711904,ARPAV official station-network documentation,2024-12
+68,Castana,VI,420,11.30843985,45.81551626,"Pr,Rg,I,Asr,T",True,low,45.75,11.25,45.75_11.25,8.579574646347497,ARPAV official station-network documentation,2024-12
+139,Lusiana,VI,767,11.58812049,45.78414598,"Pr,Rg,I,Asr,T",True,mid,45.75,11.5,45.75_11.50,7.819006477972576,ARPAV official station-network documentation,2024-12
+218,Asiago - aeroporto,VI,1016,11.51100804,45.88342502,"Pr,Rg,I,Asr,T,B,Rr",True,mid,46.0,11.5,46.00_11.50,12.990480616820784,ARPAV official station-network documentation,2024-12
+192,Passo Xomo (Posina),VI,1051,11.2376662,45.77777304,"Pr,I,Asr,T",True,mid,45.75,11.25,45.75_11.25,3.233034286730401,ARPAV official station-network documentation,2024-12
+135,Rifugio la Guardia (Recoaro Terme),VI,1130,11.18131677,45.71889138,"Pr,Rg,I,Asr,T",True,mid,45.75,11.25,45.75_11.25,6.354656056255155,ARPAV official station-network documentation,2024-12
+248,Piana di Marcesina - Rendole,VI,1310,11.61226574,45.94933182,"Pr,Rg,I,Asr,T",True,mid,46.0,11.5,46.00_11.50,10.344549449009143,ARPAV official station-network documentation,2024-12
+166,Lugugnana (Portogruaro),VE,0,12.94668823,45.70491156,"P,Rg,I,U,Asr,T,TS",True,low,45.75,13.0,45.75_13.00,6.500831930537985,ARPAV official station-network documentation,2024-12
+163,Noventa di Piave - Grassaga,VE,1,12.58851069,45.66841156,"Pr,Rg,I,U,Asr,T",True,low,45.75,12.5,45.75_12.50,11.381499894338527,ARPAV official station-network documentation,2024-12
+159,Portogruaro - Lison,VE,2,12.76128681,45.74548888,"Pr,Rg,I,U,V,F,Rr,Asr,T,T05,TS,W",True,low,45.75,12.75,45.75_12.75,1.0092684949448956,ARPAV official station-network documentation,2024-12
+165,Fossalta di Portogruaro,VE,3,12.89394125,45.77566742,"P,Rg,I,U,Asr,T",True,low,45.75,13.0,45.75_13.00,8.708286325522586,ARPAV official station-network documentation,2024-12

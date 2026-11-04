@@ -1,0 +1,4 @@
+station_id,station_name,validation_role,state,latitude,longitude,elevation_m,elevation_band,nearest_era5_grid_id,nearest_era5_distance_km,expected_days,temperature_complete_days,precipitation_complete_days,joint_complete_days,temperature_coverage_pct,precipitation_coverage_pct,joint_coverage_pct
+55,Lienz,primary,Tirol,46.82555,12.80639,661.0,low,46.75_12.75,9.434273843037689,5844,5796,5836,5795,99.17864476386036,99.86310746064339,99.1615331964408
+130,Sillian,primary,Tirol,46.74644,12.42358,1081.4,mid,46.75_12.50,5.835994562722091,5844,5798,5823,5787,99.21286789869951,99.64065708418892,99.02464065708418
+185,St.Jakob im Defereggental,sensitivity,Tirol,46.91694,12.35389,1383.0,mid,46.75_12.25,20.17520290969076,5844,5802,5800,5770,99.28131416837782,99.24709103353867,98.73374401095141

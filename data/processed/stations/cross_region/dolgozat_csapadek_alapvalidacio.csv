@@ -1,0 +1,5 @@
+﻿Régió;Elsődleges referenciaállomások;Érvényes állomásnapok száma;Állomási napi átlagos csapadék (mm);ERA5 napi átlagos csapadék (mm);Átlagos abszolút hiba (MAE) (mm);Négyzetes középhiba négyzetgyöke (RMSE) (mm);Torzítás, ERA5 − állomás (mm);Pearson-féle korrelációs együttható (r)
+Trentino;"Tione; Lavarone; Passo Rolle";17307;3,943;4,365;2,732;6,264;0,421;0,810
+Dél-Tirol;"St. Martin in Passeier; Toblach; Hintermartell";17523;2,651;3,707;2,491;5,183;1,056;0,735
+Friuli–Venezia Giulia;"Enemonzo; Piancavallo";11671;6,699;5,269;4,714;14,620;-1,430;0,767
+Ausztria (Kelet-Tirol);"Lienz; Sillian";11659;2,822;4,126;2,501;4,796;1,304;0,816

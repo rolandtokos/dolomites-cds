@@ -1,0 +1,13 @@
+﻿regio,station_id,station_name,latitude,longitude,station_elevation_m,era5_latitude,era5_longitude,era5_elevation_m,reported_distance_km,computed_distance_km,station_minus_era5_elevation_m,reported_elevation_difference_m,absolute_elevation_difference_m,validation_source,quality_flags
+Trentino,T0032,Lavarone,45.940308,11.253721,1155.000000,46.000000,11.250000,,6.644000,6.643684,,,,data/processed/analytics/stations/meteotrentino/validation/era5_vs_meteotrentino_summary_2010_2025.csv,
+Trentino,T0103,Passo Rolle,46.297919,11.787124,2012.000000,46.250000,11.750000,,6.044000,6.044240,,,,data/processed/analytics/stations/meteotrentino/validation/era5_vs_meteotrentino_summary_2010_2025.csv,
+Trentino,T0179,Tione,46.041087,10.730879,533.000000,46.000000,10.750000,,4.801000,4.801306,,,,data/processed/analytics/stations/meteotrentino/validation/era5_vs_meteotrentino_summary_2010_2025.csv,
+Dél-Tirol,11400MS,11400MS,46.516900,10.726900,1720.000000,,,2084.895637,2.580044,,-364.895637,364.895637,364.895637,reports/validation/south_tyrol/south_tyrol_era5_elevation_mismatch.csv,
+Dél-Tirol,22210MS,22210MS,46.782200,11.229400,588.000000,,,1774.490835,3.909180,,-1186.490835,1186.490835,1186.490835,reports/validation/south_tyrol/south_tyrol_era5_elevation_mismatch.csv,
+Dél-Tirol,41000MS,41000MS,46.729900,12.219100,1219.000000,,,1798.476472,3.246510,,-579.476472,579.476472,579.476472,reports/validation/south_tyrol/south_tyrol_era5_elevation_mismatch.csv,
+Friuli–Venezia Giulia,ENE,Enemonzo,46.410416,12.862536,438.000000,,,1272.902388,13.173661,,-834.902388,834.902388,834.902388,data/processed/stations/fvg/validation/fvg_era5_elevation_mismatch.csv,
+Friuli–Venezia Giulia,FSP,Forni di Sopra,46.409798,12.593680,922.000000,,,1463.020509,12.332942,,-541.020509,541.020509,541.020509,data/processed/stations/fvg/validation/fvg_era5_elevation_mismatch.csv,
+Friuli–Venezia Giulia,PIA,Piancavallo,46.114922,12.524386,1275.000000,,,294.648045,12.916557,,980.351955,-980.351955,980.351955,data/processed/stations/fvg/validation/fvg_era5_elevation_mismatch.csv,
+Ausztria (Kelet-Tirol),55,Lienz,46.825550,12.806390,661.000000,,,1663.556864,9.434274,,-1002.556864,1002.556864,1002.556864,data/processed/stations/austria/validation/austria_era5_elevation_mismatch.csv,
+Ausztria (Kelet-Tirol),130,Sillian,46.746440,12.423580,1081.400000,,,1769.520913,5.835995,,-688.120913,688.120913,688.120913,data/processed/stations/austria/validation/austria_era5_elevation_mismatch.csv,
+Ausztria (Kelet-Tirol),185,St.Jakob im Defereggental,46.916940,12.353890,1383.000000,,,1798.476472,20.175203,,-415.476472,415.476472,415.476472,data/processed/stations/austria/validation/austria_era5_elevation_mismatch.csv,

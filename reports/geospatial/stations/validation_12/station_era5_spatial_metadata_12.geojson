@@ -1,0 +1,317 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.253721,
+          45.940308
+        ]
+      },
+      "properties": {
+        "regio": "Trentino",
+        "station_id": "T0032",
+        "station_name": "Lavarone",
+        "station_elevation_m": 1155.0,
+        "era5_latitude": 46.0,
+        "era5_longitude": 11.25,
+        "era5_elevation_m": null,
+        "reported_distance_km": 6.644,
+        "computed_distance_km": 6.643683541847222,
+        "station_minus_era5_elevation_m": null,
+        "reported_elevation_difference_m": null,
+        "absolute_elevation_difference_m": null,
+        "validation_source": "data/processed/analytics/stations/meteotrentino/validation/era5_vs_meteotrentino_summary_2010_2025.csv",
+        "quality_flags": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.787124,
+          46.297919
+        ]
+      },
+      "properties": {
+        "regio": "Trentino",
+        "station_id": "T0103",
+        "station_name": "Passo Rolle",
+        "station_elevation_m": 2012.0,
+        "era5_latitude": 46.25,
+        "era5_longitude": 11.75,
+        "era5_elevation_m": null,
+        "reported_distance_km": 6.044,
+        "computed_distance_km": 6.044240109870797,
+        "station_minus_era5_elevation_m": null,
+        "reported_elevation_difference_m": null,
+        "absolute_elevation_difference_m": null,
+        "validation_source": "data/processed/analytics/stations/meteotrentino/validation/era5_vs_meteotrentino_summary_2010_2025.csv",
+        "quality_flags": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.730879,
+          46.041087
+        ]
+      },
+      "properties": {
+        "regio": "Trentino",
+        "station_id": "T0179",
+        "station_name": "Tione",
+        "station_elevation_m": 533.0,
+        "era5_latitude": 46.0,
+        "era5_longitude": 10.75,
+        "era5_elevation_m": null,
+        "reported_distance_km": 4.801,
+        "computed_distance_km": 4.801306478517638,
+        "station_minus_era5_elevation_m": null,
+        "reported_elevation_difference_m": null,
+        "absolute_elevation_difference_m": null,
+        "validation_source": "data/processed/analytics/stations/meteotrentino/validation/era5_vs_meteotrentino_summary_2010_2025.csv",
+        "quality_flags": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.7269,
+          46.5169
+        ]
+      },
+      "properties": {
+        "regio": "Dél-Tirol",
+        "station_id": "11400MS",
+        "station_name": "11400MS",
+        "station_elevation_m": 1720.0,
+        "era5_latitude": null,
+        "era5_longitude": null,
+        "era5_elevation_m": 2084.8956368255217,
+        "reported_distance_km": 2.5800443460153124,
+        "computed_distance_km": null,
+        "station_minus_era5_elevation_m": -364.8956368255217,
+        "reported_elevation_difference_m": 364.8956368255217,
+        "absolute_elevation_difference_m": 364.8956368255217,
+        "validation_source": "reports/validation/south_tyrol/south_tyrol_era5_elevation_mismatch.csv",
+        "quality_flags": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.2294,
+          46.7822
+        ]
+      },
+      "properties": {
+        "regio": "Dél-Tirol",
+        "station_id": "22210MS",
+        "station_name": "22210MS",
+        "station_elevation_m": 588.0,
+        "era5_latitude": null,
+        "era5_longitude": null,
+        "era5_elevation_m": 1774.4908349818747,
+        "reported_distance_km": 3.9091795241106286,
+        "computed_distance_km": null,
+        "station_minus_era5_elevation_m": -1186.4908349818747,
+        "reported_elevation_difference_m": 1186.4908349818747,
+        "absolute_elevation_difference_m": 1186.4908349818747,
+        "validation_source": "reports/validation/south_tyrol/south_tyrol_era5_elevation_mismatch.csv",
+        "quality_flags": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.2191,
+          46.7299
+        ]
+      },
+      "properties": {
+        "regio": "Dél-Tirol",
+        "station_id": "41000MS",
+        "station_name": "41000MS",
+        "station_elevation_m": 1219.0,
+        "era5_latitude": null,
+        "era5_longitude": null,
+        "era5_elevation_m": 1798.4764722790148,
+        "reported_distance_km": 3.246510306262347,
+        "computed_distance_km": null,
+        "station_minus_era5_elevation_m": -579.4764722790148,
+        "reported_elevation_difference_m": 579.4764722790148,
+        "absolute_elevation_difference_m": 579.4764722790148,
+        "validation_source": "reports/validation/south_tyrol/south_tyrol_era5_elevation_mismatch.csv",
+        "quality_flags": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.862536,
+          46.410416
+        ]
+      },
+      "properties": {
+        "regio": "Friuli–Venezia Giulia",
+        "station_id": "ENE",
+        "station_name": "Enemonzo",
+        "station_elevation_m": 438.0,
+        "era5_latitude": null,
+        "era5_longitude": null,
+        "era5_elevation_m": 1272.902387984174,
+        "reported_distance_km": 13.17366055050916,
+        "computed_distance_km": null,
+        "station_minus_era5_elevation_m": -834.9023879841741,
+        "reported_elevation_difference_m": 834.9023879841741,
+        "absolute_elevation_difference_m": 834.9023879841741,
+        "validation_source": "data/processed/stations/fvg/validation/fvg_era5_elevation_mismatch.csv",
+        "quality_flags": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.59368,
+          46.409798
+        ]
+      },
+      "properties": {
+        "regio": "Friuli–Venezia Giulia",
+        "station_id": "FSP",
+        "station_name": "Forni di Sopra",
+        "station_elevation_m": 922.0,
+        "era5_latitude": null,
+        "era5_longitude": null,
+        "era5_elevation_m": 1463.020509360995,
+        "reported_distance_km": 12.332942065398818,
+        "computed_distance_km": null,
+        "station_minus_era5_elevation_m": -541.020509360995,
+        "reported_elevation_difference_m": 541.020509360995,
+        "absolute_elevation_difference_m": 541.020509360995,
+        "validation_source": "data/processed/stations/fvg/validation/fvg_era5_elevation_mismatch.csv",
+        "quality_flags": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.524386,
+          46.114922
+        ]
+      },
+      "properties": {
+        "regio": "Friuli–Venezia Giulia",
+        "station_id": "PIA",
+        "station_name": "Piancavallo",
+        "station_elevation_m": 1275.0,
+        "era5_latitude": null,
+        "era5_longitude": null,
+        "era5_elevation_m": 294.64804534741734,
+        "reported_distance_km": 12.916557216820928,
+        "computed_distance_km": null,
+        "station_minus_era5_elevation_m": 980.3519546525827,
+        "reported_elevation_difference_m": -980.3519546525827,
+        "absolute_elevation_difference_m": 980.3519546525827,
+        "validation_source": "data/processed/stations/fvg/validation/fvg_era5_elevation_mismatch.csv",
+        "quality_flags": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.80639,
+          46.82555
+        ]
+      },
+      "properties": {
+        "regio": "Ausztria (Kelet-Tirol)",
+        "station_id": "55",
+        "station_name": "Lienz",
+        "station_elevation_m": 661.0,
+        "era5_latitude": null,
+        "era5_longitude": null,
+        "era5_elevation_m": 1663.5568641559555,
+        "reported_distance_km": 9.434273843037689,
+        "computed_distance_km": null,
+        "station_minus_era5_elevation_m": -1002.5568641559555,
+        "reported_elevation_difference_m": 1002.5568641559555,
+        "absolute_elevation_difference_m": 1002.5568641559555,
+        "validation_source": "data/processed/stations/austria/validation/austria_era5_elevation_mismatch.csv",
+        "quality_flags": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.42358,
+          46.74644
+        ]
+      },
+      "properties": {
+        "regio": "Ausztria (Kelet-Tirol)",
+        "station_id": "130",
+        "station_name": "Sillian",
+        "station_elevation_m": 1081.4,
+        "era5_latitude": null,
+        "era5_longitude": null,
+        "era5_elevation_m": 1769.5209134235442,
+        "reported_distance_km": 5.835994562722091,
+        "computed_distance_km": null,
+        "station_minus_era5_elevation_m": -688.1209134235442,
+        "reported_elevation_difference_m": 688.1209134235442,
+        "absolute_elevation_difference_m": 688.1209134235442,
+        "validation_source": "data/processed/stations/austria/validation/austria_era5_elevation_mismatch.csv",
+        "quality_flags": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.35389,
+          46.91694
+        ]
+      },
+      "properties": {
+        "regio": "Ausztria (Kelet-Tirol)",
+        "station_id": "185",
+        "station_name": "St.Jakob im Defereggental",
+        "station_elevation_m": 1383.0,
+        "era5_latitude": null,
+        "era5_longitude": null,
+        "era5_elevation_m": 1798.4764722790148,
+        "reported_distance_km": 20.17520290969076,
+        "computed_distance_km": null,
+        "station_minus_era5_elevation_m": -415.47647227901484,
+        "reported_elevation_difference_m": 415.47647227901484,
+        "absolute_elevation_difference_m": 415.47647227901484,
+        "validation_source": "data/processed/stations/austria/validation/austria_era5_elevation_mismatch.csv",
+        "quality_flags": ""
+      }
+    }
+  ]
+}

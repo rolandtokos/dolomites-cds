@@ -1,0 +1,5 @@
+﻿valtozo,mutato,eredeti_n,eredeti_pearson_r,eredeti_spearman_rho,loo_pearson_min,loo_pearson_max,loo_spearman_min,loo_spearman_max,legnagyobb_hatast_kivalto_allomas,max_abs_pearson_valtozas
+Tmin,Rácsponttávolság,12,-0.036811,-0.097902,-0.253763,0.290743,-0.281818,0.172727,185,0.327554
+Tmin,Abszolút magasságkülönbség,9,0.743267,0.600000,0.628572,0.877221,0.476190,0.785714,11400MS,0.133953
+Tmax,Rácsponttávolság,12,-0.035749,-0.006993,-0.121418,0.235712,-0.109091,0.190909,185,0.271461
+Tmax,Abszolút magasságkülönbség,9,0.972389,0.966667,0.957258,0.988318,0.952381,0.976190,FSP,0.015929

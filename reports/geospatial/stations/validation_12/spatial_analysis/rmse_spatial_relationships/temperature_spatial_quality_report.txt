@@ -1,0 +1,18 @@
+ERA5 — TÉRBELI HIBAKAPCSOLATOK: ELLENŐRZÉSI JELENTÉS
+===========================================================================
+Eredeti metrikasorok: 36
+Felhasznált Tmin/Tmax sorok: 24
+Kizárt Tmean sorok: 9
+Kizárt csapadéksorok: 3
+Vizsgált egyedi állomások: 12
+Hiányzó magasságkülönbség, állomásonként: 3
+Külön nem dokumentált mértékegység, metrikasoronként: 18
+
+MÓDSZERTANI KORLÁTOK:
+- Az állomások száma kicsi (távolságnál n=12, magasságnál n=9).
+- A Tmin és Tmax változókat külön értékeljük.
+- A regionális források időszaka és számítási módszere
+  a végleges összehasonlítás előtt ellenőrzendő.
+- A regionális mértékegységek egyezése ellenőrzendő.
+- A korreláció nem bizonyít ok-okozati összefüggést.
+- A hiányzó magasságadatokat nem pótoljuk nullával.

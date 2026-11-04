@@ -1,0 +1,13 @@
+ERA5 — TÉRINFORMATIKAI ADATMINŐSÉGI ELLENŐRZÉS
+========================================================================
+Vizsgált állomások: 12
+Közölt rácsponttávolsággal: 12
+Tényleges ERA5-rácspontkoordinátával: 3
+Abszolút magasságkülönbséggel: 9
+Figyelmeztetések: 0
+
+A távolságok a validációs forrásokból származnak.
+Az állomási validációs rács nem feltétlenül azonos az 50 pontos GEE-ráccsal.
+
+FIGYELMEZTETÉSEK:
+Nincs feltárt eltérés.

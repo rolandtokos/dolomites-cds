@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_d30f8cffd674f9e9f2bdba509c34eae7 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+
+</head>
+<body>
+
+
+            <div class="folium-map" id="map_d30f8cffd674f9e9f2bdba509c34eae7" ></div>
+
+</body>
+<script>
+
+
+            var map_d30f8cffd674f9e9f2bdba509c34eae7 = L.map(
+                "map_d30f8cffd674f9e9f2bdba509c34eae7",
+                {
+                    center: [46.414431727142855, 11.706193919523809],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 8,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_d30f8cffd674f9e9f2bdba509c34eae7);
+
+
+
+
+
+            var tile_layer_24a479b8a2859a816c2c6c96cb6509f0 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+
+
+            var tile_layer_5c44fbfed541ba11109d18eea9da5044 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Shaded_Relief/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri, USGS, NOAA",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+
+
+            tile_layer_5c44fbfed541ba11109d18eea9da5044.addTo(map_d30f8cffd674f9e9f2bdba509c34eae7);
+
+
+            var feature_group_41568e3ac7bcdad2bc0eedc96ffa0976 = L.featureGroup(
+                {
+}
+            );
+
+
+            var circle_marker_e66cf80d4303b921d3cae8228c45cc89 = L.circleMarker(
+                [46.041087, 10.730879],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d95f02", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_41568e3ac7bcdad2bc0eedc96ffa0976);
+
+
+        var popup_5d9ed3fe4afa672fb30c25b15efa5cba = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_54e90838aacfcafe75c26bf33b161e63 = $(`<div id="html_54e90838aacfcafe75c26bf33b161e63" style="width: 100.0%; height: 100.0%;"><b>Tione</b><br>Azonosító: T0179<br>Régió: Trentino<br>Magasság: 533 m<br>Szélesség: 46.04109<br>Hosszúság: 10.73088</div>`)[0];
+                popup_5d9ed3fe4afa672fb30c25b15efa5cba.setContent(html_54e90838aacfcafe75c26bf33b161e63);
+
+
+
+        circle_marker_e66cf80d4303b921d3cae8228c45cc89.bindPopup(popup_5d9ed3fe4afa672fb30c25b15efa5cba)
+        ;
+
+
+
+
+            circle_marker_e66cf80d4303b921d3cae8228c45cc89.bindTooltip(
+                `<div>
+                     T0179 — Trentino
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_54b50869ccd2b12753f80830b108a40e = L.circleMarker(
+                [46.06188027, 11.24426731],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d95f02", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_41568e3ac7bcdad2bc0eedc96ffa0976);
+
+
+        var popup_901c2ac809ca0bab44ac3ecdbb47638e = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_a1838aea0cb802db83caf70d4c9e8ab2 = $(`<div id="html_a1838aea0cb802db83caf70d4c9e8ab2" style="width: 100.0%; height: 100.0%;"><b>Pergine</b><br>Azonosító: T0409<br>Régió: Trentino<br>Magasság: 498 m<br>Szélesség: 46.06188<br>Hosszúság: 11.24427</div>`)[0];
+                popup_901c2ac809ca0bab44ac3ecdbb47638e.setContent(html_a1838aea0cb802db83caf70d4c9e8ab2);
+
+
+
+        circle_marker_54b50869ccd2b12753f80830b108a40e.bindPopup(popup_901c2ac809ca0bab44ac3ecdbb47638e)
+        ;
+
+
+
+
+            circle_marker_54b50869ccd2b12753f80830b108a40e.bindTooltip(
+                `<div>
+                     T0409 — Trentino
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_6787d66c1c1df0843965c151d722dd5d = L.circleMarker(
+                [45.940308, 11.253721],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d95f02", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_41568e3ac7bcdad2bc0eedc96ffa0976);
+
+
+        var popup_22f7c9d6f2da2b1c519b8b7f7f0c564e = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_d296a7873daca0d2cf9cbf3a5cc106e3 = $(`<div id="html_d296a7873daca0d2cf9cbf3a5cc106e3" style="width: 100.0%; height: 100.0%;"><b>Lavarone</b><br>Azonosító: T0032<br>Régió: Trentino<br>Magasság: 1155 m<br>Szélesség: 45.94031<br>Hosszúság: 11.25372</div>`)[0];
+                popup_22f7c9d6f2da2b1c519b8b7f7f0c564e.setContent(html_d296a7873daca0d2cf9cbf3a5cc106e3);
+
+
+
+        circle_marker_6787d66c1c1df0843965c151d722dd5d.bindPopup(popup_22f7c9d6f2da2b1c519b8b7f7f0c564e)
+        ;
+
+
+
+
+            circle_marker_6787d66c1c1df0843965c151d722dd5d.bindTooltip(
+                `<div>
+                     T0032 — Trentino
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_208f9b9def9565725d86332495b8475f = L.circleMarker(
+                [46.313313, 10.795904],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d95f02", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_41568e3ac7bcdad2bc0eedc96ffa0976);
+
+
+        var popup_f210b73bf85efb28c9dc35260fa939cb = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_9ab9ae67e5ca2fd036ea5b097b540c8b = $(`<div id="html_9ab9ae67e5ca2fd036ea5b097b540c8b" style="width: 100.0%; height: 100.0%;"><b>Mezzana</b><br>Azonosító: T0071<br>Régió: Trentino<br>Magasság: 905 m<br>Szélesség: 46.31331<br>Hosszúság: 10.79590</div>`)[0];
+                popup_f210b73bf85efb28c9dc35260fa939cb.setContent(html_9ab9ae67e5ca2fd036ea5b097b540c8b);
+
+
+
+        circle_marker_208f9b9def9565725d86332495b8475f.bindPopup(popup_f210b73bf85efb28c9dc35260fa939cb)
+        ;
+
+
+
+
+            circle_marker_208f9b9def9565725d86332495b8475f.bindTooltip(
+                `<div>
+                     T0071 — Trentino
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_764ef0b4803d6ef4d93c091f3cc196e0 = L.circleMarker(
+                [46.056924, 11.629929],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d95f02", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_41568e3ac7bcdad2bc0eedc96ffa0976);
+
+
+        var popup_c7164bec227231e317e294711000ff54 = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_a4a07be91eb578947ba46f242eae78f4 = $(`<div id="html_a4a07be91eb578947ba46f242eae78f4" style="width: 100.0%; height: 100.0%;"><b>Castello Tesino</b><br>Azonosító: T0469<br>Régió: Trentino<br>Magasság: 801 m<br>Szélesség: 46.05692<br>Hosszúság: 11.62993</div>`)[0];
+                popup_c7164bec227231e317e294711000ff54.setContent(html_a4a07be91eb578947ba46f242eae78f4);
+
+
+
+        circle_marker_764ef0b4803d6ef4d93c091f3cc196e0.bindPopup(popup_c7164bec227231e317e294711000ff54)
+        ;
+
+
+
+
+            circle_marker_764ef0b4803d6ef4d93c091f3cc196e0.bindTooltip(
+                `<div>
+                     T0469 — Trentino
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_425e77f0101a317797e7046c4827c32f = L.circleMarker(
+                [46.297919, 11.787124],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d95f02", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_41568e3ac7bcdad2bc0eedc96ffa0976);
+
+
+        var popup_da80c5ddb4b7fc3c161dd5ca6c61f6b9 = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_10deb78526844c58ee383c915f18b174 = $(`<div id="html_10deb78526844c58ee383c915f18b174" style="width: 100.0%; height: 100.0%;"><b>Passo Rolle</b><br>Azonosító: T0103<br>Régió: Trentino<br>Magasság: 2012 m<br>Szélesség: 46.29792<br>Hosszúság: 11.78712</div>`)[0];
+                popup_da80c5ddb4b7fc3c161dd5ca6c61f6b9.setContent(html_10deb78526844c58ee383c915f18b174);
+
+
+
+        circle_marker_425e77f0101a317797e7046c4827c32f.bindPopup(popup_da80c5ddb4b7fc3c161dd5ca6c61f6b9)
+        ;
+
+
+
+
+            circle_marker_425e77f0101a317797e7046c4827c32f.bindTooltip(
+                `<div>
+                     T0103 — Trentino
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_3607d626e61081d838f6ea7fd9142a3c = L.circleMarker(
+                [46.250369, 11.491486],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d95f02", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_41568e3ac7bcdad2bc0eedc96ffa0976);
+
+
+        var popup_4bb7ddb44041cb5d3bd3b0a336d1740a = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_098f1adecb3c47ddc6c869c43e41c75d = $(`<div id="html_098f1adecb3c47ddc6c869c43e41c75d" style="width: 100.0%; height: 100.0%;"><b>Cermis (Casere)</b><br>Azonosító: T0227<br>Régió: Trentino<br>Magasság: 1900 m<br>Szélesség: 46.25037<br>Hosszúság: 11.49149</div>`)[0];
+                popup_4bb7ddb44041cb5d3bd3b0a336d1740a.setContent(html_098f1adecb3c47ddc6c869c43e41c75d);
+
+
+
+        circle_marker_3607d626e61081d838f6ea7fd9142a3c.bindPopup(popup_4bb7ddb44041cb5d3bd3b0a336d1740a)
+        ;
+
+
+
+
+            circle_marker_3607d626e61081d838f6ea7fd9142a3c.bindTooltip(
+                `<div>
+                     T0227 — Trentino
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            feature_group_41568e3ac7bcdad2bc0eedc96ffa0976.addTo(map_d30f8cffd674f9e9f2bdba509c34eae7);
+
+
+            var feature_group_1d1341c9f3b94fb51c7f01bfb4397538 = L.featureGroup(
+                {
+}
+            );
+
+
+            var circle_marker_6bf705bf8cf521a7477a34c2b7536bab = L.circleMarker(
+                [46.7822, 11.2294],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f78b4", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_1d1341c9f3b94fb51c7f01bfb4397538);
+
+
+        var popup_5c8a09b41cc30427898874552396c8e8 = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_e9e347550a189b137375b29698efaa22 = $(`<div id="html_e9e347550a189b137375b29698efaa22" style="width: 100.0%; height: 100.0%;"><b>22210MS</b><br>Azonosító: 22210MS<br>Régió: Dél-Tirol<br>Magasság: 588 m<br>Szélesség: 46.78220<br>Hosszúság: 11.22940</div>`)[0];
+                popup_5c8a09b41cc30427898874552396c8e8.setContent(html_e9e347550a189b137375b29698efaa22);
+
+
+
+        circle_marker_6bf705bf8cf521a7477a34c2b7536bab.bindPopup(popup_5c8a09b41cc30427898874552396c8e8)
+        ;
+
+
+
+
+            circle_marker_6bf705bf8cf521a7477a34c2b7536bab.bindTooltip(
+                `<div>
+                     22210MS — Dél-Tirol
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_3a56e253573480f19178a86290a727e4 = L.circleMarker(
+                [46.4977, 11.3128],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f78b4", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_1d1341c9f3b94fb51c7f01bfb4397538);
+
+
+        var popup_0adb637cee12dba16dda2f2f2d5a47bd = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_68ea22182c226657e15b2b63c0419df6 = $(`<div id="html_68ea22182c226657e15b2b63c0419df6" style="width: 100.0%; height: 100.0%;"><b>83200MS</b><br>Azonosító: 83200MS<br>Régió: Dél-Tirol<br>Magasság: 245 m<br>Szélesség: 46.49770<br>Hosszúság: 11.31280</div>`)[0];
+                popup_0adb637cee12dba16dda2f2f2d5a47bd.setContent(html_68ea22182c226657e15b2b63c0419df6);
+
+
+
+        circle_marker_3a56e253573480f19178a86290a727e4.bindPopup(popup_0adb637cee12dba16dda2f2f2d5a47bd)
+        ;
+
+
+
+
+            circle_marker_3a56e253573480f19178a86290a727e4.bindTooltip(
+                `<div>
+                     83200MS — Dél-Tirol
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_be6d14c88933b9802e432e82970b620f = L.circleMarker(
+                [46.2362, 11.1855],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f78b4", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_1d1341c9f3b94fb51c7f01bfb4397538);
+
+
+        var popup_581d29a8e74ca030a57c2021ec8caf02 = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_a8dd3f0968cef395c4ec5746fc4792a0 = $(`<div id="html_a8dd3f0968cef395c4ec5746fc4792a0" style="width: 100.0%; height: 100.0%;"><b>88820MS</b><br>Azonosító: 88820MS<br>Régió: Dél-Tirol<br>Magasság: 212 m<br>Szélesség: 46.23620<br>Hosszúság: 11.18550</div>`)[0];
+                popup_581d29a8e74ca030a57c2021ec8caf02.setContent(html_a8dd3f0968cef395c4ec5746fc4792a0);
+
+
+
+        circle_marker_be6d14c88933b9802e432e82970b620f.bindPopup(popup_581d29a8e74ca030a57c2021ec8caf02)
+        ;
+
+
+
+
+            circle_marker_be6d14c88933b9802e432e82970b620f.bindTooltip(
+                `<div>
+                     88820MS — Dél-Tirol
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_2b4c457dc9ec34077914dd23a27debcc = L.circleMarker(
+                [46.5134, 11.506],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f78b4", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_1d1341c9f3b94fb51c7f01bfb4397538);
+
+
+        var popup_c930063016ed4a7fd073722728ecfa57 = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_aa8ec4f329a0909c91debcf5857cac39 = $(`<div id="html_aa8ec4f329a0909c91debcf5857cac39" style="width: 100.0%; height: 100.0%;"><b>75600MS</b><br>Azonosító: 75600MS<br>Régió: Dél-Tirol<br>Magasság: 840 m<br>Szélesség: 46.51340<br>Hosszúság: 11.50600</div>`)[0];
+                popup_c930063016ed4a7fd073722728ecfa57.setContent(html_aa8ec4f329a0909c91debcf5857cac39);
+
+
+
+        circle_marker_2b4c457dc9ec34077914dd23a27debcc.bindPopup(popup_c930063016ed4a7fd073722728ecfa57)
+        ;
+
+
+
+
+            circle_marker_2b4c457dc9ec34077914dd23a27debcc.bindTooltip(
+                `<div>
+                     75600MS — Dél-Tirol
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_cdb76ca4f3294215bd15eda6043002d4 = L.circleMarker(
+                [46.7299, 12.2191],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f78b4", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_1d1341c9f3b94fb51c7f01bfb4397538);
+
+
+        var popup_88f826f7b1ae11e4a67f24198f0b533e = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_47ec5c0b2075f8670a9a5f2fcab0076b = $(`<div id="html_47ec5c0b2075f8670a9a5f2fcab0076b" style="width: 100.0%; height: 100.0%;"><b>41000MS</b><br>Azonosító: 41000MS<br>Régió: Dél-Tirol<br>Magasság: 1219 m<br>Szélesség: 46.72990<br>Hosszúság: 12.21910</div>`)[0];
+                popup_88f826f7b1ae11e4a67f24198f0b533e.setContent(html_47ec5c0b2075f8670a9a5f2fcab0076b);
+
+
+
+        circle_marker_cdb76ca4f3294215bd15eda6043002d4.bindPopup(popup_88f826f7b1ae11e4a67f24198f0b533e)
+        ;
+
+
+
+
+            circle_marker_cdb76ca4f3294215bd15eda6043002d4.bindTooltip(
+                `<div>
+                     41000MS — Dél-Tirol
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_38d0908c628bb3f8226bf1ca293eaedd = L.circleMarker(
+                [46.529, 11.4638],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f78b4", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_1d1341c9f3b94fb51c7f01bfb4397538);
+
+
+        var popup_a98ad5f71735982c6684ff594a8e284a = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_b6388f0eb42e84e8c13243df5138afc2 = $(`<div id="html_b6388f0eb42e84e8c13243df5138afc2" style="width: 100.0%; height: 100.0%;"><b>79300MS</b><br>Azonosító: 79300MS<br>Régió: Dél-Tirol<br>Magasság: 987 m<br>Szélesség: 46.52900<br>Hosszúság: 11.46380</div>`)[0];
+                popup_a98ad5f71735982c6684ff594a8e284a.setContent(html_b6388f0eb42e84e8c13243df5138afc2);
+
+
+
+        circle_marker_38d0908c628bb3f8226bf1ca293eaedd.bindPopup(popup_a98ad5f71735982c6684ff594a8e284a)
+        ;
+
+
+
+
+            circle_marker_38d0908c628bb3f8226bf1ca293eaedd.bindTooltip(
+                `<div>
+                     79300MS — Dél-Tirol
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_d7600235cefaed8181274b9c41ce13db = L.circleMarker(
+                [46.5169, 10.7269],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f78b4", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_1d1341c9f3b94fb51c7f01bfb4397538);
+
+
+        var popup_ca0e3d8a4fc94c464e9309eb13776352 = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_790d95ef00a2e4bb5962f18ed210fc12 = $(`<div id="html_790d95ef00a2e4bb5962f18ed210fc12" style="width: 100.0%; height: 100.0%;"><b>11400MS</b><br>Azonosító: 11400MS<br>Régió: Dél-Tirol<br>Magasság: 1720 m<br>Szélesség: 46.51690<br>Hosszúság: 10.72690</div>`)[0];
+                popup_ca0e3d8a4fc94c464e9309eb13776352.setContent(html_790d95ef00a2e4bb5962f18ed210fc12);
+
+
+
+        circle_marker_d7600235cefaed8181274b9c41ce13db.bindPopup(popup_ca0e3d8a4fc94c464e9309eb13776352)
+        ;
+
+
+
+
+            circle_marker_d7600235cefaed8181274b9c41ce13db.bindTooltip(
+                `<div>
+                     11400MS — Dél-Tirol
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_032f7c658cd5b85d0b635f340f62ed84 = L.circleMarker(
+                [46.5119, 11.6888],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#1f78b4", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_1d1341c9f3b94fb51c7f01bfb4397538);
+
+
+        var popup_515fd0a1533ab04d9389b72452722d83 = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_2eb441d881c98eacf1cba54d6a2a1778 = $(`<div id="html_2eb441d881c98eacf1cba54d6a2a1778" style="width: 100.0%; height: 100.0%;"><b>74200MS</b><br>Azonosító: 74200MS<br>Régió: Dél-Tirol<br>Magasság: 2055 m<br>Szélesség: 46.51190<br>Hosszúság: 11.68880</div>`)[0];
+                popup_515fd0a1533ab04d9389b72452722d83.setContent(html_2eb441d881c98eacf1cba54d6a2a1778);
+
+
+
+        circle_marker_032f7c658cd5b85d0b635f340f62ed84.bindPopup(popup_515fd0a1533ab04d9389b72452722d83)
+        ;
+
+
+
+
+            circle_marker_032f7c658cd5b85d0b635f340f62ed84.bindTooltip(
+                `<div>
+                     74200MS — Dél-Tirol
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            feature_group_1d1341c9f3b94fb51c7f01bfb4397538.addTo(map_d30f8cffd674f9e9f2bdba509c34eae7);
+
+
+            var feature_group_7d35f2df3f02d63b93a2d2e4db54a364 = L.featureGroup(
+                {
+}
+            );
+
+
+            var circle_marker_c042f9a3ebbf2837d5e0b6bbbe5e092b = L.circleMarker(
+                [46.410416, 12.862536],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a3d9a", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_7d35f2df3f02d63b93a2d2e4db54a364);
+
+
+        var popup_e9c49a4317b45498d2de4df698d5fd26 = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_6e5f62319e641c6a5270d1800d54e582 = $(`<div id="html_6e5f62319e641c6a5270d1800d54e582" style="width: 100.0%; height: 100.0%;"><b>Enemonzo</b><br>Azonosító: ENE<br>Régió: Friuli–Venezia Giulia<br>Magasság: 438 m<br>Szélesség: 46.41042<br>Hosszúság: 12.86254</div>`)[0];
+                popup_e9c49a4317b45498d2de4df698d5fd26.setContent(html_6e5f62319e641c6a5270d1800d54e582);
+
+
+
+        circle_marker_c042f9a3ebbf2837d5e0b6bbbe5e092b.bindPopup(popup_e9c49a4317b45498d2de4df698d5fd26)
+        ;
+
+
+
+
+            circle_marker_c042f9a3ebbf2837d5e0b6bbbe5e092b.bindTooltip(
+                `<div>
+                     ENE — Friuli–Venezia Giulia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_ae886457b1353b6bec17504f3a09544e = L.circleMarker(
+                [46.409798, 12.59368],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a3d9a", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_7d35f2df3f02d63b93a2d2e4db54a364);
+
+
+        var popup_7defcf258b1232d10a5f3a290f71574b = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_22daaf6f2e1a45379bbf461219b7abd1 = $(`<div id="html_22daaf6f2e1a45379bbf461219b7abd1" style="width: 100.0%; height: 100.0%;"><b>Forni di Sopra</b><br>Azonosító: FSP<br>Régió: Friuli–Venezia Giulia<br>Magasság: 922 m<br>Szélesség: 46.40980<br>Hosszúság: 12.59368</div>`)[0];
+                popup_7defcf258b1232d10a5f3a290f71574b.setContent(html_22daaf6f2e1a45379bbf461219b7abd1);
+
+
+
+        circle_marker_ae886457b1353b6bec17504f3a09544e.bindPopup(popup_7defcf258b1232d10a5f3a290f71574b)
+        ;
+
+
+
+
+            circle_marker_ae886457b1353b6bec17504f3a09544e.bindTooltip(
+                `<div>
+                     FSP — Friuli–Venezia Giulia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_1d839f7151a7220081229727a754b42e = L.circleMarker(
+                [46.114922, 12.524386],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#6a3d9a", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_7d35f2df3f02d63b93a2d2e4db54a364);
+
+
+        var popup_8ac0277a7a0adb56a1f453f78cda2f94 = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_23b5cfe226a5af3fdcd38b481effb4de = $(`<div id="html_23b5cfe226a5af3fdcd38b481effb4de" style="width: 100.0%; height: 100.0%;"><b>Piancavallo</b><br>Azonosító: PIA<br>Régió: Friuli–Venezia Giulia<br>Magasság: 1275 m<br>Szélesség: 46.11492<br>Hosszúság: 12.52439</div>`)[0];
+                popup_8ac0277a7a0adb56a1f453f78cda2f94.setContent(html_23b5cfe226a5af3fdcd38b481effb4de);
+
+
+
+        circle_marker_1d839f7151a7220081229727a754b42e.bindPopup(popup_8ac0277a7a0adb56a1f453f78cda2f94)
+        ;
+
+
+
+
+            circle_marker_1d839f7151a7220081229727a754b42e.bindTooltip(
+                `<div>
+                     PIA — Friuli–Venezia Giulia
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            feature_group_7d35f2df3f02d63b93a2d2e4db54a364.addTo(map_d30f8cffd674f9e9f2bdba509c34eae7);
+
+
+            var feature_group_f4be50c6377d8453eeaefc1f4ca8053a = L.featureGroup(
+                {
+}
+            );
+
+
+            var circle_marker_ca1b3ef65a9808af52e34ea1c4a54316 = L.circleMarker(
+                [46.82555, 12.80639],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#238b45", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_f4be50c6377d8453eeaefc1f4ca8053a);
+
+
+        var popup_197385f2fbee6a921968816c663bb737 = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_d9c90ed034663f48cb607a837bf31591 = $(`<div id="html_d9c90ed034663f48cb607a837bf31591" style="width: 100.0%; height: 100.0%;"><b>Lienz</b><br>Azonosító: 55<br>Régió: Ausztria (Kelet-Tirol)<br>Magasság: 661 m<br>Szélesség: 46.82555<br>Hosszúság: 12.80639</div>`)[0];
+                popup_197385f2fbee6a921968816c663bb737.setContent(html_d9c90ed034663f48cb607a837bf31591);
+
+
+
+        circle_marker_ca1b3ef65a9808af52e34ea1c4a54316.bindPopup(popup_197385f2fbee6a921968816c663bb737)
+        ;
+
+
+
+
+            circle_marker_ca1b3ef65a9808af52e34ea1c4a54316.bindTooltip(
+                `<div>
+                     55 — Ausztria (Kelet-Tirol)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_9c2f1bc45780f461207bb398ecb618f6 = L.circleMarker(
+                [46.74644, 12.42358],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#238b45", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_f4be50c6377d8453eeaefc1f4ca8053a);
+
+
+        var popup_534f19597f2a7c4d91b3e33080f9e4e0 = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_34266f5e78241593257851fb36aff428 = $(`<div id="html_34266f5e78241593257851fb36aff428" style="width: 100.0%; height: 100.0%;"><b>Sillian</b><br>Azonosító: 130<br>Régió: Ausztria (Kelet-Tirol)<br>Magasság: 1081 m<br>Szélesség: 46.74644<br>Hosszúság: 12.42358</div>`)[0];
+                popup_534f19597f2a7c4d91b3e33080f9e4e0.setContent(html_34266f5e78241593257851fb36aff428);
+
+
+
+        circle_marker_9c2f1bc45780f461207bb398ecb618f6.bindPopup(popup_534f19597f2a7c4d91b3e33080f9e4e0)
+        ;
+
+
+
+
+            circle_marker_9c2f1bc45780f461207bb398ecb618f6.bindTooltip(
+                `<div>
+                     130 — Ausztria (Kelet-Tirol)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            var circle_marker_8d39327a0251110d9189e1931dbd92ad = L.circleMarker(
+                [46.91694, 12.35389],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#238b45", "fillOpacity": 1, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7, "stroke": true, "weight": 2}
+            ).addTo(feature_group_f4be50c6377d8453eeaefc1f4ca8053a);
+
+
+        var popup_4301a99e1487cabe430d6fb81958504a = L.popup({
+  "maxWidth": 320,
+});
+
+
+
+                var html_600b582a715b8931d986ed40ad828830 = $(`<div id="html_600b582a715b8931d986ed40ad828830" style="width: 100.0%; height: 100.0%;"><b>St.Jakob im Defereggental</b><br>Azonosító: 185<br>Régió: Ausztria (Kelet-Tirol)<br>Magasság: 1383 m<br>Szélesség: 46.91694<br>Hosszúság: 12.35389</div>`)[0];
+                popup_4301a99e1487cabe430d6fb81958504a.setContent(html_600b582a715b8931d986ed40ad828830);
+
+
+
+        circle_marker_8d39327a0251110d9189e1931dbd92ad.bindPopup(popup_4301a99e1487cabe430d6fb81958504a)
+        ;
+
+
+
+
+            circle_marker_8d39327a0251110d9189e1931dbd92ad.bindTooltip(
+                `<div>
+                     185 — Ausztria (Kelet-Tirol)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+
+
+            feature_group_f4be50c6377d8453eeaefc1f4ca8053a.addTo(map_d30f8cffd674f9e9f2bdba509c34eae7);
+
+
+            map_d30f8cffd674f9e9f2bdba509c34eae7.fitBounds(
+                [[45.940308, 10.7269], [46.91694, 12.862536]],
+                {}
+            );
+
+
+            var layer_control_46233a1631ab042b9ceb06f7c6fd52db_layers = {
+                base_layers : {
+                    "Utcai t\u00e9rk\u00e9p" : tile_layer_24a479b8a2859a816c2c6c96cb6509f0,
+                    "Domborzati t\u00e9rk\u00e9p" : tile_layer_5c44fbfed541ba11109d18eea9da5044,
+                },
+                overlays :  {
+                    "Trentino" : feature_group_41568e3ac7bcdad2bc0eedc96ffa0976,
+                    "D\u00e9l-Tirol" : feature_group_1d1341c9f3b94fb51c7f01bfb4397538,
+                    "Friuli\u2013Venezia Giulia" : feature_group_7d35f2df3f02d63b93a2d2e4db54a364,
+                    "Ausztria (Kelet-Tirol)" : feature_group_f4be50c6377d8453eeaefc1f4ca8053a,
+                },
+            };
+            let layer_control_46233a1631ab042b9ceb06f7c6fd52db = L.control.layers(
+                layer_control_46233a1631ab042b9ceb06f7c6fd52db_layers.base_layers,
+                layer_control_46233a1631ab042b9ceb06f7c6fd52db_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_d30f8cffd674f9e9f2bdba509c34eae7);
+
+
+</script>
+</html>

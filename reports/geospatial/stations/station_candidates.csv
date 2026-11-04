@@ -1,0 +1,22 @@
+﻿regio,station_id,station_name,latitude,longitude,elevation_m,koordinata_forrasa
+Trentino,T0179,Tione,46.041087,10.730879,533.0,data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv
+Trentino,T0409,Pergine,46.06188027,11.24426731,498.0,data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv
+Trentino,T0032,Lavarone,45.940308,11.253721,1155.0,data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv
+Trentino,T0071,Mezzana,46.313313,10.795904,905.0,data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv
+Trentino,T0469,Castello Tesino,46.056924,11.629929,801.0,data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv
+Trentino,T0103,Passo Rolle,46.297919,11.787124,2012.0,data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv
+Trentino,T0227,Cermis (Casere),46.250369,11.491486,1900.0,data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv
+Dél-Tirol,22210MS,22210MS,46.7822,11.2294,588.0,data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv
+Dél-Tirol,83200MS,83200MS,46.4977,11.3128,245.0,data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv
+Dél-Tirol,88820MS,88820MS,46.2362,11.1855,212.0,data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv
+Dél-Tirol,75600MS,75600MS,46.5134,11.506,840.0,data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv
+Dél-Tirol,41000MS,41000MS,46.7299,12.2191,1219.0,data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv
+Dél-Tirol,79300MS,79300MS,46.529,11.4638,987.0,data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv
+Dél-Tirol,11400MS,11400MS,46.5169,10.7269,1720.0,data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv
+Dél-Tirol,74200MS,74200MS,46.5119,11.6888,2055.0,data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv
+Friuli–Venezia Giulia,ENE,Enemonzo,46.410416,12.862536,438.0,data/processed/stations/fvg/fvg_selected_daily_summary_2010_2025.csv
+Friuli–Venezia Giulia,FSP,Forni di Sopra,46.409798,12.59368,922.0,data/processed/stations/fvg/fvg_selected_daily_summary_2010_2025.csv
+Friuli–Venezia Giulia,PIA,Piancavallo,46.114922,12.524386,1275.0,data/processed/stations/fvg/fvg_selected_daily_summary_2010_2025.csv
+Ausztria (Kelet-Tirol),55,Lienz,46.82555,12.80639,661.0,data/processed/stations/austria/geosphere_selected_daily_summary_2010_2025.csv
+Ausztria (Kelet-Tirol),130,Sillian,46.74644,12.42358,1081.4,data/processed/stations/austria/geosphere_selected_daily_summary_2010_2025.csv
+Ausztria (Kelet-Tirol),185,St.Jakob im Defereggental,46.91694,12.35389,1383.0,data/processed/stations/austria/geosphere_selected_daily_summary_2010_2025.csv

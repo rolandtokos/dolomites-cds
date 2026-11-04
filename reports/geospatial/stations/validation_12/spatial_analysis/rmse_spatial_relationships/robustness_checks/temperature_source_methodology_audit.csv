@@ -1,0 +1,25 @@
+﻿regio,station_id,valtozo,mertekegyseg_allapot,forrasfajl,forras_valtozo,forras_mertekegyseg,forras_leiro_mezok,ellenorizendo
+Trentino,T0179,Tmin,forrásban °C-ként jelölve,data/processed/analytics/stations/meteotrentino/validation/era5_vs_meteotrentino_summary_2010_2025.csv,min_temperature,degC,"{""variable"": ""min_temperature"", ""unit"": ""degC""}",NEM
+Trentino,T0179,Tmax,forrásban °C-ként jelölve,data/processed/analytics/stations/meteotrentino/validation/era5_vs_meteotrentino_summary_2010_2025.csv,max_temperature,degC,"{""variable"": ""max_temperature"", ""unit"": ""degC""}",NEM
+Trentino,T0032,Tmin,forrásban °C-ként jelölve,data/processed/analytics/stations/meteotrentino/validation/era5_vs_meteotrentino_summary_2010_2025.csv,min_temperature,degC,"{""variable"": ""min_temperature"", ""unit"": ""degC""}",NEM
+Trentino,T0032,Tmax,forrásban °C-ként jelölve,data/processed/analytics/stations/meteotrentino/validation/era5_vs_meteotrentino_summary_2010_2025.csv,max_temperature,degC,"{""variable"": ""max_temperature"", ""unit"": ""degC""}",NEM
+Trentino,T0103,Tmin,forrásban °C-ként jelölve,data/processed/analytics/stations/meteotrentino/validation/era5_vs_meteotrentino_summary_2010_2025.csv,min_temperature,degC,"{""variable"": ""min_temperature"", ""unit"": ""degC""}",NEM
+Trentino,T0103,Tmax,forrásban °C-ként jelölve,data/processed/analytics/stations/meteotrentino/validation/era5_vs_meteotrentino_summary_2010_2025.csv,max_temperature,degC,"{""variable"": ""max_temperature"", ""unit"": ""degC""}",NEM
+Dél-Tirol,22210MS,Tmin,nincs külön megadva – ellenőrizendő,reports/validation/south_tyrol/south_tyrol_temperature_validation_summary_2010_2025.csv,tmin,,"{""variable"": ""tmin""}",IGEN
+Dél-Tirol,22210MS,Tmax,nincs külön megadva – ellenőrizendő,reports/validation/south_tyrol/south_tyrol_temperature_validation_summary_2010_2025.csv,tmax,,"{""variable"": ""tmax""}",IGEN
+Dél-Tirol,41000MS,Tmin,nincs külön megadva – ellenőrizendő,reports/validation/south_tyrol/south_tyrol_temperature_validation_summary_2010_2025.csv,tmin,,"{""variable"": ""tmin""}",IGEN
+Dél-Tirol,41000MS,Tmax,nincs külön megadva – ellenőrizendő,reports/validation/south_tyrol/south_tyrol_temperature_validation_summary_2010_2025.csv,tmax,,"{""variable"": ""tmax""}",IGEN
+Dél-Tirol,11400MS,Tmin,nincs külön megadva – ellenőrizendő,reports/validation/south_tyrol/south_tyrol_temperature_validation_summary_2010_2025.csv,tmin,,"{""variable"": ""tmin""}",IGEN
+Dél-Tirol,11400MS,Tmax,nincs külön megadva – ellenőrizendő,reports/validation/south_tyrol/south_tyrol_temperature_validation_summary_2010_2025.csv,tmax,,"{""variable"": ""tmax""}",IGEN
+Friuli–Venezia Giulia,ENE,Tmin,nincs külön megadva – ellenőrizendő,data/processed/stations/fvg/validation/fvg_era5_temperature_metrics_2010_2025.csv,tmin,,"{""variable"": ""tmin""}",IGEN
+Friuli–Venezia Giulia,ENE,Tmax,nincs külön megadva – ellenőrizendő,data/processed/stations/fvg/validation/fvg_era5_temperature_metrics_2010_2025.csv,tmax,,"{""variable"": ""tmax""}",IGEN
+Friuli–Venezia Giulia,FSP,Tmin,nincs külön megadva – ellenőrizendő,data/processed/stations/fvg/validation/fvg_era5_temperature_metrics_2010_2025.csv,tmin,,"{""variable"": ""tmin""}",IGEN
+Friuli–Venezia Giulia,FSP,Tmax,nincs külön megadva – ellenőrizendő,data/processed/stations/fvg/validation/fvg_era5_temperature_metrics_2010_2025.csv,tmax,,"{""variable"": ""tmax""}",IGEN
+Friuli–Venezia Giulia,PIA,Tmin,nincs külön megadva – ellenőrizendő,data/processed/stations/fvg/validation/fvg_era5_temperature_metrics_2010_2025.csv,tmin,,"{""variable"": ""tmin""}",IGEN
+Friuli–Venezia Giulia,PIA,Tmax,nincs külön megadva – ellenőrizendő,data/processed/stations/fvg/validation/fvg_era5_temperature_metrics_2010_2025.csv,tmax,,"{""variable"": ""tmax""}",IGEN
+Ausztria (Kelet-Tirol),55,Tmin,nincs külön megadva – ellenőrizendő,data/processed/stations/austria/validation/austria_era5_temperature_metrics_2010_2025.csv,tmin,,"{""variable"": ""tmin""}",IGEN
+Ausztria (Kelet-Tirol),55,Tmax,nincs külön megadva – ellenőrizendő,data/processed/stations/austria/validation/austria_era5_temperature_metrics_2010_2025.csv,tmax,,"{""variable"": ""tmax""}",IGEN
+Ausztria (Kelet-Tirol),130,Tmin,nincs külön megadva – ellenőrizendő,data/processed/stations/austria/validation/austria_era5_temperature_metrics_2010_2025.csv,tmin,,"{""variable"": ""tmin""}",IGEN
+Ausztria (Kelet-Tirol),130,Tmax,nincs külön megadva – ellenőrizendő,data/processed/stations/austria/validation/austria_era5_temperature_metrics_2010_2025.csv,tmax,,"{""variable"": ""tmax""}",IGEN
+Ausztria (Kelet-Tirol),185,Tmin,nincs külön megadva – ellenőrizendő,data/processed/stations/austria/validation/austria_era5_temperature_metrics_2010_2025.csv,tmin,,"{""variable"": ""tmin""}",IGEN
+Ausztria (Kelet-Tirol),185,Tmax,nincs külön megadva – ellenőrizendő,data/processed/stations/austria/validation/austria_era5_temperature_metrics_2010_2025.csv,tmax,,"{""variable"": ""tmax""}",IGEN

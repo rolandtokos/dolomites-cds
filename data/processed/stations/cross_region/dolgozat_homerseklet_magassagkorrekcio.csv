@@ -1,0 +1,5 @@
+﻿Régió;Elsődleges referenciaállomások;Optimalizálás alapja;Legjobb közös magasságkorrekciós paraméter (°C/km);Érvényes összehasonlítások száma;Nyers átlagos abszolút hiba (MAE) (°C);Korrigált átlagos abszolút hiba (MAE) (°C);MAE csökkenése (%);Nyers négyzetes középhiba négyzetgyöke (RMSE) (°C);Korrigált négyzetes középhiba négyzetgyöke (RMSE) (°C);RMSE csökkenése (%);Nyers torzítás, ERA5 − állomás (°C);Korrigált torzítás, ERA5 − állomás (°C)
+Trentino;"Tione; Lavarone; Passo Rolle";Napi középhőmérséklet (Tmean);4,000;17362;2,410;1,426;40,835;2,736;1,871;31,607;0,153;0,546
+Dél-Tirol;"St. Martin in Passeier; Toblach; Hintermartell";Napi Tmin és Tmax együttesen;6,000;35016;4,663;2,078;55,441;5,559;2,721;51,058;-4,571;-0,306
+Friuli–Venezia Giulia;"Enemonzo; Piancavallo";Napi középhőmérséklet (Tmean);6,000;11652;5,347;1,495;72,037;5,731;1,831;68,044;1,350;0,927
+Ausztria (Kelet-Tirol);"Lienz; Sillian";Napi középhőmérséklet (Tmean);5,500;11594;4,566;1,495;67,250;4,996;1,975;60,460;-4,518;0,131
