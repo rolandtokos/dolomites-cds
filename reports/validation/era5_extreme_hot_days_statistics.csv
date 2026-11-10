@@ -1,0 +1,12 @@
+metric,value,unit
+years,50,év
+trend_days_per_decade,7.024124849939978,nap/évtized
+hac_ci95_lower,5.499716337057304,nap/évtized
+hac_ci95_upper,8.548533362822653,nap/évtized
+hac_p_value,2.905007896672851e-12,
+r_squared,0.634620751273416,
+lag1_autocorrelation,0.021731483724744736,
+first_decade_mean,4.675999999999999,nap/év
+last_decade_mean,31.002,nap/év
+decade_difference,26.326,nap/év
+baseline_1991_2020,18.4,nap/év

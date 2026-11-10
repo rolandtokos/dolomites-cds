@@ -1,0 +1,12 @@
+metric,value,unit
+trend_c_per_decade,0.6509377264139278,°C/évtized
+ols_ci95_lower,0.5590762661686572,°C/évtized
+ols_ci95_upper,0.7427991866591983,°C/évtized
+hac_lags,3,év
+hac_ci95_lower,0.5787249251325833,°C/évtized
+hac_ci95_upper,0.7231505276952722,°C/évtized
+hac_p_value,4.161316393879969e-23,
+r_squared,0.8087587185150987,
+residual_lag1_correlation,0.008634380193369264,
+durbin_watson,1.9692265470160222,
+baseline_1991_2020_c,7.389831991124248,°C

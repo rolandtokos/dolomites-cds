@@ -1,0 +1,11 @@
+metric,value,unit
+years,49,év
+raw_pearson_r,-0.22999615689880623,
+raw_pearson_p,0.11187841036013327,
+detrended_pearson_r,-0.619070645996951,
+temperature_coefficient_mm_per_c,-66.65634965915528,mm/°C
+hac_ci95_lower,-87.48803593536442,mm/°C
+hac_ci95_upper,-45.82466338294614,mm/°C
+hac_p_value,6.306796882131661e-08,
+hac_lags,3,év
+full_model_r_squared,0.39345794576609894,

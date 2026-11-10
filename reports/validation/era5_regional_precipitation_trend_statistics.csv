@@ -1,0 +1,15 @@
+metric,value,unit
+trend_mm_per_decade,26.74552701011372,mm/évtized
+ols_ci95_lower,-13.696566692033931,mm/évtized
+ols_ci95_upper,67.18762071226136,mm/évtized
+ols_p_value,0.18990480415447433,
+hac_lags,3,év
+hac_ci95_lower,-19.323686953919427,mm/évtized
+hac_ci95_upper,72.81474097414686,mm/évtized
+hac_p_value,0.24886500973352338,
+r_squared,0.03552634754826267,
+lag1_autocorrelation,0.062386411412490496,
+durbin_watson,1.8669403777588265,
+baseline_1991_2020_mm,1484.1458608174387,mm
+first_decade_mean_mm,1506.8791008726696,mm
+last_decade_mean_mm,1570.0872840806842,mm
