@@ -8,3 +8,13 @@ matplotlib
 scikit-learn
 google-cloud-storage
 google-cloud-bigquery
+streamlit
+plotly
+db-dtypes
+
+pydeck
+earthengine-api
+folium
+streamlit-folium
+branca
+google-auth

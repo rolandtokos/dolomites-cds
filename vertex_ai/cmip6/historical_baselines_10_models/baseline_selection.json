@@ -1,0 +1,10 @@
+{
+  "selected_by": "validation_mae_only",
+  "selected_method": "grid_bias",
+  "n_models": 10,
+  "train_period": "1985-1994",
+  "validation_period": "1995-2004",
+  "test_period": "2005-2014",
+  "validation_mae_c": 0.3357716811,
+  "test_mae_c": 0.4566106358199999
+}

@@ -1,0 +1,13 @@
+﻿regio,station_id,station_name,latitude,longitude,elevation_m,koordinata_forrasa,kivalasztva
+Trentino,T0032,Lavarone,45.940308,11.253721,1155.0,data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv,0
+Trentino,T0103,Passo Rolle,46.297919,11.787124,2012.0,data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv,0
+Trentino,T0179,Tione,46.041087,10.730879,533.0,data/processed/analytics/stations/meteotrentino/station_coverage_summary_2010_2025.csv,0
+Dél-Tirol,11400MS,11400MS,46.5169,10.7269,1720.0,data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv,0
+Dél-Tirol,22210MS,22210MS,46.7822,11.2294,588.0,data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv,0
+Dél-Tirol,41000MS,41000MS,46.7299,12.2191,1219.0,data/processed/stations/south_tyrol/corrected_daily/south_tyrol_corrected_daily_coverage_summary_2010_2025.csv,0
+Friuli–Venezia Giulia,ENE,Enemonzo,46.410416,12.862536,438.0,data/processed/stations/fvg/fvg_selected_daily_summary_2010_2025.csv,1
+Friuli–Venezia Giulia,FSP,Forni di Sopra,46.409798,12.59368,922.0,data/processed/stations/fvg/fvg_selected_daily_summary_2010_2025.csv,1
+Friuli–Venezia Giulia,PIA,Piancavallo,46.114922,12.524386,1275.0,data/processed/stations/fvg/fvg_selected_daily_summary_2010_2025.csv,1
+Ausztria (Kelet-Tirol),55,Lienz,46.82555,12.80639,661.0,data/processed/stations/austria/geosphere_selected_daily_summary_2010_2025.csv,1
+Ausztria (Kelet-Tirol),130,Sillian,46.74644,12.42358,1081.4,data/processed/stations/austria/geosphere_selected_daily_summary_2010_2025.csv,1
+Ausztria (Kelet-Tirol),185,St.Jakob im Defereggental,46.91694,12.35389,1383.0,data/processed/stations/austria/geosphere_selected_daily_summary_2010_2025.csv,1

@@ -1,0 +1,38 @@
+
+# ============================================================
+# DOLOMITES WEATHER
+# Vertex AI Custom Training - T+1
+#
+# Modell:
+# HistGradientBoostingRegressor
+#
+# Régió:
+# europe-west1
+#
+# A Docker-képet SHA256 digesttel azonosítjuk,
+# így a tanítás reprodukálható környezetben fut.
+# ============================================================
+
+# A tanítóprogram Google Cloud-identitása.
+serviceAccount: dolomites-vertex-training@dolomites-weather-thesis-2026.iam.gserviceaccount.com
+
+# ============================================================
+# FELHŐALAPÚ SZÁMÍTÁSI KÖRNYEZET
+# ============================================================
+
+workerPoolSpecs:
+
+  # Egyetlen tanító worker.
+  - machineSpec:
+
+      # 4 vCPU, 15 GB memória.
+      machineType: n1-standard-4
+
+    # Nem használunk elosztott tanítást.
+    replicaCount: 1
+
+    # Saját Docker-konténerünk.
+    containerSpec:
+
+      # A pontos, megépített konténerkép.
+      imageUri: europe-west1-docker.pkg.dev/dolomites-weather-thesis-2026/dolomites-vertex-training/t1-hgbr@sha256:373f86ce93308f57495187b2c7b57056b012c58d12ce31a19decc786d9ac7a1d

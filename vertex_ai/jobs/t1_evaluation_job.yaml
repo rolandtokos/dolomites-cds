@@ -1,0 +1,36 @@
+
+# ============================================================
+# DOLOMITES WEATHER
+# Vertex AI Custom Evaluation - T+1
+#
+# Feladat:
+# A betanított modell független tesztelése
+# a 2021-2025 közötti ERA5-adatokon.
+#
+# FONTOS:
+# Ez a Job nem tanít új modellt!
+# ============================================================
+
+# A kiértékelést végző Service Account.
+serviceAccount: dolomites-vertex-training@dolomites-weather-thesis-2026.iam.gserviceaccount.com
+
+# ============================================================
+# FELHŐBELI FUTTATÓKÖRNYEZET
+# ============================================================
+
+workerPoolSpecs:
+
+  # Egyetlen kiértékelési worker.
+  - machineSpec:
+
+      # 4 vCPU és 15 GB RAM.
+      machineType: n1-standard-4
+
+    # Egyetlen gépen futtatjuk a tesztelést.
+    replicaCount: 1
+
+    # A már elkészült Evaluation Docker-kép.
+    containerSpec:
+
+      # A pontos SHA256 digesttel azonosított kép.
+      imageUri: europe-west1-docker.pkg.dev/dolomites-weather-thesis-2026/dolomites-vertex-training/t1-evaluation@sha256:e7d8055ed3aa4f13b857943e36aa203698123ed61e3f4baaf44fc8e1103a1e8d

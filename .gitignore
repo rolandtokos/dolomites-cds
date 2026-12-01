@@ -1,74 +1,121 @@
+
+# ============================================================
+# Dolomites Weather Thesis
+# Git ignore rules
+# ============================================================
+
+# ------------------------------------------------------------
+# Python environments, caches and temporary files
+# ------------------------------------------------------------
+
 .venv/
+venv/
 __pycache__/
 *.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local editor settings and backups
+.vscode/
+*.bak
+*.swp
+*~
+.DS_Store
+
+# ------------------------------------------------------------
+# Credentials and private configuration
+# ------------------------------------------------------------
+
 .env
+.env.*
+!.env.example
+
+.streamlit/secrets.toml
+
+# Credential files
+*.pem
+*.key
+*.p12
+*.pfx
+application_default_credentials.json
+*service-account*.json
+*service_account_key*.json
+
+# ------------------------------------------------------------
+# Local ZIP archives
+# ------------------------------------------------------------
+
+# Keep large locally generated archives out of the repository.
+/*.zip
+
+# ------------------------------------------------------------
+# ERA5 raw data
+# ------------------------------------------------------------
 
 data/raw/
 era5_passogiau.nc
 
-# ERA5 downloaded raw data
+# Downloaded ERA5 data
 downloads/
 era5_monthly/
 
-# Manually downloaded ERA5 monthly files/directories
+# Manually downloaded ERA5 files
 era5_passogiau_*.nc
 era5_passogiau_*/
 
+# Large hourly Silver datasets
 data/processed/yearly/silver_era5_hourly_grid_*.parquet
+
 # ------------------------------------------------------------
-# ERA5 teljes Dolomitok nyers adatok
+# Dolomites historical ERA5 data
 # ------------------------------------------------------------
 
 downloads_dolomites/
 era5_monthly_dolomites/
 
-# Nagy, reprodukálható órás Silver dataset
+# Large reproducible hourly Silver datasets
 data/processed/yearly/silver_era5_dolomites_hourly_grid_*.parquet
 
 # ------------------------------------------------------------
-# Alpine Region experiment
+# Alpine Region experiments
 # ------------------------------------------------------------
 
-# Raw ERA5 downloads
+# Raw downloads
 downloads_alpine_region/
 era5_monthly_alpine_region/
 
-# Generated Alpine datasets
+# Generated datasets
 data/processed/yearly/silver_era5_alpine_region_hourly_grid_*.parquet
 data/processed/yearly/gold_era5_alpine_region_*.parquet
 data/processed/yearly/gold_era5_alpine_region_*.csv
 
-# Generated Alpine figures
+# Generated figures
 reports/figures/alpine_region_*.png
 
 # ------------------------------------------------------------
-# GEE / CDS validation temporary downloads
+# Google Earth Engine / Copernicus validation
 # ------------------------------------------------------------
 
+# Temporary downloads
 downloads_validation/
 
-
-# ------------------------------------------------------------
-# Detailed validation datasets
-#
-# These files contain per-grid-point / per-hour or per-day
-# generated validation records and can be reproduced
-# from the validation scripts.
-#
-# Small summary / hourly / daily_mae reports remain trackable.
-# ------------------------------------------------------------
+# Large detailed validation datasets
+# Small summary reports remain eligible for version control.
 
 reports/validation/gee_vs_cds_era5_????_??_??.csv
 reports/validation/gee_vs_cds_era5_????_??_daily.csv
 reports/validation/fresh_cds_vs_local_vs_gee_????_??_??.csv
+
 # ------------------------------------------------------------
-# GEE historical ERA5 Bronze data
+# GEE historical ERA5 exports
 # ------------------------------------------------------------
 
-# Large reproducible daily historical exports (1976-2025)
+# Reproducible Bronze historical exports
 data/processed/gee_historical/
 
-# Temporary GEE historical test outputs
+# Temporary historical exports
 data/processed/gee_historical_test/
 
 # ------------------------------------------------------------
@@ -78,11 +125,26 @@ data/processed/gee_historical_test/
 data/processed/historical/
 
 # ------------------------------------------------------------
-# Climate analytics outputs
+# Daily incremental pipeline generated data
+# ------------------------------------------------------------
+
+data/processed/daily/
+data/processed/daily_bronze/
+
+# ------------------------------------------------------------
+# Generated climate analytics datasets
 # ------------------------------------------------------------
 
 data/processed/analytics/
 
+# ------------------------------------------------------------
+# South Tyrol meteorological station cache
+# ------------------------------------------------------------
+
 data/processed/stations/south_tyrol/era5_aligned/cache/
-data/processed/stations/south_tyrol/era5_aligned/south_tyrol_era5_precipitation_09utc1_2025_2025.csvdata/processed/stations/south_tyrol/era5_aligned/cache/
 data/processed/stations/south_tyrol/era5_aligned/south_tyrol_era5_precipitation_09utc1_2025_2025.csv
+
+# ============================================================
+# Source code, SQL, documentation and selected results
+# are intentionally NOT excluded.
+# ============================================================

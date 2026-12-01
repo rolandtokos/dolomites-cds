@@ -1,0 +1,27 @@
+
+# ============================================================
+# DOLOMITES WEATHER
+# Vertex AI Custom Training - Python dependencies
+#
+# Python: 3.12
+# Model: HistGradientBoostingRegressor
+# Forecast horizon: T+1
+# ============================================================
+
+# Numerikus számítások
+numpy==2.2.6
+
+# Táblázatos adatok kezelése
+pandas==2.3.3
+
+# Tudományos számítások
+scipy==1.15.3
+
+# Machine Learning
+scikit-learn==1.7.2
+
+# Modell mentése és visszatöltése
+joblib==1.5.2
+
+# Google Cloud Storage API
+google-cloud-storage==3.6.0

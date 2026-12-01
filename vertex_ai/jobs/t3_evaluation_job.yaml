@@ -1,0 +1,37 @@
+# ============================================================
+# DOLOMITES WEATHER
+# Vertex AI Custom Evaluation - T+3
+#
+# Feladat:
+# A betanított háromnapos hőmérséklet-előrejelző
+# modell független tesztelése.
+#
+# Tesztidőszak: 2021–2025
+# Tesztrekordok: 90 950
+#
+# FONTOS:
+# A kiértékelés NEM tanít új modellt.
+# ============================================================
+
+# A kiértékelést végző Service Account.
+serviceAccount: dolomites-vertex-training@dolomites-weather-thesis-2026.iam.gserviceaccount.com
+
+# ============================================================
+# FELHŐBELI FUTTATÓKÖRNYEZET
+# ============================================================
+
+workerPoolSpecs:
+
+  # Egyetlen kiértékelési worker.
+  - machineSpec:
+
+      # 4 vCPU, 15 GB RAM.
+      # GPU nem szükséges.
+      machineType: n1-standard-4
+
+    replicaCount: 1
+
+    containerSpec:
+
+      # A T+3 Evaluation Docker-kép pontos verziója.
+      imageUri: europe-west1-docker.pkg.dev/dolomites-weather-thesis-2026/dolomites-vertex-training/t3-evaluation@sha256:a333786ca902158b9039b344b74dacfa4cdd913f7ad0ea7ab6ff598a3c95c660

@@ -1,0 +1,29 @@
+
+# ============================================================
+# DOLOMITES WEATHER
+# Vertex AI Custom Training - T+7
+#
+# Modell: HistGradientBoostingRegressor
+# Elorejelzesi horizont: 7 nap
+# Python: 3.12
+#
+# Tanitas helye: Google Cloud Vertex AI
+# Regio: europe-west1
+#
+# Gep: n1-standard-4
+# 4 vCPU, 15 GB RAM
+# ============================================================
+
+# Dedikalt Vertex AI service account
+serviceAccount: dolomites-vertex-training@dolomites-weather-thesis-2026.iam.gserviceaccount.com
+
+# Tanitasi munkafolyamat
+workerPoolSpecs:
+  - machineSpec:
+      machineType: n1-standard-4
+
+    replicaCount: 1
+
+    containerSpec:
+      # Ellenorzott T+7 Docker-image, pontos digesttel
+      imageUri: europe-west1-docker.pkg.dev/dolomites-weather-thesis-2026/dolomites-vertex-training/t7-hgbr@sha256:80630c2ddad62f9a13eda35606be5445c1cc5ea5f863cf808abdc0f552852a2e

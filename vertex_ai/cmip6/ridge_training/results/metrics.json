@@ -1,0 +1,115 @@
+{
+  "project": "dolomites-weather-thesis-2026",
+  "run_id": "20261125T180129Z_e586cec7",
+  "description": "Ridge correction for 10-year CMIP6 climatologies; not 5-year weather prediction",
+  "selected_by": "validation_mae_only",
+  "selected_alpha": 0.01,
+  "train_period": "1985-1994",
+  "validation_period": "1995-2004",
+  "test_period": "2005-2014",
+  "features": [
+    "latitude",
+    "longitude",
+    "cmip6_mean_temp_c",
+    "model"
+  ],
+  "target": "target_correction_c",
+  "data_source": "gs://dolomites-weather-thesis-2026-data/vertex-ai/cmip6/ml/datasets/historical_aligned_10_models.csv",
+  "tuning_validation": [
+    {
+      "alpha": 0.01,
+      "bias_c": -0.21543450533414088,
+      "mae_c": 0.6119229638752235,
+      "rmse_c": 0.7497810986062895
+    },
+    {
+      "alpha": 0.1,
+      "bias_c": -0.2304872252116418,
+      "mae_c": 0.6286069375045391,
+      "rmse_c": 0.7730190281750969
+    },
+    {
+      "alpha": 1.0,
+      "bias_c": -0.2465879767666243,
+      "mae_c": 0.6462420116816805,
+      "rmse_c": 0.8075216478512406
+    },
+    {
+      "alpha": 10.0,
+      "bias_c": -0.2626575415453451,
+      "mae_c": 0.6661709133199007,
+      "rmse_c": 0.8353487341778062
+    },
+    {
+      "alpha": 100.0,
+      "bias_c": -0.2510967335412152,
+      "mae_c": 0.7625543884206958,
+      "rmse_c": 0.9414627403565204
+    },
+    {
+      "alpha": 1000.0,
+      "bias_c": -0.18837571870802716,
+      "mae_c": 0.9285230915051216,
+      "rmse_c": 1.1535560197292998
+    }
+  ],
+  "metrics": {
+    "train": {
+      "raw": {
+        "bias_c": -0.79011451018,
+        "mae_c": 1.2101068263,
+        "rmse_c": 1.4714340962709092
+      },
+      "grid_bias": {
+        "bias_c": 0.0,
+        "mae_c": 0.0,
+        "rmse_c": 0.0
+      },
+      "ridge": {
+        "bias_c": 2.998934434117473e-15,
+        "mae_c": 0.503806037007714,
+        "rmse_c": 0.6278378641659199
+      }
+    },
+    "validation": {
+      "raw": {
+        "bias_c": -0.95044304652,
+        "mae_c": 1.3359118358000002,
+        "rmse_c": 1.5811299320515861
+      },
+      "grid_bias": {
+        "bias_c": -0.16032853633999997,
+        "mae_c": 0.3357716811,
+        "rmse_c": 0.3972295213511922
+      },
+      "ridge": {
+        "bias_c": -0.21543450533414088,
+        "mae_c": 0.6119229638752235,
+        "rmse_c": 0.7497810986062895
+      }
+    },
+    "test": {
+      "raw": {
+        "bias_c": -1.1964099897199998,
+        "mae_c": 1.55123860956,
+        "rmse_c": 1.8256779616041108
+      },
+      "grid_bias": {
+        "bias_c": -0.4062954795399999,
+        "mae_c": 0.4566106358199999,
+        "rmse_c": 0.5993081586720568
+      },
+      "ridge": {
+        "bias_c": -0.5119718702462431,
+        "mae_c": 0.7563472684524448,
+        "rmse_c": 0.9403650719578891
+      }
+    }
+  },
+  "limitations": [
+    "Spatially correlated grid points",
+    "NEX-GDDP-CMIP6 already bias adjusted",
+    "Earlier spatial analysis partly used test years",
+    "One training decade limits generalization"
+  ]
+}

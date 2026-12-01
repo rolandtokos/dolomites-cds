@@ -1,0 +1,3 @@
+scenario,models,mean_temp_c,median_temp_c,std_between_models_c,p10_model_temp_c,p90_model_temp_c,min_model_temp_c,max_model_temp_c,mean_delta_c
+ssp245,10,8.13796192,8.08376823,0.44786169,7.64517656,8.78235747,7.52051887,8.88466056,0.86399572
+ssp585,10,8.33300830,8.27942971,0.29818190,8.04843415,8.81485586,7.97002278,8.84597035,1.05904210

@@ -1,0 +1,36 @@
+
+# ============================================================
+# DOLOMITES WEATHER
+# Vertex AI Custom Training - T+3
+#
+# Modell: HistGradientBoostingRegressor
+# Elorejelzesi horizont: 3 nap
+#
+# Tanitoadatok: 1976-2015
+# Validacio: 2016-2020
+#
+# Google Cloud regio: europe-west1
+# ============================================================
+
+# A tanitast vegzo Service Account.
+serviceAccount: dolomites-vertex-training@dolomites-weather-thesis-2026.iam.gserviceaccount.com
+
+# ============================================================
+# FELHOBELI TANITASI KORNYEZET
+# ============================================================
+
+workerPoolSpecs:
+
+  - machineSpec:
+
+      # 4 vCPU, 15 GB RAM.
+      # A modellhez nem szukseges GPU.
+      machineType: n1-standard-4
+
+    # Egyetlen tanito worker.
+    replicaCount: 1
+
+    containerSpec:
+
+      # T+3 Docker-kep, pontos SHA256 azonositoval.
+      imageUri: europe-west1-docker.pkg.dev/dolomites-weather-thesis-2026/dolomites-vertex-training/t3-hgbr@sha256:1ad48bbae559f816b8a5628ee3ceca651deaa7a698ebf4a9f42e7f244864d6a8

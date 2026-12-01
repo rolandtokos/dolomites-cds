@@ -1,0 +1,19 @@
+
+# Dolomites Weather - Alpine Dark Theme
+
+[theme]
+base = "dark"
+
+# Alpine turquoise for interactive elements
+primaryColor = "#38BDB0"
+
+# Dark alpine background
+backgroundColor = "#0D1B27"
+
+# Cards and controls
+secondaryBackgroundColor = "#1A3040"
+
+# Light, high-contrast text
+textColor = "#EDF5F5"
+
+font = "sans-serif"
